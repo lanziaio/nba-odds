@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:16:59+00:00",
+ "generated_at": "2026-11-29T00:47:03+00:00",
  "slate_date_et": "20261128",
  "slate": [
   {
@@ -15,19 +15,19 @@
    },
    "event_id": "401910046",
    "tip": "2026-11-28T22:00:00+00:00",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "state": "post",
+   "status": "STATUS_FINAL",
    "home": {
     "abbr": "WSH",
     "name": "Washington Wizards",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-    "score": null
+    "score": 91
    },
    "away": {
     "abbr": "ORL",
     "name": "Orlando Magic",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-    "score": null
+    "score": 116
    },
    "has_report": true,
    "report_at": "2026-11-28T20:45:00+00:00",
@@ -69,7 +69,7 @@
    "event_id": "401910047",
    "tip": "2026-11-28T23:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "CHA",
     "name": "Charlotte Hornets",
@@ -106,7 +106,7 @@
     "provider": "DraftKings",
     "details": "IND -2.5",
     "home_spread": 2.5,
-    "total": 231.5,
+    "total": 230.5,
     "home_ml": 114,
     "away_ml": -135,
     "home_ml_open": -141,
@@ -145,17 +145,20 @@
      "side": "home",
      "team": "CHI",
      "edge": 0.0874,
-     "ask": 0.45
+     "ask": 0.45,
+     "close": 0.44,
+     "clv": -0.01
     },
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-11-29T00:47:03+00:00"
    }
   },
   {
    "odds": {
     "provider": "DraftKings",
-    "details": "OKC -12.5",
-    "home_spread": 12.5,
+    "details": "OKC -13.5",
+    "home_spread": 13.5,
     "total": 222.5,
     "home_ml": 467,
     "away_ml": -640,
@@ -193,7 +196,8 @@
     "pick": "OKC",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-11-29T00:47:03+00:00"
    }
   },
   {
@@ -284,9 +288,9 @@
    }
   },
   "clv": {
-   "n": 117,
-   "avg_clv": 0.004,
-   "beat_close": 0.4957
+   "n": 118,
+   "avg_clv": 0.0039,
+   "beat_close": 0.4915
   },
   "calibration": {
    "lines": 22181,
