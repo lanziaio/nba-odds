@@ -1009,13 +1009,22 @@
     "strength": "lean",
     "ticker": "KXNFLREC-26NOV29WASARI-ARISFEHOKO80-4",
     "team": "ARI",
-    "won": null,
+    "won": false,
     "close": 0.84,
-    "clv": -0.01
+    "clv": -0.01,
+    "status": "lost",
+    "pnl": -0.86
    }
   ],
-  "result": null,
-  "close_at": "2026-11-29T21:10:00+00:00"
+  "result": {
+   "home_score": 17,
+   "away_score": 27,
+   "home_won": false
+  },
+  "close_at": "2026-11-29T21:10:00+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873091",
@@ -1030,8 +1039,15 @@
   "pick": "SF",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-11-29T21:10:00+00:00"
+  "result": {
+   "home_score": 20,
+   "away_score": 17,
+   "home_won": true
+  },
+  "close_at": "2026-11-29T21:10:00+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873086",
