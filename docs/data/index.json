@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:56:00+00:00",
+ "generated_at": "2026-12-01T03:04:59+00:00",
  "slate_date_et": "20261130",
  "slate": [
   {
@@ -44,8 +44,15 @@
     "pick": "CHA",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-11-30T23:46:59+00:00"
+    "result": {
+     "home_score": 115,
+     "away_score": 103,
+     "home_won": true
+    },
+    "close_at": "2026-11-30T23:46:59+00:00",
+    "model_pick_correct": true,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -90,8 +97,15 @@
     "pick": "DET",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-11-30T23:46:59+00:00"
+    "result": {
+     "home_score": 112,
+     "away_score": 99,
+     "home_won": true
+    },
+    "close_at": "2026-11-30T23:46:59+00:00",
+    "model_pick_correct": true,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -340,26 +354,26 @@
   }
  ],
  "track_record": {
-  "games": 110,
+  "games": 112,
   "model": {
-   "n": 110,
-   "brier": 0.2272,
-   "accuracy": 0.6
+   "n": 112,
+   "brier": 0.2261,
+   "accuracy": 0.6071
   },
   "vegas": {
-   "n": 109,
-   "brier": 0.2284,
-   "accuracy": 0.5963
+   "n": 111,
+   "brier": 0.2278,
+   "accuracy": 0.6036
   },
   "stats_only": {
-   "n": 110,
-   "brier": 0.2339,
-   "accuracy": 0.6091
+   "n": 112,
+   "brier": 0.2318,
+   "accuracy": 0.6161
   },
   "kalshi": {
-   "n": 110,
-   "brier": 0.2294,
-   "accuracy": 0.5818
+   "n": 112,
+   "brier": 0.2282,
+   "accuracy": 0.5893
   },
   "value_bets": {
    "n": 10,
@@ -386,19 +400,19 @@
    "beat_close": 0.4833
   },
   "calibration": {
-   "lines": 25534,
-   "games": 110,
+   "lines": 25897,
+   "games": 112,
    "model": {
     "brier": 0.1701,
-    "log_loss": 0.5144
+    "log_loss": 0.5146
    },
    "market": {
-    "brier": 0.1639,
-    "log_loss": 0.4966
+    "brier": 0.164,
+    "log_loss": 0.4971
    },
    "blend": {
-    "brier": 0.1639,
-    "log_loss": 0.4965
+    "brier": 0.164,
+    "log_loss": 0.4971
    },
    "fitted_market_weight": 0.95,
    "market_weight_in_use": 0.95,
@@ -413,71 +427,71 @@
      {
       "from": 0,
       "to": 0.1,
-      "n": 4237,
+      "n": 4290,
       "predicted": 0.054,
-      "actual": 0.078
+      "actual": 0.079
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 3718,
+      "n": 3778,
       "predicted": 0.148,
-      "actual": 0.177
+      "actual": 0.178
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 2872,
+      "n": 2912,
       "predicted": 0.249,
-      "actual": 0.273
+      "actual": 0.271
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 2395,
+      "n": 2429,
       "predicted": 0.349,
       "actual": 0.367
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 2123,
+      "n": 2155,
       "predicted": 0.45,
-      "actual": 0.457
+      "actual": 0.456
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 2229,
+      "n": 2258,
       "predicted": 0.549,
       "actual": 0.572
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 2094,
+      "n": 2129,
       "predicted": 0.651,
-      "actual": 0.662
+      "actual": 0.666
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 2276,
+      "n": 2308,
       "predicted": 0.751,
-      "actual": 0.763
+      "actual": 0.762
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 1993,
+      "n": 2025,
       "predicted": 0.847,
-      "actual": 0.851
+      "actual": 0.853
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 1014,
-      "predicted": 0.937,
+      "n": 1026,
+      "predicted": 0.936,
       "actual": 0.917
      }
     ],
@@ -485,70 +499,70 @@
      {
       "from": 0,
       "to": 0.1,
-      "n": 3424,
+      "n": 3471,
       "predicted": 0.059,
-      "actual": 0.052
+      "actual": 0.053
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 3901,
+      "n": 3962,
       "predicted": 0.147,
       "actual": 0.151
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 2969,
+      "n": 3005,
       "predicted": 0.246,
-      "actual": 0.238
+      "actual": 0.237
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 2366,
+      "n": 2403,
       "predicted": 0.347,
       "actual": 0.349
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 2202,
+      "n": 2229,
       "predicted": 0.447,
-      "actual": 0.446
+      "actual": 0.445
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 2157,
+      "n": 2188,
       "predicted": 0.55,
       "actual": 0.556
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 2129,
-      "predicted": 0.646,
-      "actual": 0.639
+      "n": 2169,
+      "predicted": 0.647,
+      "actual": 0.64
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 2355,
+      "n": 2385,
       "predicted": 0.749,
-      "actual": 0.751
+      "actual": 0.753
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 2349,
+      "n": 2386,
       "predicted": 0.846,
       "actual": 0.855
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 1099,
+      "n": 1112,
       "predicted": 0.929,
       "actual": 0.937
      }
@@ -557,70 +571,70 @@
      {
       "from": 0,
       "to": 0.1,
-      "n": 3536,
+      "n": 3584,
       "predicted": 0.06,
-      "actual": 0.053
+      "actual": 0.055
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 3895,
+      "n": 3955,
       "predicted": 0.149,
       "actual": 0.154
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 2943,
+      "n": 2979,
       "predicted": 0.248,
-      "actual": 0.246
+      "actual": 0.244
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 2356,
+      "n": 2392,
       "predicted": 0.348,
       "actual": 0.344
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 2168,
+      "n": 2197,
       "predicted": 0.448,
-      "actual": 0.452
+      "actual": 0.451
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 2194,
+      "n": 2226,
       "predicted": 0.551,
-      "actual": 0.558
+      "actual": 0.557
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 2119,
+      "n": 2157,
       "predicted": 0.648,
-      "actual": 0.644
+      "actual": 0.646
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 2359,
+      "n": 2390,
       "predicted": 0.751,
-      "actual": 0.754
+      "actual": 0.756
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 2322,
+      "n": 2358,
       "predicted": 0.848,
       "actual": 0.858
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 1059,
+      "n": 1072,
       "predicted": 0.93,
       "actual": 0.936
      }
