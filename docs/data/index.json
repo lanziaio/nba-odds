@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:26:00+00:00",
+ "generated_at": "2026-12-01T00:55:59+00:00",
  "slate_date_et": "20261130",
  "slate": [
   {
@@ -107,8 +107,8 @@
    },
    "event_id": "401910063",
    "tip": "2026-12-01T00:30:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "BKN",
     "name": "Brooklyn Nets",
@@ -153,8 +153,8 @@
    },
    "event_id": "401910064",
    "tip": "2026-12-01T00:30:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "HOU",
     "name": "Houston Rockets",
@@ -230,18 +230,21 @@
      "side": "home",
      "team": "DAL",
      "edge": 0.0328,
-     "ask": 0.44
+     "ask": 0.44,
+     "close": 0.425,
+     "clv": -0.015
     },
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-01T00:55:59+00:00"
    }
   },
   {
    "odds": {
     "provider": "DraftKings",
-    "details": "SA -8.5",
-    "home_spread": 8.5,
-    "total": 229.5,
+    "details": "SA -7.5",
+    "home_spread": 7.5,
+    "total": 230.5,
     "home_ml": 281,
     "away_ml": -351,
     "home_ml_open": 535,
@@ -280,10 +283,13 @@
      "side": "home",
      "team": "MIL",
      "edge": 0.0425,
-     "ask": 0.25
+     "ask": 0.25,
+     "close": 0.245,
+     "clv": -0.005
     },
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-01T00:55:59+00:00"
    }
   },
   {
@@ -360,9 +366,9 @@
    }
   },
   "clv": {
-   "n": 118,
-   "avg_clv": 0.0039,
-   "beat_close": 0.4915
+   "n": 120,
+   "avg_clv": 0.0036,
+   "beat_close": 0.4833
   },
   "calibration": {
    "lines": 25534,
