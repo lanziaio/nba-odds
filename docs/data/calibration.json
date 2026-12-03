@@ -1,20 +1,20 @@
 {
- "lines": 29744,
- "games": 128,
+ "lines": 31176,
+ "games": 134,
  "model": {
-  "brier": 0.1693,
-  "log_loss": 0.5127
+  "brier": 0.1699,
+  "log_loss": 0.5144
  },
  "market": {
-  "brier": 0.1637,
-  "log_loss": 0.4966
+  "brier": 0.1641,
+  "log_loss": 0.4975
  },
  "blend": {
-  "brier": 0.1636,
-  "log_loss": 0.4964
+  "brier": 0.164,
+  "log_loss": 0.4975
  },
- "fitted_market_weight": 0.9,
- "market_weight_in_use": 0.9,
+ "fitted_market_weight": 0.95,
+ "market_weight_in_use": 0.95,
  "default_market_weight": 0.6,
  "weight_source": "fitted",
  "fit_needs": {
@@ -26,231 +26,231 @@
    {
     "from": 0,
     "to": 0.1,
-    "n": 4953,
+    "n": 5184,
     "predicted": 0.053,
-    "actual": 0.078
+    "actual": 0.079
    },
    {
     "from": 0.1,
     "to": 0.2,
-    "n": 4353,
+    "n": 4560,
     "predicted": 0.148,
-    "actual": 0.175
+    "actual": 0.177
    },
    {
     "from": 0.2,
     "to": 0.3,
-    "n": 3330,
+    "n": 3490,
     "predicted": 0.249,
-    "actual": 0.271
+    "actual": 0.272
    },
    {
     "from": 0.3,
     "to": 0.4,
-    "n": 2802,
+    "n": 2944,
     "predicted": 0.349,
-    "actual": 0.362
+    "actual": 0.364
    },
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 2461,
-    "predicted": 0.45,
-    "actual": 0.462
+    "n": 2570,
+    "predicted": 0.449,
+    "actual": 0.466
    },
    {
     "from": 0.5,
     "to": 0.6,
-    "n": 2579,
+    "n": 2699,
     "predicted": 0.549,
     "actual": 0.576
    },
    {
     "from": 0.6,
     "to": 0.7,
-    "n": 2463,
+    "n": 2593,
     "predicted": 0.65,
-    "actual": 0.661
+    "actual": 0.66
    },
    {
     "from": 0.7,
     "to": 0.8,
-    "n": 2623,
+    "n": 2738,
     "predicted": 0.751,
     "actual": 0.769
    },
    {
     "from": 0.8,
     "to": 0.9,
-    "n": 2352,
+    "n": 2469,
     "predicted": 0.847,
     "actual": 0.853
    },
    {
     "from": 0.9,
     "to": 1.0,
-    "n": 1167,
+    "n": 1214,
     "predicted": 0.937,
-    "actual": 0.914
+    "actual": 0.916
    }
   ],
   "market": [
    {
     "from": 0,
     "to": 0.1,
-    "n": 4021,
+    "n": 4232,
     "predicted": 0.058,
-    "actual": 0.055
+    "actual": 0.056
    },
    {
     "from": 0.1,
     "to": 0.2,
-    "n": 4542,
+    "n": 4756,
     "predicted": 0.147,
-    "actual": 0.15
+    "actual": 0.151
    },
    {
     "from": 0.2,
     "to": 0.3,
-    "n": 3463,
+    "n": 3627,
     "predicted": 0.246,
-    "actual": 0.235
+    "actual": 0.239
    },
    {
     "from": 0.3,
     "to": 0.4,
-    "n": 2748,
+    "n": 2892,
     "predicted": 0.347,
-    "actual": 0.348
+    "actual": 0.351
    },
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 2538,
+    "n": 2647,
     "predicted": 0.447,
-    "actual": 0.441
+    "actual": 0.448
    },
    {
     "from": 0.5,
     "to": 0.6,
-    "n": 2535,
+    "n": 2656,
     "predicted": 0.55,
-    "actual": 0.555
+    "actual": 0.55
    },
    {
     "from": 0.6,
     "to": 0.7,
-    "n": 2488,
+    "n": 2594,
     "predicted": 0.647,
-    "actual": 0.645
+    "actual": 0.647
    },
    {
     "from": 0.7,
     "to": 0.8,
-    "n": 2741,
+    "n": 2895,
     "predicted": 0.75,
-    "actual": 0.754
+    "actual": 0.757
    },
    {
     "from": 0.8,
     "to": 0.9,
-    "n": 2751,
+    "n": 2862,
     "predicted": 0.847,
-    "actual": 0.857
+    "actual": 0.859
    },
    {
     "from": 0.9,
     "to": 1.0,
-    "n": 1256,
+    "n": 1300,
     "predicted": 0.93,
-    "actual": 0.933
+    "actual": 0.932
    }
   ],
   "blend": [
    {
     "from": 0,
     "to": 0.1,
-    "n": 4189,
+    "n": 4365,
     "predicted": 0.059,
     "actual": 0.056
    },
    {
     "from": 0.1,
     "to": 0.2,
-    "n": 4531,
+    "n": 4753,
     "predicted": 0.149,
     "actual": 0.155
    },
    {
     "from": 0.2,
     "to": 0.3,
-    "n": 3430,
+    "n": 3595,
     "predicted": 0.248,
-    "actual": 0.24
+    "actual": 0.245
    },
    {
     "from": 0.3,
     "to": 0.4,
-    "n": 2752,
+    "n": 2875,
     "predicted": 0.348,
     "actual": 0.347
    },
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 2483,
+    "n": 2607,
     "predicted": 0.448,
-    "actual": 0.45
+    "actual": 0.453
    },
    {
     "from": 0.5,
     "to": 0.6,
-    "n": 2594,
+    "n": 2699,
     "predicted": 0.551,
-    "actual": 0.557
+    "actual": 0.552
    },
    {
     "from": 0.6,
     "to": 0.7,
-    "n": 2444,
-    "predicted": 0.649,
+    "n": 2580,
+    "predicted": 0.648,
     "actual": 0.653
    },
    {
     "from": 0.7,
     "to": 0.8,
-    "n": 2755,
+    "n": 2898,
     "predicted": 0.751,
     "actual": 0.758
    },
    {
     "from": 0.8,
     "to": 0.9,
-    "n": 2707,
+    "n": 2830,
     "predicted": 0.848,
-    "actual": 0.858
+    "actual": 0.861
    },
    {
     "from": 0.9,
     "to": 1.0,
-    "n": 1198,
-    "predicted": 0.931,
-    "actual": 0.933
+    "n": 1259,
+    "predicted": 0.93,
+    "actual": 0.931
    }
   ]
  },
  "paper_bets": {
   "value": {
+   "n": 3,
+   "hit_rate": 0.6667,
+   "pnl_per_contract": 0.52,
+   "roi": 0.3662
+  },
+  "lean_or_better": {
    "n": 5,
    "hit_rate": 0.8,
    "pnl_per_contract": 0.92,
    "roi": 0.3087
-  },
-  "lean_or_better": {
-   "n": 18,
-   "hit_rate": 0.6111,
-   "pnl_per_contract": 0.48,
-   "roi": 0.0472
   }
  }
 }
