@@ -1121,9 +1121,11 @@
     "strength": "lean",
     "ticker": "KXNFLRSHYDS-26DEC03KCLAR-KCPMAHOMES15-20",
     "team": "KC",
-    "won": null,
+    "won": false,
     "close": 0.705,
-    "clv": -0.005
+    "clv": -0.005,
+    "status": "lost",
+    "pnl": -0.73
    },
    {
     "athlete_id": "4710855",
@@ -1138,9 +1140,11 @@
     "strength": "lean",
     "ticker": "KXNFLREC-26DEC03KCLAR-LARKMUMPFIELD4-5",
     "team": "LAR",
-    "won": null,
+    "won": true,
     "close": 0.695,
-    "clv": 0.005
+    "clv": 0.005,
+    "status": "won",
+    "pnl": 0.29
    },
    {
     "athlete_id": "4242557",
@@ -1155,12 +1159,21 @@
     "strength": "lean",
     "ticker": "KXNFLRECYDS-26DEC03KCLAR-LARCPARKINSON84-30",
     "team": "LAR",
-    "won": null,
+    "won": true,
     "close": 0.655,
-    "clv": -0.005
+    "clv": -0.005,
+    "status": "won",
+    "pnl": 0.32
    }
   ],
-  "result": null,
-  "close_at": "2026-12-04T01:05:00+00:00"
+  "result": {
+   "home_score": 10,
+   "away_score": 17,
+   "home_won": false
+  },
+  "close_at": "2026-12-04T01:05:00+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  }
 ]

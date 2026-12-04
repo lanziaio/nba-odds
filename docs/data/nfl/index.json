@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:14:39+00:00",
+ "generated_at": "2026-12-04T05:15:00+00:00",
  "sport": "nfl",
  "slate_label": "Week 13, 2026",
  "slate": [
@@ -58,9 +58,11 @@
       "strength": "lean",
       "ticker": "KXNFLRSHYDS-26DEC03KCLAR-KCPMAHOMES15-20",
       "team": "KC",
-      "won": null,
+      "won": false,
       "close": 0.705,
-      "clv": -0.005
+      "clv": -0.005,
+      "status": "lost",
+      "pnl": -0.73
      },
      {
       "athlete_id": "4710855",
@@ -75,9 +77,11 @@
       "strength": "lean",
       "ticker": "KXNFLREC-26DEC03KCLAR-LARKMUMPFIELD4-5",
       "team": "LAR",
-      "won": null,
+      "won": true,
       "close": 0.695,
-      "clv": 0.005
+      "clv": 0.005,
+      "status": "won",
+      "pnl": 0.29
      },
      {
       "athlete_id": "4242557",
@@ -92,18 +96,27 @@
       "strength": "lean",
       "ticker": "KXNFLRECYDS-26DEC03KCLAR-LARCPARKINSON84-30",
       "team": "LAR",
-      "won": null,
+      "won": true,
       "close": 0.655,
-      "clv": -0.005
+      "clv": -0.005,
+      "status": "won",
+      "pnl": 0.32
      }
     ],
-    "result": null,
-    "close_at": "2026-12-04T01:05:00+00:00"
+    "result": {
+     "home_score": 10,
+     "away_score": 17,
+     "home_won": false
+    },
+    "close_at": "2026-12-04T01:05:00+00:00",
+    "model_pick_correct": true,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "DET -5.5",
     "home_spread": 5.5,
     "total": 54.5,
@@ -134,7 +147,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "CHI -3",
     "home_spread": -3.0,
     "total": 44.5,
@@ -165,7 +178,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "CIN -7",
     "home_spread": 7.0,
     "total": 42.5,
@@ -196,7 +209,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "WSH -3.5",
     "home_spread": 3.5,
     "total": 43.5,
@@ -227,7 +240,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "GB -5.5",
     "home_spread": 5.5,
     "total": 43.5,
@@ -258,7 +271,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "SF -6.5",
     "home_spread": 6.5,
     "total": 46.5,
@@ -289,7 +302,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "TB -6",
     "home_spread": -6.0,
     "total": 41.5,
@@ -320,7 +333,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "DEN -16.5",
     "home_spread": -16.5,
     "total": 36.5,
@@ -351,7 +364,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "PHI -4.5",
     "home_spread": 4.5,
     "total": 38.5,
@@ -382,7 +395,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "MIN -7",
     "home_spread": -7.0,
     "total": 44.5,
@@ -413,12 +426,12 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "BUF -8.5",
     "home_spread": 8.5,
     "total": 44.5,
-    "home_ml": 402,
-    "away_ml": -529,
+    "home_ml": 403,
+    "away_ml": -531,
     "home_ml_open": -115,
     "away_ml_open": -105
    },
@@ -444,7 +457,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "HOU -2.5",
     "home_spread": 2.5,
     "total": 37.5,
@@ -475,7 +488,7 @@
   },
   {
    "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "details": "SEA -6.5",
     "home_spread": -6.5,
     "total": 51.5,
@@ -506,26 +519,26 @@
   }
  ],
  "track_record": {
-  "games": 23,
+  "games": 24,
   "model": {
-   "n": 23,
-   "brier": 0.2604,
-   "accuracy": 0.5217
+   "n": 24,
+   "brier": 0.2599,
+   "accuracy": 0.5417
   },
   "vegas": {
-   "n": 23,
-   "brier": 0.2682,
-   "accuracy": 0.4783
+   "n": 24,
+   "brier": 0.2673,
+   "accuracy": 0.5
   },
   "stats_only": {
-   "n": 23,
-   "brier": 0.2418,
-   "accuracy": 0.5652
+   "n": 24,
+   "brier": 0.2423,
+   "accuracy": 0.5417
   },
   "kalshi": {
-   "n": 23,
-   "brier": 0.2689,
-   "accuracy": 0.5217
+   "n": 24,
+   "brier": 0.2684,
+   "accuracy": 0.5
   },
   "value_bets": {
    "n": 0,
@@ -540,10 +553,10 @@
     "pnl_per_contract": -1.48
    },
    "lean": {
-    "n": 21,
-    "hit_rate": 0.619,
-    "expected_hit_rate": 0.6518,
-    "pnl_per_contract": 0.11
+    "n": 24,
+    "hit_rate": 0.625,
+    "expected_hit_rate": 0.6618,
+    "pnl_per_contract": -0.01
    }
   },
   "clv": {
@@ -552,19 +565,19 @@
    "beat_close": 0.3333
   },
   "calibration": {
-   "lines": 7373,
-   "games": 23,
+   "lines": 7711,
+   "games": 24,
    "model": {
-    "brier": 0.164,
-    "log_loss": 0.5002
+    "brier": 0.1636,
+    "log_loss": 0.4995
    },
    "market": {
-    "brier": 0.148,
-    "log_loss": 0.4545
+    "brier": 0.1477,
+    "log_loss": 0.4534
    },
    "blend": {
-    "brier": 0.149,
-    "log_loss": 0.4572
+    "brier": 0.1487,
+    "log_loss": 0.4561
    },
    "fitted_market_weight": 1.0,
    "market_weight_in_use": 0.85,
@@ -579,137 +592,137 @@
      {
       "from": 0,
       "to": 0.1,
-      "n": 1861,
+      "n": 1961,
       "predicted": 0.049,
-      "actual": 0.08
+      "actual": 0.079
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 1334,
+      "n": 1393,
       "predicted": 0.146,
-      "actual": 0.138
+      "actual": 0.137
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 917,
+      "n": 955,
       "predicted": 0.248,
-      "actual": 0.242
+      "actual": 0.243
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 664,
+      "n": 692,
       "predicted": 0.349,
-      "actual": 0.339
+      "actual": 0.338
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 566,
+      "n": 591,
       "predicted": 0.447,
-      "actual": 0.408
+      "actual": 0.415
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 517,
+      "n": 538,
       "predicted": 0.55,
       "actual": 0.493
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 443,
+      "n": 461,
       "predicted": 0.649,
-      "actual": 0.569
+      "actual": 0.577
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 415,
-      "predicted": 0.75,
-      "actual": 0.651
+      "n": 427,
+      "predicted": 0.749,
+      "actual": 0.649
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 325,
+      "n": 336,
       "predicted": 0.846,
-      "actual": 0.732
+      "actual": 0.726
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 122,
+      "n": 124,
       "predicted": 0.93,
-      "actual": 0.811
+      "actual": 0.806
      }
     ],
     "market": [
      {
       "from": 0,
       "to": 0.1,
-      "n": 2054,
+      "n": 2149,
       "predicted": 0.054,
-      "actual": 0.052
+      "actual": 0.05
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 1277,
+      "n": 1327,
       "predicted": 0.144,
       "actual": 0.137
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 835,
+      "n": 870,
       "predicted": 0.245,
-      "actual": 0.229
+      "actual": 0.226
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 652,
+      "n": 686,
       "predicted": 0.347,
-      "actual": 0.353
+      "actual": 0.351
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 550,
+      "n": 575,
       "predicted": 0.447,
       "actual": 0.435
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 518,
+      "n": 538,
       "predicted": 0.548,
-      "actual": 0.523
+      "actual": 0.526
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 487,
+      "n": 506,
       "predicted": 0.648,
-      "actual": 0.624
+      "actual": 0.625
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 438,
+      "n": 458,
       "predicted": 0.75,
-      "actual": 0.717
+      "actual": 0.712
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 318,
+      "n": 334,
       "predicted": 0.842,
-      "actual": 0.824
+      "actual": 0.82
      },
      {
       "from": 0.9,
@@ -723,72 +736,72 @@
      {
       "from": 0,
       "to": 0.1,
-      "n": 2058,
+      "n": 2152,
       "predicted": 0.055,
-      "actual": 0.055
+      "actual": 0.054
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 1267,
+      "n": 1321,
       "predicted": 0.145,
-      "actual": 0.132
+      "actual": 0.131
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 866,
+      "n": 903,
       "predicted": 0.247,
-      "actual": 0.236
+      "actual": 0.233
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 642,
+      "n": 671,
       "predicted": 0.349,
-      "actual": 0.357
+      "actual": 0.358
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 541,
+      "n": 569,
       "predicted": 0.448,
-      "actual": 0.442
+      "actual": 0.443
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 528,
+      "n": 547,
       "predicted": 0.549,
-      "actual": 0.517
+      "actual": 0.519
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 479,
-      "predicted": 0.65,
-      "actual": 0.635
+      "n": 497,
+      "predicted": 0.649,
+      "actual": 0.634
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 425,
-      "predicted": 0.751,
-      "actual": 0.713
+      "n": 445,
+      "predicted": 0.75,
+      "actual": 0.712
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 319,
+      "n": 333,
       "predicted": 0.842,
-      "actual": 0.799
+      "actual": 0.793
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 39,
+      "n": 40,
       "predicted": 0.918,
-      "actual": 0.949
+      "actual": 0.95
      }
     ]
    },
@@ -800,10 +813,10 @@
      "roi": -0.4086
     },
     "lean_or_better": {
-     "n": 135,
-     "hit_rate": 0.4296,
-     "pnl_per_contract": -14.03,
-     "roi": -0.2022
+     "n": 148,
+     "hit_rate": 0.4324,
+     "pnl_per_contract": -15.78,
+     "roi": -0.2053
     }
    }
   }
