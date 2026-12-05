@@ -6181,7 +6181,9 @@
    "edge": 0.0311,
    "ask": 0.49,
    "close": 0.475,
-   "clv": -0.015
+   "clv": -0.015,
+   "status": "won",
+   "pnl": 0.49
   },
   "prop_picks": [
    {
@@ -6197,13 +6199,22 @@
     "strength": "value",
     "ticker": "KXNBAPRA-26DEC04PHIATL-PHIJEMBIID21-35",
     "team": "PHI",
-    "won": null,
+    "won": false,
     "close": 0.355,
-    "clv": -0.005
+    "clv": -0.005,
+    "status": "lost",
+    "pnl": -0.38
    }
   ],
-  "result": null,
-  "close_at": "2026-12-04T23:55:59+00:00"
+  "result": {
+   "home_score": 107,
+   "away_score": 98,
+   "home_won": true
+  },
+  "close_at": "2026-12-04T23:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401909451",
