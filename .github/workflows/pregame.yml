@@ -3,8 +3,8 @@ name: pregame
 # GitHub's scheduled cron is best-effort and drops most */15 runs on busy days
 # (2026-11-15: 3 of ~40 fired, so the 4 PM NFL games, SNF and 6 NBA games got no
 # T-60 report). So a run doesn't just check once: after its first pass it sleeps
-# until the next report is due (scripts/next_wake.py), runs again, and before the
-# 6-hour job limit hands off to a fresh run of itself. The crons below only need
+# until the next report is due (scripts/next_wake.py), runs again, and when it
+# reaches the 6-hour job limit (never before) hands off to a fresh run of itself. The crons below only need
 # to start that chain once a day; the extra ones are backups.
 on:
   schedule:
@@ -68,14 +68,29 @@ jobs:
             settle)      python3 -m nba_odds settle || true; python3 -m nfl_odds settle || true; commit; exit 0 ;;
           esac
 
-          deadline=$(( $(date +%s) + 340*60 ))
+          started=$(date +%s)
+          deadline=$(( started + 340*60 ))
           pass || echo "::warning::first pass had a failure"
           while true; do
             wait_s=$(python3 scripts/next_wake.py || echo 600)
             if [ "$wait_s" = "none" ]; then echo "nothing pending in either league; done"; break; fi
             [ "$wait_s" -lt 120 ] && wait_s=120   # never spin on a game that keeps failing
-            if [ $(( $(date +%s) + wait_s )) -gt "$deadline" ]; then
-              echo "next wake in ${wait_s}s is past this job's limit; handing off"
+            remaining=$(( deadline - $(date +%s) ))
+            if [ "$wait_s" -gt "$remaining" ]; then
+              # The next report is due after this job's limit. Stay awake until the
+              # limit and only THEN hand off: handing off right away made every new
+              # run hand off again in seconds (2026-12-05: ~2,500 runs in a day).
+              if [ "$remaining" -gt 300 ]; then
+                echo "next wake in ${wait_s}s is past this job's limit; sleeping ${remaining}s, then handing off"
+                sleep "$remaining"
+                continue
+              fi
+              # Backstop: never hand off from a run that has barely started.
+              if [ $(( $(date +%s) - started )) -lt 1800 ]; then
+                echo "::error::refusing to hand off a run that started less than 30 min ago"
+                exit 1
+              fi
+              echo "job limit reached with the next wake ${wait_s}s away; handing off"
               gh workflow run pregame.yml --ref "${GITHUB_REF_NAME}" -f mode=chain
               break
             fi
