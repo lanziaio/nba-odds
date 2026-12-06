@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:30:00+00:00",
+ "generated_at": "2026-12-06T22:05:00+00:00",
  "sport": "nfl",
  "slate_label": "Week 13, 2026",
  "slate": [
@@ -156,8 +156,15 @@
     "pick": "DET",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-06T17:55:59+00:00"
+    "result": {
+     "home_score": 12,
+     "away_score": 20,
+     "home_won": false
+    },
+    "close_at": "2026-12-06T17:55:59+00:00",
+    "model_pick_correct": true,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -202,8 +209,15 @@
     "pick": "CHI",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-06T17:55:59+00:00"
+    "result": {
+     "home_score": 27,
+     "away_score": 9,
+     "home_won": true
+    },
+    "close_at": "2026-12-06T17:55:59+00:00",
+    "model_pick_correct": true,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -248,8 +262,15 @@
     "pick": "CIN",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-06T17:55:59+00:00"
+    "result": {
+     "home_score": 27,
+     "away_score": 10,
+     "home_won": true
+    },
+    "close_at": "2026-12-06T17:55:59+00:00",
+    "model_pick_correct": false,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -294,8 +315,15 @@
     "pick": "WSH",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-06T17:55:59+00:00"
+    "result": {
+     "home_score": 27,
+     "away_score": 20,
+     "home_won": true
+    },
+    "close_at": "2026-12-06T17:55:59+00:00",
+    "model_pick_correct": false,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -340,8 +368,15 @@
     "pick": "GB",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-06T17:55:59+00:00"
+    "result": {
+     "home_score": 20,
+     "away_score": 33,
+     "home_won": false
+    },
+    "close_at": "2026-12-06T17:55:59+00:00",
+    "model_pick_correct": true,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -399,9 +434,11 @@
       "strength": "lean",
       "ticker": "KXNFLRSHYDS-26DEC06SFNYG-NYGDSINGLETARY26-60",
       "team": "NYG",
-      "won": null,
+      "won": true,
       "close": 0.725,
-      "clv": -0.015
+      "clv": -0.015,
+      "status": "won",
+      "pnl": 0.24
      },
      {
       "athlete_id": "4040655",
@@ -416,13 +453,22 @@
       "strength": "lean",
       "ticker": "KXNFLRECYDS-26DEC06SFNYG-NYGDMOONEY17-25",
       "team": "NYG",
-      "won": null,
+      "won": false,
       "close": 0.595,
-      "clv": -0.005
+      "clv": -0.005,
+      "status": "lost",
+      "pnl": -0.62
      }
     ],
-    "result": null,
-    "close_at": "2026-12-06T17:55:59+00:00"
+    "result": {
+     "home_score": 23,
+     "away_score": 33,
+     "home_won": false
+    },
+    "close_at": "2026-12-06T17:55:59+00:00",
+    "model_pick_correct": true,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -467,8 +513,15 @@
     "pick": "TB",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-06T17:55:59+00:00"
+    "result": {
+     "home_score": 20,
+     "away_score": 12,
+     "home_won": true
+    },
+    "close_at": "2026-12-06T17:55:59+00:00",
+    "model_pick_correct": true,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -641,7 +694,7 @@
    "event_id": "401873105",
    "tip": "2026-12-06T21:25:00+00:00",
    "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "home": {
     "abbr": "NE",
     "name": "New England Patriots",
@@ -755,26 +808,26 @@
   }
  ],
  "track_record": {
-  "games": 24,
+  "games": 31,
   "model": {
-   "n": 24,
-   "brier": 0.2599,
-   "accuracy": 0.5417
+   "n": 31,
+   "brier": 0.2478,
+   "accuracy": 0.5806
   },
   "vegas": {
-   "n": 24,
-   "brier": 0.2673,
-   "accuracy": 0.5
+   "n": 31,
+   "brier": 0.2526,
+   "accuracy": 0.5484
   },
   "stats_only": {
-   "n": 24,
-   "brier": 0.2423,
-   "accuracy": 0.5417
+   "n": 31,
+   "brier": 0.2378,
+   "accuracy": 0.5484
   },
   "kalshi": {
-   "n": 24,
-   "brier": 0.2684,
-   "accuracy": 0.5
+   "n": 31,
+   "brier": 0.254,
+   "accuracy": 0.5484
   },
   "value_bets": {
    "n": 0,
@@ -789,10 +842,10 @@
     "pnl_per_contract": -1.48
    },
    "lean": {
-    "n": 24,
-    "hit_rate": 0.625,
-    "expected_hit_rate": 0.6618,
-    "pnl_per_contract": -0.01
+    "n": 26,
+    "hit_rate": 0.6154,
+    "expected_hit_rate": 0.6658,
+    "pnl_per_contract": -0.39
    }
   },
   "clv": {
@@ -801,19 +854,19 @@
    "beat_close": 0.2308
   },
   "calibration": {
-   "lines": 7711,
-   "games": 24,
+   "lines": 9832,
+   "games": 31,
    "model": {
-    "brier": 0.1636,
-    "log_loss": 0.4995
+    "brier": 0.1639,
+    "log_loss": 0.5002
    },
    "market": {
-    "brier": 0.1477,
-    "log_loss": 0.4534
+    "brier": 0.1496,
+    "log_loss": 0.4584
    },
    "blend": {
-    "brier": 0.1487,
-    "log_loss": 0.4561
+    "brier": 0.1504,
+    "log_loss": 0.4605
    },
    "fitted_market_weight": 1.0,
    "market_weight_in_use": 0.85,
@@ -828,231 +881,231 @@
      {
       "from": 0,
       "to": 0.1,
-      "n": 1961,
-      "predicted": 0.049,
-      "actual": 0.079
+      "n": 2401,
+      "predicted": 0.05,
+      "actual": 0.077
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 1393,
+      "n": 1768,
       "predicted": 0.146,
-      "actual": 0.137
+      "actual": 0.144
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 955,
-      "predicted": 0.248,
-      "actual": 0.243
+      "n": 1225,
+      "predicted": 0.249,
+      "actual": 0.242
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 692,
+      "n": 888,
       "predicted": 0.349,
-      "actual": 0.338
+      "actual": 0.33
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 591,
-      "predicted": 0.447,
-      "actual": 0.415
+      "n": 763,
+      "predicted": 0.448,
+      "actual": 0.406
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 538,
+      "n": 671,
       "predicted": 0.55,
-      "actual": 0.493
+      "actual": 0.48
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 461,
-      "predicted": 0.649,
-      "actual": 0.577
+      "n": 594,
+      "predicted": 0.65,
+      "actual": 0.579
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 427,
+      "n": 533,
       "predicted": 0.749,
-      "actual": 0.649
+      "actual": 0.662
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 336,
-      "predicted": 0.846,
-      "actual": 0.726
+      "n": 441,
+      "predicted": 0.847,
+      "actual": 0.746
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 124,
+      "n": 158,
       "predicted": 0.93,
-      "actual": 0.806
+      "actual": 0.791
      }
     ],
     "market": [
      {
       "from": 0,
       "to": 0.1,
-      "n": 2149,
+      "n": 2708,
       "predicted": 0.054,
-      "actual": 0.05
+      "actual": 0.052
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 1327,
+      "n": 1671,
       "predicted": 0.144,
-      "actual": 0.137
+      "actual": 0.143
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 870,
+      "n": 1099,
       "predicted": 0.245,
-      "actual": 0.226
+      "actual": 0.234
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 686,
-      "predicted": 0.347,
+      "n": 858,
+      "predicted": 0.346,
       "actual": 0.351
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 575,
-      "predicted": 0.447,
-      "actual": 0.435
+      "n": 737,
+      "predicted": 0.446,
+      "actual": 0.436
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 538,
-      "predicted": 0.548,
-      "actual": 0.526
+      "n": 684,
+      "predicted": 0.547,
+      "actual": 0.52
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 506,
+      "n": 641,
       "predicted": 0.648,
-      "actual": 0.625
+      "actual": 0.624
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 458,
-      "predicted": 0.75,
-      "actual": 0.712
+      "n": 583,
+      "predicted": 0.749,
+      "actual": 0.71
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 334,
+      "n": 418,
       "predicted": 0.842,
-      "actual": 0.82
+      "actual": 0.825
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 35,
-      "predicted": 0.921,
-      "actual": 0.914
+      "n": 43,
+      "predicted": 0.92,
+      "actual": 0.907
      }
     ],
     "blend": [
      {
       "from": 0,
       "to": 0.1,
-      "n": 2152,
+      "n": 2704,
       "predicted": 0.055,
-      "actual": 0.054
+      "actual": 0.055
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 1321,
+      "n": 1672,
       "predicted": 0.145,
-      "actual": 0.131
+      "actual": 0.138
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 903,
+      "n": 1128,
       "predicted": 0.247,
-      "actual": 0.233
+      "actual": 0.24
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 671,
+      "n": 861,
       "predicted": 0.349,
       "actual": 0.358
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 569,
+      "n": 718,
       "predicted": 0.448,
-      "actual": 0.443
+      "actual": 0.44
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 547,
-      "predicted": 0.549,
-      "actual": 0.519
+      "n": 684,
+      "predicted": 0.548,
+      "actual": 0.51
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 497,
-      "predicted": 0.649,
-      "actual": 0.634
+      "n": 640,
+      "predicted": 0.648,
+      "actual": 0.63
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 445,
+      "n": 565,
       "predicted": 0.75,
-      "actual": 0.712
+      "actual": 0.71
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 333,
+      "n": 421,
       "predicted": 0.842,
-      "actual": 0.793
+      "actual": 0.808
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 40,
+      "n": 49,
       "predicted": 0.918,
-      "actual": 0.95
+      "actual": 0.918
      }
     ]
    },
    "paper_bets": {
     "value": {
-     "n": 16,
-     "hit_rate": 0.3125,
-     "pnl_per_contract": -3.24,
-     "roi": -0.4086
+     "n": 19,
+     "hit_rate": 0.2632,
+     "pnl_per_contract": -4.68,
+     "roi": -0.5027
     },
     "lean_or_better": {
-     "n": 148,
-     "hit_rate": 0.4324,
-     "pnl_per_contract": -15.78,
-     "roi": -0.2053
+     "n": 178,
+     "hit_rate": 0.4382,
+     "pnl_per_contract": -17.47,
+     "roi": -0.19
     }
    }
   }

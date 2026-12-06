@@ -1189,8 +1189,15 @@
   "pick": "DET",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-06T17:55:59+00:00"
+  "result": {
+   "home_score": 12,
+   "away_score": 20,
+   "home_won": false
+  },
+  "close_at": "2026-12-06T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873100",
@@ -1205,8 +1212,15 @@
   "pick": "CHI",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-06T17:55:59+00:00"
+  "result": {
+   "home_score": 27,
+   "away_score": 9,
+   "home_won": true
+  },
+  "close_at": "2026-12-06T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873097",
@@ -1221,8 +1235,15 @@
   "pick": "CIN",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-06T17:55:59+00:00"
+  "result": {
+   "home_score": 27,
+   "away_score": 10,
+   "home_won": true
+  },
+  "close_at": "2026-12-06T17:55:59+00:00",
+  "model_pick_correct": false,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873102",
@@ -1237,8 +1258,15 @@
   "pick": "WSH",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-06T17:55:59+00:00"
+  "result": {
+   "home_score": 27,
+   "away_score": 20,
+   "home_won": true
+  },
+  "close_at": "2026-12-06T17:55:59+00:00",
+  "model_pick_correct": false,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873099",
@@ -1253,8 +1281,15 @@
   "pick": "GB",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-06T17:55:59+00:00"
+  "result": {
+   "home_score": 20,
+   "away_score": 33,
+   "home_won": false
+  },
+  "close_at": "2026-12-06T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873095",
@@ -1282,9 +1317,11 @@
     "strength": "lean",
     "ticker": "KXNFLRSHYDS-26DEC06SFNYG-NYGDSINGLETARY26-60",
     "team": "NYG",
-    "won": null,
+    "won": true,
     "close": 0.725,
-    "clv": -0.015
+    "clv": -0.015,
+    "status": "won",
+    "pnl": 0.24
    },
    {
     "athlete_id": "4040655",
@@ -1299,13 +1336,22 @@
     "strength": "lean",
     "ticker": "KXNFLRECYDS-26DEC06SFNYG-NYGDMOONEY17-25",
     "team": "NYG",
-    "won": null,
+    "won": false,
     "close": 0.595,
-    "clv": -0.005
+    "clv": -0.005,
+    "status": "lost",
+    "pnl": -0.62
    }
   ],
-  "result": null,
-  "close_at": "2026-12-06T17:55:59+00:00"
+  "result": {
+   "home_score": 23,
+   "away_score": 33,
+   "home_won": false
+  },
+  "close_at": "2026-12-06T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873101",
@@ -1320,8 +1366,15 @@
   "pick": "TB",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-06T17:55:59+00:00"
+  "result": {
+   "home_score": 20,
+   "away_score": 12,
+   "home_won": true
+  },
+  "close_at": "2026-12-06T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873103",
