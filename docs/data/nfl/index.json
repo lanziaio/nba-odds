@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:47:07+00:00",
+ "generated_at": "2026-12-06T19:51:59+00:00",
  "sport": "nfl",
  "slate_label": "Week 13, 2026",
  "slate": [
@@ -128,7 +128,7 @@
    "event_id": "401873098",
    "tip": "2026-12-06T18:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "ATL",
     "name": "Atlanta Falcons",
@@ -477,8 +477,8 @@
     "details": "DEN -16.5",
     "home_spread": -16.5,
     "total": 36.5,
-    "home_ml": -2000,
-    "away_ml": 1040,
+    "home_ml": -1840,
+    "away_ml": 990,
     "home_ml_open": -500,
     "away_ml_open": 380
    },
@@ -498,9 +498,23 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-06T19:50:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401873103",
+    "tip": "2026-12-06T21:05:00+00:00",
+    "preview": false,
+    "home": "DEN",
+    "away": "MIA",
+    "p_home_final": 0.8845,
+    "p_home_stats": 0.7572,
+    "p_home_market": 0.911802145844699,
+    "p_home_kalshi": 0.915,
+    "pick": "DEN",
+    "best_value": null,
+    "prop_picks": [],
+    "result": null
+   }
   },
   {
    "odds": {
@@ -508,8 +522,8 @@
     "details": "PHI -3.5",
     "home_spread": 3.5,
     "total": 38.5,
-    "home_ml": 173,
-    "away_ml": -207,
+    "home_ml": 169,
+    "away_ml": -202,
     "home_ml_open": 330,
     "away_ml_open": -425
    },
@@ -529,9 +543,39 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-06T19:50:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401873104",
+    "tip": "2026-12-06T21:05:00+00:00",
+    "preview": false,
+    "home": "ARI",
+    "away": "PHI",
+    "p_home_final": 0.3533,
+    "p_home_stats": 0.3417,
+    "p_home_market": 0.3572357992855284,
+    "p_home_kalshi": 0.345,
+    "pick": "PHI",
+    "best_value": null,
+    "prop_picks": [
+     {
+      "athlete_id": "3929630",
+      "name": "Saquon Barkley",
+      "stat": "rec",
+      "line": 2,
+      "side": "no",
+      "label": "Saquon Barkley under 2 receptions",
+      "p": 0.6904,
+      "ask": 0.65,
+      "edge": 0.0204,
+      "strength": "lean",
+      "ticker": "KXNFLREC-26DEC06PHIARI-PHISBARKLEY26-2",
+      "team": "PHI",
+      "won": null
+     }
+    ],
+    "result": null
+   }
   },
   {
    "odds": {
