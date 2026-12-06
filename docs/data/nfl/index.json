@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:51:59+00:00",
+ "generated_at": "2026-12-06T20:12:00+00:00",
  "sport": "nfl",
  "slate_label": "Week 13, 2026",
  "slate": [
@@ -174,7 +174,7 @@
    "event_id": "401873100",
    "tip": "2026-12-06T18:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "CHI",
     "name": "Chicago Bears",
@@ -220,7 +220,7 @@
    "event_id": "401873097",
    "tip": "2026-12-06T18:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "CLE",
     "name": "Cleveland Browns",
@@ -477,8 +477,8 @@
     "details": "DEN -16.5",
     "home_spread": -16.5,
     "total": 36.5,
-    "home_ml": -1840,
-    "away_ml": 990,
+    "home_ml": -1880,
+    "away_ml": 1000,
     "home_ml_open": -500,
     "away_ml_open": 380
    },
@@ -522,8 +522,8 @@
     "details": "PHI -3.5",
     "home_spread": 3.5,
     "total": 38.5,
-    "home_ml": 169,
-    "away_ml": -202,
+    "home_ml": 168,
+    "away_ml": -201,
     "home_ml_open": 330,
     "away_ml_open": -425
    },
@@ -583,8 +583,8 @@
     "details": "MIN -6.5",
     "home_spread": -6.5,
     "total": 44.5,
-    "home_ml": -297,
-    "away_ml": 242,
+    "home_ml": -289,
+    "away_ml": 236,
     "home_ml_open": -198,
     "away_ml_open": 164
    },
@@ -604,9 +604,23 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-06T20:10:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401873106",
+    "tip": "2026-12-06T21:25:00+00:00",
+    "preview": false,
+    "home": "MIN",
+    "away": "CAR",
+    "p_home_final": 0.683,
+    "p_home_stats": 0.5806,
+    "p_home_market": 0.713979000617629,
+    "p_home_kalshi": 0.725,
+    "pick": "MIN",
+    "best_value": null,
+    "prop_picks": [],
+    "result": null
+   }
   },
   {
    "odds": {
@@ -614,8 +628,8 @@
     "details": "BUF -8.5",
     "home_spread": 8.5,
     "total": 44.5,
-    "home_ml": 350,
-    "away_ml": -449,
+    "home_ml": 358,
+    "away_ml": -461,
     "home_ml_open": -115,
     "away_ml_open": -105
    },
@@ -635,9 +649,39 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-06T20:10:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401873105",
+    "tip": "2026-12-06T21:25:00+00:00",
+    "preview": false,
+    "home": "NE",
+    "away": "BUF",
+    "p_home_final": 0.2341,
+    "p_home_stats": 0.3174,
+    "p_home_market": 0.20992523518361908,
+    "p_home_kalshi": 0.205,
+    "pick": "BUF",
+    "best_value": null,
+    "prop_picks": [
+     {
+      "athlete_id": "4240391",
+      "name": "Tommy DeVito",
+      "stat": "rush_yds",
+      "line": 30,
+      "side": "no",
+      "label": "Tommy DeVito under 30 rushing yds",
+      "p": 0.7854,
+      "ask": 0.74,
+      "edge": 0.0254,
+      "strength": "lean",
+      "ticker": "KXNFLRSHYDS-26DEC06BUFNE-NETDEVITO16-30",
+      "team": "NE",
+      "won": null
+     }
+    ],
+    "result": null
+   }
   },
   {
    "odds": {
