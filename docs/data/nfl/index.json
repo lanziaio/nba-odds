@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:13:15+00:00",
+ "generated_at": "2026-12-07T00:05:00+00:00",
  "sport": "nfl",
  "slate_label": "Week 13, 2026",
  "slate": [
@@ -537,19 +537,19 @@
    },
    "event_id": "401873103",
    "tip": "2026-12-06T21:05:00+00:00",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "state": "post",
+   "status": "STATUS_FINAL",
    "home": {
     "abbr": "DEN",
     "name": "Denver Broncos",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-    "score": null
+    "score": 41
    },
    "away": {
     "abbr": "MIA",
     "name": "Miami Dolphins",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-    "score": null
+    "score": 10
    },
    "has_report": true,
    "report_at": "2026-12-06T19:50:00+00:00",
@@ -750,8 +750,8 @@
     "details": "HOU -2.5",
     "home_spread": 2.5,
     "total": 36.5,
-    "home_ml": 111,
-    "away_ml": -131,
+    "home_ml": 110,
+    "away_ml": -130,
     "home_ml_open": -102,
     "away_ml_open": -118
    },
@@ -771,9 +771,39 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-07T00:05:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401873107",
+    "tip": "2026-12-07T01:20:00+00:00",
+    "preview": false,
+    "home": "PIT",
+    "away": "HOU",
+    "p_home_final": 0.4803,
+    "p_home_stats": 0.5497,
+    "p_home_market": 0.4572564612326044,
+    "p_home_kalshi": 0.455,
+    "pick": "HOU",
+    "best_value": null,
+    "prop_picks": [
+     {
+      "athlete_id": "3116407",
+      "name": "Mason Rudolph",
+      "stat": "rush_yds",
+      "line": 15,
+      "side": "no",
+      "label": "Mason Rudolph under 15 rushing yds",
+      "p": 0.8029,
+      "ask": 0.76,
+      "edge": 0.0229,
+      "strength": "lean",
+      "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITMRUDOLPH2-15",
+      "team": "PIT",
+      "won": null
+     }
+    ],
+    "result": null
+   }
   },
   {
    "odds": {
