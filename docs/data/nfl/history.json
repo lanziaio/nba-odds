@@ -1389,8 +1389,15 @@
   "pick": "DEN",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-06T21:01:00+00:00"
+  "result": {
+   "home_score": 41,
+   "away_score": 10,
+   "home_won": true
+  },
+  "close_at": "2026-12-06T21:01:00+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873104",
@@ -1418,13 +1425,22 @@
     "strength": "lean",
     "ticker": "KXNFLREC-26DEC06PHIARI-PHISBARKLEY26-2",
     "team": "PHI",
-    "won": null,
+    "won": true,
     "close": 0.645,
-    "clv": -0.005
+    "clv": -0.005,
+    "status": "won",
+    "pnl": 0.33
    }
   ],
-  "result": null,
-  "close_at": "2026-12-06T21:01:00+00:00"
+  "result": {
+   "home_score": 39,
+   "away_score": 38,
+   "home_won": true
+  },
+  "close_at": "2026-12-06T21:01:00+00:00",
+  "model_pick_correct": false,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873106",
@@ -1502,9 +1518,12 @@
     "strength": "lean",
     "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITMRUDOLPH2-15",
     "team": "PIT",
-    "won": null
+    "won": null,
+    "close": 0.735,
+    "clv": -0.025
    }
   ],
-  "result": null
+  "result": null,
+  "close_at": "2026-12-07T01:16:00+00:00"
  }
 ]
