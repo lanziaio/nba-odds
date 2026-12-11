@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:19:59+00:00",
+ "generated_at": "2026-12-11T01:47:03+00:00",
  "slate_date_et": "20261210",
  "slate": [
   {
@@ -16,7 +16,7 @@
    "event_id": "401937107",
    "tip": "2026-12-11T00:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "CHA",
     "name": "Charlotte Hornets",
@@ -62,7 +62,7 @@
    "event_id": "401937108",
    "tip": "2026-12-11T00:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "ORL",
     "name": "Orlando Magic",
@@ -108,7 +108,7 @@
    "event_id": "401937109",
    "tip": "2026-12-11T00:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "WSH",
     "name": "Washington Wizards",
@@ -154,7 +154,7 @@
    "event_id": "401938680",
    "tip": "2026-12-11T00:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "PHI",
     "name": "Philadelphia 76ers",
@@ -200,7 +200,7 @@
    "event_id": "401937110",
    "tip": "2026-12-11T00:30:00+00:00",
    "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "home": {
     "abbr": "BKN",
     "name": "Brooklyn Nets",
@@ -253,7 +253,7 @@
    "event_id": "401937111",
    "tip": "2026-12-11T00:30:00+00:00",
    "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "home": {
     "abbr": "MIA",
     "name": "Miami Heat",
@@ -419,7 +419,8 @@
     "pick": "OKC",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-11T01:47:03+00:00"
    }
   },
   {
@@ -449,18 +450,32 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-11T01:45:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401937114",
+    "tip": "2026-12-11T03:00:00+00:00",
+    "preview": false,
+    "home": "GS",
+    "away": "DEN",
+    "p_home_final": 0.4783,
+    "p_home_stats": 0.5275,
+    "p_home_market": 0.4572564612326044,
+    "p_home_kalshi": 0.455,
+    "pick": "DEN",
+    "best_value": null,
+    "prop_picks": [],
+    "result": null
+   }
   },
   {
    "odds": {
     "provider": "Draft Kings",
-    "details": "LAL -6.5",
-    "home_spread": -6.5,
-    "total": 223.5,
-    "home_ml": -238,
-    "away_ml": 197,
+    "details": "LAL -5.5",
+    "home_spread": -5.5,
+    "total": 224.5,
+    "home_ml": -217,
+    "away_ml": 180,
     "home_ml_open": -235,
     "away_ml_open": 194
    },
@@ -480,9 +495,23 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-11T01:45:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401937115",
+    "tip": "2026-12-11T03:00:00+00:00",
+    "preview": false,
+    "home": "LAL",
+    "away": "UTAH",
+    "p_home_final": 0.6394,
+    "p_home_stats": 0.5966,
+    "p_home_market": 0.6571490374215877,
+    "p_home_kalshi": 0.68,
+    "pick": "LAL",
+    "best_value": null,
+    "prop_picks": [],
+    "result": null
+   }
   },
   {
    "odds": {
@@ -511,9 +540,23 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-11T01:45:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401937116",
+    "tip": "2026-12-11T03:00:00+00:00",
+    "preview": false,
+    "home": "SAC",
+    "away": "MIN",
+    "p_home_final": 0.1862,
+    "p_home_stats": 0.1276,
+    "p_home_market": 0.21693716856821468,
+    "p_home_kalshi": 0.195,
+    "pick": "MIN",
+    "best_value": null,
+    "prop_picks": [],
+    "result": null
+   }
   },
   {
    "odds": {
