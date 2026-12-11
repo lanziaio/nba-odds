@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:55:59+00:00",
+ "generated_at": "2026-12-11T03:04:59+00:00",
  "slate_date_et": "20261210",
  "slate": [
   {
@@ -44,8 +44,15 @@
     "pick": "NY",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-10T23:46:59+00:00"
+    "result": {
+     "home_score": 103,
+     "away_score": 114,
+     "home_won": false
+    },
+    "close_at": "2026-12-10T23:46:59+00:00",
+    "model_pick_correct": true,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -90,8 +97,15 @@
     "pick": "ORL",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-10T23:46:59+00:00"
+    "result": {
+     "home_score": 101,
+     "away_score": 106,
+     "home_won": false
+    },
+    "close_at": "2026-12-10T23:46:59+00:00",
+    "model_pick_correct": false,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -136,8 +150,15 @@
     "pick": "IND",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-10T23:46:59+00:00"
+    "result": {
+     "home_score": 106,
+     "away_score": 105,
+     "home_won": true
+    },
+    "close_at": "2026-12-10T23:46:59+00:00",
+    "model_pick_correct": false,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -182,8 +203,15 @@
     "pick": "PHI",
     "best_value": null,
     "prop_picks": [],
-    "result": null,
-    "close_at": "2026-12-10T23:46:59+00:00"
+    "result": {
+     "home_score": 93,
+     "away_score": 110,
+     "home_won": false
+    },
+    "close_at": "2026-12-10T23:46:59+00:00",
+    "model_pick_correct": false,
+    "graded": true,
+    "lines_graded": true
    }
   },
   {
@@ -200,7 +228,7 @@
    "event_id": "401937110",
    "tip": "2026-12-11T00:30:00+00:00",
    "state": "in",
-   "status": "STATUS_END_PERIOD",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "BKN",
     "name": "Brooklyn Nets",
@@ -299,7 +327,7 @@
    "event_id": "401937112",
    "tip": "2026-12-11T01:00:00+00:00",
    "state": "in",
-   "status": "STATUS_END_PERIOD",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "MIL",
     "name": "Milwaukee Bucks",
@@ -472,11 +500,11 @@
   {
    "odds": {
     "provider": "Draft Kings",
-    "details": "LAL -5.5",
-    "home_spread": -5.5,
+    "details": "LAL -6.5",
+    "home_spread": -6.5,
     "total": 224.5,
-    "home_ml": -217,
-    "away_ml": 180,
+    "home_ml": -243,
+    "away_ml": 200,
     "home_ml_open": -235,
     "away_ml_open": 194
    },
@@ -608,26 +636,26 @@
   }
  ],
  "track_record": {
-  "games": 156,
+  "games": 160,
   "model": {
-   "n": 156,
-   "brier": 0.2256,
-   "accuracy": 0.6218
+   "n": 160,
+   "brier": 0.2295,
+   "accuracy": 0.6125
   },
   "vegas": {
-   "n": 155,
-   "brier": 0.228,
-   "accuracy": 0.6065
+   "n": 159,
+   "brier": 0.2318,
+   "accuracy": 0.5975
   },
   "stats_only": {
-   "n": 156,
-   "brier": 0.2286,
-   "accuracy": 0.6282
+   "n": 160,
+   "brier": 0.2326,
+   "accuracy": 0.6188
   },
   "kalshi": {
-   "n": 156,
-   "brier": 0.228,
-   "accuracy": 0.5962
+   "n": 160,
+   "brier": 0.2318,
+   "accuracy": 0.5875
   },
   "value_bets": {
    "n": 16,
@@ -654,19 +682,19 @@
    "beat_close": 0.4683
   },
   "calibration": {
-   "lines": 36403,
-   "games": 156,
+   "lines": 37388,
+   "games": 160,
    "model": {
-    "brier": 0.1697,
-    "log_loss": 0.5139
+    "brier": 0.1693,
+    "log_loss": 0.5128
    },
    "market": {
-    "brier": 0.1637,
-    "log_loss": 0.4967
+    "brier": 0.1635,
+    "log_loss": 0.496
    },
    "blend": {
-    "brier": 0.1637,
-    "log_loss": 0.4966
+    "brier": 0.1634,
+    "log_loss": 0.4959
    },
    "fitted_market_weight": 0.95,
    "market_weight_in_use": 0.95,
@@ -681,70 +709,70 @@
      {
       "from": 0,
       "to": 0.1,
-      "n": 6119,
+      "n": 6331,
       "predicted": 0.053,
-      "actual": 0.079
+      "actual": 0.078
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 5336,
+      "n": 5478,
       "predicted": 0.148,
-      "actual": 0.175
+      "actual": 0.176
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 4061,
+      "n": 4171,
       "predicted": 0.249,
       "actual": 0.275
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 3463,
+      "n": 3548,
       "predicted": 0.349,
-      "actual": 0.361
+      "actual": 0.363
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 2988,
-      "predicted": 0.45,
-      "actual": 0.47
+      "n": 3072,
+      "predicted": 0.449,
+      "actual": 0.469
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 3143,
+      "n": 3221,
       "predicted": 0.549,
       "actual": 0.574
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 3021,
+      "n": 3105,
       "predicted": 0.65,
-      "actual": 0.658
+      "actual": 0.66
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 3193,
+      "n": 3277,
       "predicted": 0.751,
-      "actual": 0.768
+      "actual": 0.77
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 2890,
+      "n": 2948,
       "predicted": 0.847,
-      "actual": 0.854
+      "actual": 0.855
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 1406,
+      "n": 1439,
       "predicted": 0.937,
       "actual": 0.917
      }
@@ -753,144 +781,144 @@
      {
       "from": 0,
       "to": 0.1,
-      "n": 4972,
+      "n": 5121,
       "predicted": 0.058,
       "actual": 0.055
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 5572,
+      "n": 5722,
       "predicted": 0.147,
       "actual": 0.15
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 4204,
+      "n": 4309,
       "predicted": 0.246,
       "actual": 0.24
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 3413,
+      "n": 3521,
       "predicted": 0.347,
-      "actual": 0.349
+      "actual": 0.346
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 3077,
+      "n": 3149,
       "predicted": 0.447,
-      "actual": 0.444
+      "actual": 0.445
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 3091,
+      "n": 3178,
       "predicted": 0.55,
-      "actual": 0.549
+      "actual": 0.548
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 3042,
+      "n": 3123,
       "predicted": 0.647,
-      "actual": 0.648
+      "actual": 0.649
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 3391,
+      "n": 3473,
       "predicted": 0.75,
-      "actual": 0.756
+      "actual": 0.757
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 3361,
+      "n": 3460,
       "predicted": 0.847,
       "actual": 0.86
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 1497,
+      "n": 1534,
       "predicted": 0.93,
-      "actual": 0.931
+      "actual": 0.932
      }
     ],
     "blend": [
      {
       "from": 0,
       "to": 0.1,
-      "n": 5122,
+      "n": 5276,
       "predicted": 0.059,
       "actual": 0.056
      },
      {
       "from": 0.1,
       "to": 0.2,
-      "n": 5569,
+      "n": 5718,
       "predicted": 0.149,
       "actual": 0.153
      },
      {
       "from": 0.2,
       "to": 0.3,
-      "n": 4170,
+      "n": 4272,
       "predicted": 0.248,
-      "actual": 0.244
+      "actual": 0.245
      },
      {
       "from": 0.3,
       "to": 0.4,
-      "n": 3392,
+      "n": 3500,
       "predicted": 0.348,
-      "actual": 0.348
+      "actual": 0.345
      },
      {
       "from": 0.4,
       "to": 0.5,
-      "n": 3035,
+      "n": 3106,
       "predicted": 0.448,
-      "actual": 0.45
+      "actual": 0.451
      },
      {
       "from": 0.5,
       "to": 0.6,
-      "n": 3138,
+      "n": 3225,
       "predicted": 0.551,
-      "actual": 0.55
+      "actual": 0.549
      },
      {
       "from": 0.6,
       "to": 0.7,
-      "n": 3031,
+      "n": 3115,
       "predicted": 0.649,
       "actual": 0.653
      },
      {
       "from": 0.7,
       "to": 0.8,
-      "n": 3392,
+      "n": 3475,
       "predicted": 0.751,
-      "actual": 0.757
+      "actual": 0.758
      },
      {
       "from": 0.8,
       "to": 0.9,
-      "n": 3320,
+      "n": 3419,
       "predicted": 0.848,
-      "actual": 0.862
+      "actual": 0.863
      },
      {
       "from": 0.9,
       "to": 1.0,
-      "n": 1451,
+      "n": 1484,
       "predicted": 0.93,
-      "actual": 0.93
+      "actual": 0.931
      }
     ]
    },
