@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:01:59+00:00",
+ "generated_at": "2026-12-11T00:25:59+00:00",
  "slate_date_et": "20261210",
  "slate": [
   {
@@ -15,8 +15,8 @@
    },
    "event_id": "401937107",
    "tip": "2026-12-11T00:00:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "CHA",
     "name": "Charlotte Hornets",
@@ -61,8 +61,8 @@
    },
    "event_id": "401937108",
    "tip": "2026-12-11T00:00:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "ORL",
     "name": "Orlando Magic",
@@ -107,8 +107,8 @@
    },
    "event_id": "401937109",
    "tip": "2026-12-11T00:00:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "WSH",
     "name": "Washington Wizards",
@@ -153,8 +153,8 @@
    },
    "event_id": "401938680",
    "tip": "2026-12-11T00:00:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "PHI",
     "name": "Philadelphia 76ers",
@@ -191,7 +191,7 @@
     "provider": "Draft Kings",
     "details": "NO -1.5",
     "home_spread": 1.5,
-    "total": 228.5,
+    "total": 226.5,
     "home_ml": 102,
     "away_ml": -120,
     "home_ml_open": -114,
@@ -230,10 +230,13 @@
      "side": "home",
      "team": "BKN",
      "edge": 0.0351,
-     "ask": 0.48
+     "ask": 0.48,
+     "close": 0.485,
+     "clv": 0.005
     },
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-11T00:25:59+00:00"
    }
   },
   {
@@ -278,7 +281,8 @@
     "pick": "MIA",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-11T00:25:59+00:00"
    }
   },
   {
@@ -438,7 +442,7 @@
     "provider": "Draft Kings",
     "details": "LAL -6.5",
     "home_spread": -6.5,
-    "total": 222.5,
+    "total": 223.5,
     "home_ml": -248,
     "away_ml": 205,
     "home_ml_open": -235,
@@ -469,7 +473,7 @@
     "provider": "Draft Kings",
     "details": "MIN -10.5",
     "home_spread": 10.5,
-    "total": 217.5,
+    "total": 216.5,
     "home_ml": 343,
     "away_ml": -440,
     "home_ml_open": 293,
@@ -569,9 +573,9 @@
    }
   },
   "clv": {
-   "n": 125,
+   "n": 126,
    "avg_clv": 0.0031,
-   "beat_close": 0.464
+   "beat_close": 0.4683
   },
   "calibration": {
    "lines": 36403,
