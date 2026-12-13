@@ -1610,8 +1610,15 @@
   "pick": "KC",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-13T17:55:59+00:00"
+  "result": {
+   "home_score": 30,
+   "away_score": 20,
+   "home_won": true
+  },
+  "close_at": "2026-12-13T17:55:59+00:00",
+  "model_pick_correct": false,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873110",
@@ -1639,13 +1646,22 @@
     "strength": "lean",
     "ticker": "KXNFLRSHYDS-26DEC13ATLCLE-CLERSANDERS23-50",
     "team": "CLE",
-    "won": null,
+    "won": false,
     "close": 0.765,
-    "clv": 0.005
+    "clv": 0.005,
+    "status": "lost",
+    "pnl": -0.78
    }
   ],
-  "result": null,
-  "close_at": "2026-12-13T17:55:59+00:00"
+  "result": {
+   "home_score": 27,
+   "away_score": 13,
+   "home_won": true
+  },
+  "close_at": "2026-12-13T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873117",
@@ -1673,13 +1689,22 @@
     "strength": "lean",
     "ticker": "KXNFLRECYDS-26DEC13TENDET-DETSVAKI33-40",
     "team": "DET",
-    "won": null,
+    "won": true,
     "close": 0.79,
-    "clv": -0.01
+    "clv": -0.01,
+    "status": "won",
+    "pnl": 0.18
    }
   ],
-  "result": null,
-  "close_at": "2026-12-13T17:55:59+00:00"
+  "result": {
+   "home_score": 31,
+   "away_score": 24,
+   "home_won": true
+  },
+  "close_at": "2026-12-13T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873111",
@@ -1707,9 +1732,11 @@
     "strength": "value",
     "ticker": "KXNFLRSHYDS-26DEC13CHIMIA-MIAJWRIGHT5-50",
     "team": "MIA",
-    "won": null,
+    "won": true,
     "close": 0.81,
-    "clv": 0.0
+    "clv": 0.0,
+    "status": "won",
+    "pnl": 0.17
    },
    {
     "athlete_id": "4685246",
@@ -1724,13 +1751,22 @@
     "strength": "lean",
     "ticker": "KXNFLRSHYDS-26DEC13CHIMIA-MIAKALLEN31-40",
     "team": "MIA",
-    "won": null,
+    "won": false,
     "close": 0.71,
-    "clv": -0.03
+    "clv": -0.03,
+    "status": "lost",
+    "pnl": -0.76
    }
   ],
-  "result": null,
-  "close_at": "2026-12-13T17:55:59+00:00"
+  "result": {
+   "home_score": 23,
+   "away_score": 29,
+   "home_won": false
+  },
+  "close_at": "2026-12-13T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873112",
@@ -1745,8 +1781,15 @@
   "pick": "DEN",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-13T17:55:59+00:00"
+  "result": {
+   "home_score": 22,
+   "away_score": 24,
+   "home_won": false
+  },
+  "close_at": "2026-12-13T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873114",
@@ -1761,8 +1804,15 @@
   "pick": "PHI",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-13T17:55:59+00:00"
+  "result": {
+   "home_score": 0,
+   "away_score": 27,
+   "home_won": false
+  },
+  "close_at": "2026-12-13T17:55:59+00:00",
+  "model_pick_correct": false,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873113",
@@ -1777,8 +1827,15 @@
   "pick": "HOU",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-13T17:55:59+00:00"
+  "result": {
+   "home_score": 22,
+   "away_score": 19,
+   "home_won": true
+  },
+  "close_at": "2026-12-13T17:55:59+00:00",
+  "model_pick_correct": false,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873115",
@@ -1793,8 +1850,15 @@
   "pick": "CAR",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-13T17:55:59+00:00"
+  "result": {
+   "home_score": 52,
+   "away_score": 35,
+   "home_won": true
+  },
+  "close_at": "2026-12-13T17:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873116",
@@ -1809,8 +1873,15 @@
   "pick": "BAL",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-13T17:55:59+00:00"
+  "result": {
+   "home_score": 32,
+   "away_score": 33,
+   "home_won": false
+  },
+  "close_at": "2026-12-13T17:55:59+00:00",
+  "model_pick_correct": false,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401873118",
