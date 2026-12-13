@@ -7060,13 +7060,22 @@
     "strength": "value",
     "ticker": "KXNBAPRA-26DEC12NYKMIA-NYKOANUNOBY8-25",
     "team": "NY",
-    "won": null,
+    "won": false,
     "close": 0.625,
-    "clv": 0.005
+    "clv": 0.005,
+    "status": "lost",
+    "pnl": -0.64
    }
   ],
-  "result": null,
-  "close_at": "2026-12-13T01:16:59+00:00"
+  "result": {
+   "home_score": 104,
+   "away_score": 98,
+   "home_won": true
+  },
+  "close_at": "2026-12-13T01:16:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401910095",
