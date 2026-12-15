@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:35:00+00:00",
+ "generated_at": "2026-12-15T01:46:59+00:00",
  "slate_date_et": "20261214",
  "slate": [
   {
@@ -154,7 +154,7 @@
    "event_id": "401910107",
    "tip": "2026-12-15T00:30:00+00:00",
    "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "home": {
     "abbr": "BOS",
     "name": "Boston Celtics",
@@ -264,7 +264,7 @@
    "event_id": "401910109",
    "tip": "2026-12-15T01:00:00+00:00",
    "state": "in",
-   "status": "STATUS_END_PERIOD",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "DAL",
     "name": "Dallas Mavericks",
@@ -355,8 +355,8 @@
    },
    "event_id": "401910111",
    "tip": "2026-12-15T01:30:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "HOU",
     "name": "Houston Rockets",
@@ -430,7 +430,8 @@
     "pick": "PHX",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-15T01:46:59+00:00"
    }
   },
   {
@@ -439,8 +440,8 @@
     "details": "MIN -5.5",
     "home_spread": 5.5,
     "total": 228.5,
-    "home_ml": 178,
-    "away_ml": -214,
+    "home_ml": 170,
+    "away_ml": -204,
     "home_ml_open": 182,
     "away_ml_open": -219
    },
@@ -475,7 +476,8 @@
     "pick": "MIN",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-15T01:46:59+00:00"
    }
   },
   {
@@ -505,9 +507,23 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-15T01:45:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401910114",
+    "tip": "2026-12-15T03:00:00+00:00",
+    "preview": false,
+    "home": "LAL",
+    "away": "NO",
+    "p_home_final": 0.694,
+    "p_home_stats": 0.6481,
+    "p_home_market": 0.7125755600331872,
+    "p_home_kalshi": 0.73,
+    "pick": "LAL",
+    "best_value": null,
+    "prop_picks": [],
+    "result": null
+   }
   }
  ],
  "track_record": {
