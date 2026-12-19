@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:34:59+00:00",
+ "generated_at": "2026-12-19T00:55:59+00:00",
  "slate_date_et": "20261218",
  "slate": [
   {
@@ -153,8 +153,8 @@
    },
    "event_id": "401910136",
    "tip": "2026-12-19T00:30:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "BOS",
     "name": "Boston Celtics",
@@ -199,8 +199,8 @@
    },
    "event_id": "401910137",
    "tip": "2026-12-19T00:30:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "BKN",
     "name": "Brooklyn Nets",
@@ -245,8 +245,8 @@
    },
    "event_id": "401910138",
    "tip": "2026-12-19T00:30:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "DET",
     "name": "Detroit Pistons",
@@ -283,9 +283,9 @@
     "provider": "DraftKings",
     "details": "MIA -9.5",
     "home_spread": -9.5,
-    "total": 231.5,
-    "home_ml": -406,
-    "away_ml": 319,
+    "total": 232.5,
+    "home_ml": -382,
+    "away_ml": 303,
     "home_ml_open": -516,
     "away_ml_open": 392
    },
@@ -320,7 +320,8 @@
     "pick": "MIA",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-19T00:55:59+00:00"
    }
   },
   {
@@ -328,7 +329,7 @@
     "provider": "DraftKings",
     "details": "HOU -5.5",
     "home_spread": 5.5,
-    "total": 223.5,
+    "total": 222.5,
     "home_ml": 177,
     "away_ml": -213,
     "home_ml_open": 133,
@@ -367,10 +368,13 @@
      "side": "home",
      "team": "MEM",
      "edge": 0.0537,
-     "ask": 0.34
+     "ask": 0.34,
+     "close": 0.345,
+     "clv": 0.005
     },
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-19T00:55:59+00:00"
    }
   },
   {
@@ -378,7 +382,7 @@
     "provider": "DraftKings",
     "details": "PHX -7.5",
     "home_spread": 7.5,
-    "total": 224.5,
+    "total": 223.5,
     "home_ml": 221,
     "away_ml": -270,
     "home_ml_open": 198,
@@ -415,7 +419,8 @@
     "pick": "PHX",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-19T00:55:59+00:00"
    }
   },
   {
@@ -460,7 +465,8 @@
     "pick": "MIN",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-19T00:55:59+00:00"
    }
   },
   {
@@ -505,7 +511,8 @@
     "pick": "NO",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-19T00:55:59+00:00"
    }
   },
   {
@@ -550,7 +557,8 @@
     "pick": "SA",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-19T00:55:59+00:00"
    }
   }
  ],
@@ -596,9 +604,9 @@
    }
   },
   "clv": {
-   "n": 135,
+   "n": 136,
    "avg_clv": 0.0026,
-   "beat_close": 0.4741
+   "beat_close": 0.4779
   },
   "calibration": {
    "lines": 49546,
