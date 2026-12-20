@@ -1,0 +1,4723 @@
+{
+ "sport": "nfl",
+ "event_id": "401873136",
+ "props": {
+  "source": "Kalshi player props",
+  "markets_found": 331,
+  "picks": {
+   "home": [],
+   "away": []
+  },
+  "players": {
+   "home": [
+    {
+     "athlete_id": "12483",
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "games": 13,
+     "avg": {
+      "pass_yds": 240.4,
+      "pass_td": 1.5,
+      "rush_yds": 1.9,
+      "rec_yds": 0.0,
+      "rec": 0.0,
+      "td": 0.0
+     },
+     "proj": {
+      "pass_yds": 237.9,
+      "pass_td": 1.59,
+      "rush_yds": 1.9,
+      "rec_yds": 0.0,
+      "rec": 0.0,
+      "td": 0.07
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "pass_yds": {
+       "line": 241,
+       "p": 0.44
+      },
+      "pass_td": {
+       "line": 2,
+       "p": 0.472
+      },
+      "rush_yds": {
+       "line": 2,
+       "p": 0.157
+      }
+     },
+     "lines": [
+      {
+       "stat": "pass_td",
+       "line": 1,
+       "p_yes": 0.8524,
+       "yes_ask": 0.86,
+       "no_ask": 0.15,
+       "edge_yes": -0.0176,
+       "edge_no": -0.0124
+      },
+      {
+       "stat": "pass_td",
+       "line": 2,
+       "p_yes": 0.5604,
+       "yes_ask": 0.57,
+       "no_ask": 0.44,
+       "edge_yes": -0.0296,
+       "edge_no": -0.0204
+      },
+      {
+       "stat": "pass_td",
+       "line": 3,
+       "p_yes": 0.2623,
+       "yes_ask": 0.27,
+       "no_ask": 0.74,
+       "edge_yes": -0.0277,
+       "edge_no": -0.0223
+      },
+      {
+       "stat": "pass_td",
+       "line": 4,
+       "p_yes": 0.094,
+       "yes_ask": 0.1,
+       "no_ask": 0.91,
+       "edge_yes": -0.016,
+       "edge_no": -0.014
+      },
+      {
+       "stat": "pass_td",
+       "line": 5,
+       "p_yes": 0.0296,
+       "yes_ask": 0.04,
+       "no_ask": 0.98,
+       "edge_yes": -0.0204,
+       "edge_no": -0.0196
+      },
+      {
+       "stat": "pass_yds",
+       "line": 150,
+       "p_yes": 0.8647,
+       "yes_ask": 0.87,
+       "no_ask": 0.14,
+       "edge_yes": -0.0153,
+       "edge_no": -0.0147
+      },
+      {
+       "stat": "pass_yds",
+       "line": 175,
+       "p_yes": 0.7837,
+       "yes_ask": 0.79,
+       "no_ask": 0.22,
+       "edge_yes": -0.0263,
+       "edge_no": -0.0237
+      },
+      {
+       "stat": "pass_yds",
+       "line": 200,
+       "p_yes": 0.6828,
+       "yes_ask": 0.69,
+       "no_ask": 0.32,
+       "edge_yes": -0.0272,
+       "edge_no": -0.0228
+      },
+      {
+       "stat": "pass_yds",
+       "line": 225,
+       "p_yes": 0.5436,
+       "yes_ask": 0.55,
+       "no_ask": 0.46,
+       "edge_yes": -0.0264,
+       "edge_no": -0.0236
+      },
+      {
+       "stat": "pass_yds",
+       "line": 250,
+       "p_yes": 0.4048,
+       "yes_ask": 0.41,
+       "no_ask": 0.6,
+       "edge_yes": -0.0252,
+       "edge_no": -0.0248
+      },
+      {
+       "stat": "pass_yds",
+       "line": 275,
+       "p_yes": 0.2762,
+       "yes_ask": 0.28,
+       "no_ask": 0.73,
+       "edge_yes": -0.0238,
+       "edge_no": -0.0262
+      },
+      {
+       "stat": "pass_yds",
+       "line": 300,
+       "p_yes": 0.1865,
+       "yes_ask": 0.19,
+       "no_ask": 0.82,
+       "edge_yes": -0.0235,
+       "edge_no": -0.0265
+      },
+      {
+       "stat": "pass_yds",
+       "line": 325,
+       "p_yes": 0.0973,
+       "yes_ask": 0.11,
+       "no_ask": 0.92,
+       "edge_yes": -0.0227,
+       "edge_no": -0.0273
+      },
+      {
+       "stat": "pass_yds",
+       "line": 350,
+       "p_yes": 0.0568,
+       "yes_ask": 0.07,
+       "no_ask": 0.96,
+       "edge_yes": -0.0232,
+       "edge_no": -0.0268
+      },
+      {
+       "stat": "pass_yds",
+       "line": 375,
+       "p_yes": 0.0362,
+       "yes_ask": 0.05,
+       "no_ask": 0.98,
+       "edge_yes": -0.0238,
+       "edge_no": -0.0262
+      },
+      {
+       "stat": "rush_yds",
+       "line": 10,
+       "p_yes": 0.1524,
+       "yes_ask": 0.17,
+       "no_ask": 0.85,
+       "edge_yes": -0.0276,
+       "edge_no": -0.0124
+      },
+      {
+       "stat": "rush_yds",
+       "line": 15,
+       "p_yes": 0.0771,
+       "yes_ask": 0.09,
+       "no_ask": 0.93,
+       "edge_yes": -0.0229,
+       "edge_no": -0.0171
+      },
+      {
+       "stat": "rush_yds",
+       "line": 20,
+       "p_yes": 0.0438,
+       "yes_ask": 0.06,
+       "no_ask": 0.97,
+       "edge_yes": -0.0262,
+       "edge_no": -0.0238
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.0651,
+       "yes_ask": 0.07,
+       "no_ask": 0.94,
+       "edge_yes": -0.0149,
+       "edge_no": -0.0151
+      }
+     ]
+    },
+    {
+     "athlete_id": "4429096",
+     "name": "Blake Corum",
+     "pos": "RB",
+     "games": 13,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 71.6,
+      "rec_yds": 12.3,
+      "rec": 1.4,
+      "td": 0.5
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 109.9,
+      "rec_yds": 14.0,
+      "rec": 1.5,
+      "td": 0.78
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rush_yds": {
+       "line": 72,
+       "p": 0.647
+      },
+      "rec_yds": {
+       "line": 13,
+       "p": 0.373
+      },
+      "rec": {
+       "line": 2,
+       "p": 0.441
+      },
+      "td": {
+       "line": 1,
+       "p": 0.542
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.5493,
+       "yes_ask": 0.56,
+       "no_ask": 0.45,
+       "edge_yes": -0.0307,
+       "edge_no": -0.0193
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.2845,
+       "yes_ask": 0.3,
+       "no_ask": 0.72,
+       "edge_yes": -0.0355,
+       "edge_no": -0.0245
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.1306,
+       "yes_ask": 0.16,
+       "no_ask": 0.89,
+       "edge_yes": -0.0394,
+       "edge_no": -0.0306
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.0523,
+       "yes_ask": 0.08,
+       "no_ask": 0.97,
+       "edge_yes": -0.0377,
+       "edge_no": -0.0323
+      },
+      {
+       "stat": "rec",
+       "line": 6,
+       "p_yes": 0.0275,
+       "yes_ask": 0.05,
+       "no_ask": 0.99,
+       "edge_yes": -0.0325,
+       "edge_no": -0.0275
+      },
+      {
+       "stat": "rec_yds",
+       "line": 10,
+       "p_yes": 0.5594,
+       "yes_ask": 0.57,
+       "no_ask": 0.44,
+       "edge_yes": -0.0306,
+       "edge_no": -0.0194
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.4295,
+       "yes_ask": 0.44,
+       "no_ask": 0.57,
+       "edge_yes": -0.0305,
+       "edge_no": -0.0195
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.3396,
+       "yes_ask": 0.35,
+       "no_ask": 0.66,
+       "edge_yes": -0.0304,
+       "edge_no": -0.0196
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.2464,
+       "yes_ask": 0.26,
+       "no_ask": 0.76,
+       "edge_yes": -0.0336,
+       "edge_no": -0.0264
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.2012,
+       "yes_ask": 0.21,
+       "no_ask": 0.8,
+       "edge_yes": -0.0288,
+       "edge_no": -0.0212
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.1036,
+       "yes_ask": 0.12,
+       "no_ask": 0.91,
+       "edge_yes": -0.0264,
+       "edge_no": -0.0236
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.0687,
+       "yes_ask": 0.08,
+       "no_ask": 0.94,
+       "edge_yes": -0.0213,
+       "edge_no": -0.0187
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.044,
+       "yes_ask": 0.06,
+       "no_ask": 0.97,
+       "edge_yes": -0.026,
+       "edge_no": -0.024
+      },
+      {
+       "stat": "rush_yds",
+       "line": 60,
+       "p_yes": 0.8016,
+       "yes_ask": 0.81,
+       "no_ask": 0.2,
+       "edge_yes": -0.0284,
+       "edge_no": -0.0216
+      },
+      {
+       "stat": "rush_yds",
+       "line": 70,
+       "p_yes": 0.722,
+       "yes_ask": 0.73,
+       "no_ask": 0.28,
+       "edge_yes": -0.028,
+       "edge_no": -0.022
+      },
+      {
+       "stat": "rush_yds",
+       "line": 80,
+       "p_yes": 0.6235,
+       "yes_ask": 0.63,
+       "no_ask": 0.38,
+       "edge_yes": -0.0265,
+       "edge_no": -0.0235
+      },
+      {
+       "stat": "rush_yds",
+       "line": 90,
+       "p_yes": 0.5537,
+       "yes_ask": 0.56,
+       "no_ask": 0.45,
+       "edge_yes": -0.0263,
+       "edge_no": -0.0237
+      },
+      {
+       "stat": "rush_yds",
+       "line": 100,
+       "p_yes": 0.4652,
+       "yes_ask": 0.47,
+       "no_ask": 0.54,
+       "edge_yes": -0.0248,
+       "edge_no": -0.0252
+      },
+      {
+       "stat": "rush_yds",
+       "line": 110,
+       "p_yes": 0.3722,
+       "yes_ask": 0.38,
+       "no_ask": 0.64,
+       "edge_yes": -0.0278,
+       "edge_no": -0.0322
+      },
+      {
+       "stat": "rush_yds",
+       "line": 120,
+       "p_yes": 0.303,
+       "yes_ask": 0.31,
+       "no_ask": 0.71,
+       "edge_yes": -0.027,
+       "edge_no": -0.033
+      },
+      {
+       "stat": "rush_yds",
+       "line": 130,
+       "p_yes": 0.2436,
+       "yes_ask": 0.25,
+       "no_ask": 0.77,
+       "edge_yes": -0.0264,
+       "edge_no": -0.0336
+      },
+      {
+       "stat": "rush_yds",
+       "line": 140,
+       "p_yes": 0.1938,
+       "yes_ask": 0.2,
+       "no_ask": 0.82,
+       "edge_yes": -0.0262,
+       "edge_no": -0.0338
+      },
+      {
+       "stat": "rush_yds",
+       "line": 150,
+       "p_yes": 0.1392,
+       "yes_ask": 0.14,
+       "no_ask": 0.87,
+       "edge_yes": -0.0108,
+       "edge_no": -0.0192
+      },
+      {
+       "stat": "rush_yds",
+       "line": 160,
+       "p_yes": 0.099,
+       "yes_ask": 0.11,
+       "no_ask": 0.92,
+       "edge_yes": -0.021,
+       "edge_no": -0.029
+      },
+      {
+       "stat": "rush_yds",
+       "line": 170,
+       "p_yes": 0.0686,
+       "yes_ask": 0.09,
+       "no_ask": 0.96,
+       "edge_yes": -0.0314,
+       "edge_no": -0.0386
+      },
+      {
+       "stat": "rush_yds",
+       "line": 180,
+       "p_yes": 0.0429,
+       "yes_ask": 0.06,
+       "no_ask": 0.98,
+       "edge_yes": -0.0271,
+       "edge_no": -0.0329
+      },
+      {
+       "stat": "rush_yds",
+       "line": 190,
+       "p_yes": 0.0375,
+       "yes_ask": 0.06,
+       "no_ask": 0.99,
+       "edge_yes": -0.0325,
+       "edge_no": -0.0375
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.6688,
+       "yes_ask": 0.68,
+       "no_ask": 0.33,
+       "edge_yes": -0.0312,
+       "edge_no": -0.0188
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.298,
+       "yes_ask": 0.31,
+       "no_ask": 0.7,
+       "edge_yes": -0.032,
+       "edge_no": -0.018
+      },
+      {
+       "stat": "td",
+       "line": 3,
+       "p_yes": 0.0731,
+       "yes_ask": 0.09,
+       "no_ask": 0.94,
+       "edge_yes": -0.0269,
+       "edge_no": -0.0231
+      }
+     ]
+    },
+    {
+     "athlete_id": "4710855",
+     "name": "Konata Mumpfield",
+     "pos": "WR",
+     "games": 12,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 32.7,
+      "rec": 2.2,
+      "td": 0.1
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 42.9,
+      "rec": 2.9,
+      "td": 0.16
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rec_yds": {
+       "line": 33,
+       "p": 0.48
+      },
+      "rec": {
+       "line": 3,
+       "p": 0.528
+      },
+      "td": {
+       "line": 1,
+       "p": 0.148
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.8457,
+       "yes_ask": 0.87,
+       "no_ask": 0.17,
+       "edge_yes": -0.0343,
+       "edge_no": -0.0257
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.6826,
+       "yes_ask": 0.7,
+       "no_ask": 0.32,
+       "edge_yes": -0.0374,
+       "edge_no": -0.0226
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.5055,
+       "yes_ask": 0.52,
+       "no_ask": 0.49,
+       "edge_yes": -0.0345,
+       "edge_no": -0.0155
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.2983,
+       "yes_ask": 0.32,
+       "no_ask": 0.71,
+       "edge_yes": -0.0417,
+       "edge_no": -0.0283
+      },
+      {
+       "stat": "rec",
+       "line": 6,
+       "p_yes": 0.1749,
+       "yes_ask": 0.19,
+       "no_ask": 0.83,
+       "edge_yes": -0.0351,
+       "edge_no": -0.0149
+      },
+      {
+       "stat": "rec",
+       "line": 7,
+       "p_yes": 0.0965,
+       "yes_ask": 0.11,
+       "no_ask": 0.91,
+       "edge_yes": -0.0235,
+       "edge_no": -0.0165
+      },
+      {
+       "stat": "rec",
+       "line": 8,
+       "p_yes": 0.0526,
+       "yes_ask": 0.06,
+       "no_ask": 0.95,
+       "edge_yes": -0.0174,
+       "edge_no": -0.0126
+      },
+      {
+       "stat": "rec",
+       "line": 9,
+       "p_yes": 0.0417,
+       "yes_ask": 0.07,
+       "no_ask": 0.98,
+       "edge_yes": -0.0383,
+       "edge_no": -0.0317
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.8698,
+       "yes_ask": 0.89,
+       "no_ask": 0.14,
+       "edge_yes": -0.0302,
+       "edge_no": -0.0198
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.8281,
+       "yes_ask": 0.85,
+       "no_ask": 0.18,
+       "edge_yes": -0.0319,
+       "edge_no": -0.0281
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.7621,
+       "yes_ask": 0.79,
+       "no_ask": 0.25,
+       "edge_yes": -0.0479,
+       "edge_no": -0.0321
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.7207,
+       "yes_ask": 0.74,
+       "no_ask": 0.28,
+       "edge_yes": -0.0393,
+       "edge_no": -0.0207
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.6145,
+       "yes_ask": 0.63,
+       "no_ask": 0.38,
+       "edge_yes": -0.0355,
+       "edge_no": -0.0145
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.5143,
+       "yes_ask": 0.53,
+       "no_ask": 0.48,
+       "edge_yes": -0.0357,
+       "edge_no": -0.0143
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.3964,
+       "yes_ask": 0.41,
+       "no_ask": 0.6,
+       "edge_yes": -0.0336,
+       "edge_no": -0.0164
+      },
+      {
+       "stat": "rec_yds",
+       "line": 70,
+       "p_yes": 0.3034,
+       "yes_ask": 0.32,
+       "no_ask": 0.7,
+       "edge_yes": -0.0366,
+       "edge_no": -0.0234
+      },
+      {
+       "stat": "rec_yds",
+       "line": 80,
+       "p_yes": 0.2396,
+       "yes_ask": 0.25,
+       "no_ask": 0.76,
+       "edge_yes": -0.0304,
+       "edge_no": -0.0196
+      },
+      {
+       "stat": "rec_yds",
+       "line": 90,
+       "p_yes": 0.153,
+       "yes_ask": 0.17,
+       "no_ask": 0.86,
+       "edge_yes": -0.027,
+       "edge_no": -0.023
+      },
+      {
+       "stat": "rec_yds",
+       "line": 100,
+       "p_yes": 0.1185,
+       "yes_ask": 0.13,
+       "no_ask": 0.89,
+       "edge_yes": -0.0215,
+       "edge_no": -0.0185
+      },
+      {
+       "stat": "rec_yds",
+       "line": 110,
+       "p_yes": 0.0843,
+       "yes_ask": 0.1,
+       "no_ask": 0.93,
+       "edge_yes": -0.0257,
+       "edge_no": -0.0243
+      },
+      {
+       "stat": "rec_yds",
+       "line": 120,
+       "p_yes": 0.0645,
+       "yes_ask": 0.08,
+       "no_ask": 0.95,
+       "edge_yes": -0.0255,
+       "edge_no": -0.0245
+      },
+      {
+       "stat": "rec_yds",
+       "line": 130,
+       "p_yes": 0.0449,
+       "yes_ask": 0.06,
+       "no_ask": 0.97,
+       "edge_yes": -0.0251,
+       "edge_no": -0.0249
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.2859,
+       "yes_ask": 0.3,
+       "no_ask": 0.71,
+       "edge_yes": -0.0341,
+       "edge_no": -0.0159
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.051,
+       "yes_ask": 0.06,
+       "no_ask": 0.95,
+       "edge_yes": -0.019,
+       "edge_no": -0.011
+      },
+      {
+       "stat": "td",
+       "line": 3,
+       "p_yes": 0.0006,
+       "yes_ask": 0.01,
+       "no_ask": null,
+       "edge_yes": -0.0194,
+       "edge_no": null
+      }
+     ]
+    },
+    {
+     "athlete_id": "4386544",
+     "name": "Xavier Smith",
+     "pos": "WR",
+     "games": 7,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 2.0,
+      "rec_yds": 8.0,
+      "rec": 0.7,
+      "td": 0.1
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 3.5,
+      "rec_yds": 11.8,
+      "rec": 1.1,
+      "td": 0.13
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rush_yds": {
+       "line": 2,
+       "p": 0.309
+      },
+      "rec_yds": {
+       "line": 8,
+       "p": 0.38
+      },
+      "rec": {
+       "line": 1,
+       "p": 0.622
+      },
+      "td": {
+       "line": 1,
+       "p": 0.122
+      }
+     },
+     "lines": [
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.1248,
+       "yes_ask": 0.13,
+       "no_ask": 0.88,
+       "edge_yes": -0.0152,
+       "edge_no": -0.0148
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0078,
+       "yes_ask": 0.01,
+       "no_ask": null,
+       "edge_yes": -0.0122,
+       "edge_no": null
+      }
+     ]
+    },
+    {
+     "athlete_id": "4360797",
+     "name": "Tutu Atwell",
+     "pos": "WR",
+     "games": 8,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 23.6,
+      "rec": 1.5,
+      "td": 0.0
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 30.7,
+      "rec": 1.8,
+      "td": 0.13
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rec_yds": {
+       "line": 24,
+       "p": 0.502
+      },
+      "rec": {
+       "line": 2,
+       "p": 0.535
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.4399,
+       "yes_ask": 0.44,
+       "no_ask": 0.57,
+       "edge_yes": -0.0201,
+       "edge_no": -0.0299
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.208,
+       "yes_ask": 0.21,
+       "no_ask": 0.8,
+       "edge_yes": -0.022,
+       "edge_no": -0.028
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.0909,
+       "yes_ask": 0.1,
+       "no_ask": 0.92,
+       "edge_yes": -0.0191,
+       "edge_no": -0.0209
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.0446,
+       "yes_ask": 0.05,
+       "no_ask": 0.96,
+       "edge_yes": -0.0154,
+       "edge_no": -0.0146
+      },
+      {
+       "stat": "rec_yds",
+       "line": 10,
+       "p_yes": 0.6633,
+       "yes_ask": 0.67,
+       "no_ask": 0.36,
+       "edge_yes": -0.0267,
+       "edge_no": -0.0433
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.5712,
+       "yes_ask": 0.58,
+       "no_ask": 0.45,
+       "edge_yes": -0.0288,
+       "edge_no": -0.0412
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.4897,
+       "yes_ask": 0.5,
+       "no_ask": 0.53,
+       "edge_yes": -0.0303,
+       "edge_no": -0.0397
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.4089,
+       "yes_ask": 0.42,
+       "no_ask": 0.61,
+       "edge_yes": -0.0311,
+       "edge_no": -0.0389
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.3431,
+       "yes_ask": 0.35,
+       "no_ask": 0.67,
+       "edge_yes": -0.0269,
+       "edge_no": -0.0331
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.2418,
+       "yes_ask": 0.25,
+       "no_ask": 0.77,
+       "edge_yes": -0.0282,
+       "edge_no": -0.0318
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.1661,
+       "yes_ask": 0.17,
+       "no_ask": 0.84,
+       "edge_yes": -0.0139,
+       "edge_no": -0.0161
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.1108,
+       "yes_ask": 0.12,
+       "no_ask": 0.9,
+       "edge_yes": -0.0192,
+       "edge_no": -0.0208
+      },
+      {
+       "stat": "rec_yds",
+       "line": 70,
+       "p_yes": 0.0755,
+       "yes_ask": 0.08,
+       "no_ask": 0.93,
+       "edge_yes": -0.0145,
+       "edge_no": -0.0155
+      },
+      {
+       "stat": "rec_yds",
+       "line": 80,
+       "p_yes": 0.0551,
+       "yes_ask": 0.06,
+       "no_ask": 0.95,
+       "edge_yes": -0.0149,
+       "edge_no": -0.0151
+      },
+      {
+       "stat": "rec_yds",
+       "line": 90,
+       "p_yes": 0.0446,
+       "yes_ask": 0.05,
+       "no_ask": 0.96,
+       "edge_yes": -0.0154,
+       "edge_no": -0.0146
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.1438,
+       "yes_ask": 0.15,
+       "no_ask": 0.86,
+       "edge_yes": -0.0162,
+       "edge_no": -0.0138
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0145,
+       "yes_ask": 0.02,
+       "no_ask": 0.99,
+       "edge_yes": -0.0155,
+       "edge_no": -0.0145
+      }
+     ]
+    },
+    {
+     "athlete_id": "2573401",
+     "name": "Tyler Higbee",
+     "pos": "TE",
+     "games": 12,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 32.3,
+      "rec": 3.1,
+      "td": 0.2
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 31.6,
+      "rec": 2.7,
+      "td": 0.24
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rec_yds": {
+       "line": 33,
+       "p": 0.376
+      },
+      "rec": {
+       "line": 4,
+       "p": 0.294
+      },
+      "td": {
+       "line": 1,
+       "p": 0.213
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.8393,
+       "yes_ask": 0.86,
+       "no_ask": 0.17,
+       "edge_yes": -0.0307,
+       "edge_no": -0.0193
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.6563,
+       "yes_ask": 0.67,
+       "no_ask": 0.34,
+       "edge_yes": -0.0337,
+       "edge_no": -0.0163
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.4464,
+       "yes_ask": 0.46,
+       "no_ask": 0.55,
+       "edge_yes": -0.0336,
+       "edge_no": -0.0164
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.2873,
+       "yes_ask": 0.3,
+       "no_ask": 0.71,
+       "edge_yes": -0.0327,
+       "edge_no": -0.0173
+      },
+      {
+       "stat": "rec",
+       "line": 6,
+       "p_yes": 0.1601,
+       "yes_ask": 0.17,
+       "no_ask": 0.84,
+       "edge_yes": -0.0199,
+       "edge_no": -0.0101
+      },
+      {
+       "stat": "rec",
+       "line": 7,
+       "p_yes": 0.0915,
+       "yes_ask": 0.11,
+       "no_ask": 0.92,
+       "edge_yes": -0.0285,
+       "edge_no": -0.0215
+      },
+      {
+       "stat": "rec",
+       "line": 8,
+       "p_yes": 0.0479,
+       "yes_ask": 0.06,
+       "no_ask": 0.96,
+       "edge_yes": -0.0221,
+       "edge_no": -0.0179
+      },
+      {
+       "stat": "rec",
+       "line": 9,
+       "p_yes": 0.0283,
+       "yes_ask": 0.04,
+       "no_ask": 0.98,
+       "edge_yes": -0.0217,
+       "edge_no": -0.0183
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.8053,
+       "yes_ask": 0.82,
+       "no_ask": 0.2,
+       "edge_yes": -0.0347,
+       "edge_no": -0.0253
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.7384,
+       "yes_ask": 0.75,
+       "no_ask": 0.26,
+       "edge_yes": -0.0316,
+       "edge_no": -0.0184
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.6621,
+       "yes_ask": 0.68,
+       "no_ask": 0.34,
+       "edge_yes": -0.0379,
+       "edge_no": -0.0221
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.5816,
+       "yes_ask": 0.6,
+       "no_ask": 0.42,
+       "edge_yes": -0.0384,
+       "edge_no": -0.0216
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.4367,
+       "yes_ask": 0.46,
+       "no_ask": 0.57,
+       "edge_yes": -0.0433,
+       "edge_no": -0.0267
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.313,
+       "yes_ask": 0.34,
+       "no_ask": 0.7,
+       "edge_yes": -0.047,
+       "edge_no": -0.033
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.2242,
+       "yes_ask": 0.25,
+       "no_ask": 0.79,
+       "edge_yes": -0.0458,
+       "edge_no": -0.0342
+      },
+      {
+       "stat": "rec_yds",
+       "line": 70,
+       "p_yes": 0.1556,
+       "yes_ask": 0.17,
+       "no_ask": 0.85,
+       "edge_yes": -0.0244,
+       "edge_no": -0.0156
+      },
+      {
+       "stat": "rec_yds",
+       "line": 80,
+       "p_yes": 0.1022,
+       "yes_ask": 0.12,
+       "no_ask": 0.91,
+       "edge_yes": -0.0278,
+       "edge_no": -0.0222
+      },
+      {
+       "stat": "rec_yds",
+       "line": 90,
+       "p_yes": 0.0681,
+       "yes_ask": 0.08,
+       "no_ask": 0.94,
+       "edge_yes": -0.0219,
+       "edge_no": -0.0181
+      },
+      {
+       "stat": "rec_yds",
+       "line": 100,
+       "p_yes": 0.0438,
+       "yes_ask": 0.06,
+       "no_ask": 0.97,
+       "edge_yes": -0.0262,
+       "edge_no": -0.0238
+      },
+      {
+       "stat": "rec_yds",
+       "line": 110,
+       "p_yes": 0.0338,
+       "yes_ask": 0.05,
+       "no_ask": 0.98,
+       "edge_yes": -0.0262,
+       "edge_no": -0.0238
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.2905,
+       "yes_ask": 0.3,
+       "no_ask": 0.71,
+       "edge_yes": -0.0295,
+       "edge_no": -0.0205
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0297,
+       "yes_ask": 0.04,
+       "no_ask": 0.98,
+       "edge_yes": -0.0203,
+       "edge_no": -0.0197
+      },
+      {
+       "stat": "td",
+       "line": 3,
+       "p_yes": 0.0019,
+       "yes_ask": 0.01,
+       "no_ask": null,
+       "edge_yes": -0.0181,
+       "edge_no": null
+      }
+     ]
+    },
+    {
+     "athlete_id": "4242557",
+     "name": "Colby Parkinson",
+     "pos": "",
+     "games": 11,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 18.0,
+      "rec": 2.7,
+      "td": 0.1
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 24.0,
+      "rec": 3.3,
+      "td": 0.17
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rec_yds": {
+       "line": 18,
+       "p": 0.486
+      },
+      "rec": {
+       "line": 3,
+       "p": 0.616
+      },
+      "td": {
+       "line": 1,
+       "p": 0.156
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.8292,
+       "yes_ask": 0.85,
+       "no_ask": 0.19,
+       "edge_yes": -0.0308,
+       "edge_no": -0.0392
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.6388,
+       "yes_ask": 0.65,
+       "no_ask": 0.37,
+       "edge_yes": -0.0312,
+       "edge_no": -0.0288
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.4339,
+       "yes_ask": 0.44,
+       "no_ask": 0.57,
+       "edge_yes": -0.0261,
+       "edge_no": -0.0239
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.2642,
+       "yes_ask": 0.28,
+       "no_ask": 0.75,
+       "edge_yes": -0.0358,
+       "edge_no": -0.0342
+      },
+      {
+       "stat": "rec",
+       "line": 6,
+       "p_yes": 0.1398,
+       "yes_ask": 0.16,
+       "no_ask": 0.88,
+       "edge_yes": -0.0302,
+       "edge_no": -0.0298
+      },
+      {
+       "stat": "rec",
+       "line": 7,
+       "p_yes": 0.0747,
+       "yes_ask": 0.09,
+       "no_ask": 0.94,
+       "edge_yes": -0.0253,
+       "edge_no": -0.0247
+      },
+      {
+       "stat": "rec",
+       "line": 8,
+       "p_yes": 0.0348,
+       "yes_ask": 0.06,
+       "no_ask": 0.99,
+       "edge_yes": -0.0352,
+       "edge_no": -0.0348
+      },
+      {
+       "stat": "rec",
+       "line": 9,
+       "p_yes": 0.0243,
+       "yes_ask": 0.04,
+       "no_ask": 0.99,
+       "edge_yes": -0.0257,
+       "edge_no": -0.0243
+      },
+      {
+       "stat": "rec_yds",
+       "line": 10,
+       "p_yes": 0.8094,
+       "yes_ask": 0.82,
+       "no_ask": 0.19,
+       "edge_yes": -0.0306,
+       "edge_no": -0.0194
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.7077,
+       "yes_ask": 0.72,
+       "no_ask": 0.29,
+       "edge_yes": -0.0323,
+       "edge_no": -0.0177
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.6117,
+       "yes_ask": 0.63,
+       "no_ask": 0.39,
+       "edge_yes": -0.0383,
+       "edge_no": -0.0217
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.5262,
+       "yes_ask": 0.54,
+       "no_ask": 0.47,
+       "edge_yes": -0.0338,
+       "edge_no": -0.0162
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.4274,
+       "yes_ask": 0.44,
+       "no_ask": 0.57,
+       "edge_yes": -0.0326,
+       "edge_no": -0.0174
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.2798,
+       "yes_ask": 0.29,
+       "no_ask": 0.72,
+       "edge_yes": -0.0302,
+       "edge_no": -0.0198
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.1769,
+       "yes_ask": 0.19,
+       "no_ask": 0.83,
+       "edge_yes": -0.0331,
+       "edge_no": -0.0169
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.099,
+       "yes_ask": 0.13,
+       "no_ask": 0.93,
+       "edge_yes": -0.041,
+       "edge_no": -0.039
+      },
+      {
+       "stat": "rec_yds",
+       "line": 70,
+       "p_yes": 0.0549,
+       "yes_ask": 0.08,
+       "no_ask": 0.97,
+       "edge_yes": -0.0351,
+       "edge_no": -0.0349
+      },
+      {
+       "stat": "rec_yds",
+       "line": 80,
+       "p_yes": 0.035,
+       "yes_ask": 0.05,
+       "no_ask": 0.98,
+       "edge_yes": -0.025,
+       "edge_no": -0.025
+      },
+      {
+       "stat": "rec_yds",
+       "line": 90,
+       "p_yes": 0.0389,
+       "yes_ask": 0.06,
+       "no_ask": 0.98,
+       "edge_yes": -0.0311,
+       "edge_no": -0.0289
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.2492,
+       "yes_ask": 0.26,
+       "no_ask": 0.75,
+       "edge_yes": -0.0308,
+       "edge_no": -0.0192
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0242,
+       "yes_ask": 0.04,
+       "no_ask": 0.99,
+       "edge_yes": -0.0258,
+       "edge_no": -0.0242
+      },
+      {
+       "stat": "td",
+       "line": 3,
+       "p_yes": 0.0007,
+       "yes_ask": 0.01,
+       "no_ask": null,
+       "edge_yes": -0.0193,
+       "edge_no": null
+      }
+     ]
+    },
+    {
+     "athlete_id": "4430737",
+     "name": "Kyren Williams",
+     "pos": "",
+     "games": 13,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 54.7,
+      "rec_yds": 22.1,
+      "rec": 3.3,
+      "td": 0.6
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 55.9,
+      "rec_yds": 16.1,
+      "rec": 2.6,
+      "td": 0.65
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rush_yds": {
+       "line": 55,
+       "p": 0.438
+      },
+      "rec_yds": {
+       "line": 23,
+       "p": 0.247
+      },
+      "rec": {
+       "line": 4,
+       "p": 0.279
+      },
+      "td": {
+       "line": 1,
+       "p": 0.478
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.7063,
+       "yes_ask": 0.72,
+       "no_ask": 0.3,
+       "edge_yes": -0.0337,
+       "edge_no": -0.0263
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.4919,
+       "yes_ask": 0.5,
+       "no_ask": 0.51,
+       "edge_yes": -0.0281,
+       "edge_no": -0.0219
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.3132,
+       "yes_ask": 0.32,
+       "no_ask": 0.69,
+       "edge_yes": -0.0268,
+       "edge_no": -0.0232
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.1749,
+       "yes_ask": 0.18,
+       "no_ask": 0.83,
+       "edge_yes": -0.0251,
+       "edge_no": -0.0149
+      },
+      {
+       "stat": "rec",
+       "line": 6,
+       "p_yes": 0.0954,
+       "yes_ask": 0.1,
+       "no_ask": 0.91,
+       "edge_yes": -0.0146,
+       "edge_no": -0.0154
+      },
+      {
+       "stat": "rec",
+       "line": 7,
+       "p_yes": 0.0456,
+       "yes_ask": 0.06,
+       "no_ask": 0.97,
+       "edge_yes": -0.0244,
+       "edge_no": -0.0256
+      },
+      {
+       "stat": "rec_yds",
+       "line": 10,
+       "p_yes": 0.6682,
+       "yes_ask": 0.69,
+       "no_ask": 0.34,
+       "edge_yes": -0.0418,
+       "edge_no": -0.0282
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.5421,
+       "yes_ask": 0.56,
+       "no_ask": 0.46,
+       "edge_yes": -0.0379,
+       "edge_no": -0.0221
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.4416,
+       "yes_ask": 0.46,
+       "no_ask": 0.56,
+       "edge_yes": -0.0384,
+       "edge_no": -0.0216
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.338,
+       "yes_ask": 0.35,
+       "no_ask": 0.66,
+       "edge_yes": -0.032,
+       "edge_no": -0.018
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.2686,
+       "yes_ask": 0.28,
+       "no_ask": 0.73,
+       "edge_yes": -0.0314,
+       "edge_no": -0.0186
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.1607,
+       "yes_ask": 0.17,
+       "no_ask": 0.84,
+       "edge_yes": -0.0193,
+       "edge_no": -0.0107
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.0925,
+       "yes_ask": 0.11,
+       "no_ask": 0.92,
+       "edge_yes": -0.0275,
+       "edge_no": -0.0225
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.0581,
+       "yes_ask": 0.07,
+       "no_ask": 0.95,
+       "edge_yes": -0.0219,
+       "edge_no": -0.0181
+      },
+      {
+       "stat": "rush_yds",
+       "line": 15,
+       "p_yes": 0.8486,
+       "yes_ask": 0.85,
+       "no_ask": 0.17,
+       "edge_yes": -0.0114,
+       "edge_no": -0.0286
+      },
+      {
+       "stat": "rush_yds",
+       "line": 20,
+       "p_yes": 0.7745,
+       "yes_ask": 0.77,
+       "no_ask": 0.24,
+       "edge_yes": -0.0155,
+       "edge_no": -0.0345
+      },
+      {
+       "stat": "rush_yds",
+       "line": 25,
+       "p_yes": 0.6996,
+       "yes_ask": 0.7,
+       "no_ask": 0.32,
+       "edge_yes": -0.0204,
+       "edge_no": -0.0396
+      },
+      {
+       "stat": "rush_yds",
+       "line": 30,
+       "p_yes": 0.615,
+       "yes_ask": 0.61,
+       "no_ask": 0.4,
+       "edge_yes": -0.015,
+       "edge_no": -0.035
+      },
+      {
+       "stat": "rush_yds",
+       "line": 40,
+       "p_yes": 0.4833,
+       "yes_ask": 0.48,
+       "no_ask": 0.53,
+       "edge_yes": -0.0167,
+       "edge_no": -0.0333
+      },
+      {
+       "stat": "rush_yds",
+       "line": 50,
+       "p_yes": 0.3427,
+       "yes_ask": 0.34,
+       "no_ask": 0.67,
+       "edge_yes": -0.0173,
+       "edge_no": -0.0327
+      },
+      {
+       "stat": "rush_yds",
+       "line": 60,
+       "p_yes": 0.2268,
+       "yes_ask": 0.23,
+       "no_ask": 0.79,
+       "edge_yes": -0.0232,
+       "edge_no": -0.0368
+      },
+      {
+       "stat": "rush_yds",
+       "line": 70,
+       "p_yes": 0.1552,
+       "yes_ask": 0.16,
+       "no_ask": 0.86,
+       "edge_yes": -0.0148,
+       "edge_no": -0.0252
+      },
+      {
+       "stat": "rush_yds",
+       "line": 80,
+       "p_yes": 0.094,
+       "yes_ask": 0.1,
+       "no_ask": 0.92,
+       "edge_yes": -0.016,
+       "edge_no": -0.024
+      },
+      {
+       "stat": "rush_yds",
+       "line": 90,
+       "p_yes": 0.0579,
+       "yes_ask": 0.06,
+       "no_ask": 0.95,
+       "edge_yes": -0.0121,
+       "edge_no": -0.0179
+      },
+      {
+       "stat": "rush_yds",
+       "line": 100,
+       "p_yes": 0.042,
+       "yes_ask": 0.05,
+       "no_ask": 0.97,
+       "edge_yes": -0.018,
+       "edge_no": -0.022
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.4561,
+       "yes_ask": 0.46,
+       "no_ask": 0.55,
+       "edge_yes": -0.0239,
+       "edge_no": -0.0261
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.1065,
+       "yes_ask": 0.11,
+       "no_ask": 0.9,
+       "edge_yes": -0.0135,
+       "edge_no": -0.0165
+      },
+      {
+       "stat": "td",
+       "line": 3,
+       "p_yes": 0.0252,
+       "yes_ask": 0.03,
+       "no_ask": 0.98,
+       "edge_yes": -0.0148,
+       "edge_no": -0.0152
+      }
+     ]
+    },
+    {
+     "athlete_id": "4605951",
+     "name": "CJ Daniels",
+     "pos": "",
+     "games": 3,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 14.0,
+      "rec": 0.7,
+      "td": 0.0
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 15.0,
+      "rec": 0.7,
+      "td": 0.12
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rec_yds": {
+       "line": 14,
+       "p": 0.386
+      },
+      "rec": {
+       "line": 1,
+       "p": 0.5
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.3053,
+       "yes_ask": 0.32,
+       "no_ask": 0.69,
+       "edge_yes": -0.0347,
+       "edge_no": -0.0153
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.1178,
+       "yes_ask": 0.14,
+       "no_ask": 0.89,
+       "edge_yes": -0.0322,
+       "edge_no": -0.0178
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.0366,
+       "yes_ask": 0.06,
+       "no_ask": 0.98,
+       "edge_yes": -0.0334,
+       "edge_no": -0.0266
+      },
+      {
+       "stat": "rec_yds",
+       "line": 10,
+       "p_yes": 0.533,
+       "yes_ask": 0.55,
+       "no_ask": 0.48,
+       "edge_yes": -0.037,
+       "edge_no": -0.033
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.4123,
+       "yes_ask": 0.44,
+       "no_ask": 0.61,
+       "edge_yes": -0.0477,
+       "edge_no": -0.0423
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.3457,
+       "yes_ask": 0.38,
+       "no_ask": 0.68,
+       "edge_yes": -0.0543,
+       "edge_no": -0.0457
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.2709,
+       "yes_ask": 0.3,
+       "no_ask": 0.75,
+       "edge_yes": -0.0491,
+       "edge_no": -0.0409
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.2207,
+       "yes_ask": 0.24,
+       "no_ask": 0.79,
+       "edge_yes": -0.0393,
+       "edge_no": -0.0307
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.1459,
+       "yes_ask": 0.17,
+       "no_ask": 0.87,
+       "edge_yes": -0.0341,
+       "edge_no": -0.0259
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.0827,
+       "yes_ask": 0.12,
+       "no_ask": 0.95,
+       "edge_yes": -0.0473,
+       "edge_no": -0.0427
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.0578,
+       "yes_ask": 0.09,
+       "no_ask": 0.97,
+       "edge_yes": -0.0422,
+       "edge_no": -0.0378
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.1338,
+       "yes_ask": 0.14,
+       "no_ask": 0.87,
+       "edge_yes": -0.0162,
+       "edge_no": -0.0138
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0144,
+       "yes_ask": 0.02,
+       "no_ask": 0.99,
+       "edge_yes": -0.0156,
+       "edge_no": -0.0144
+      }
+     ]
+    },
+    {
+     "athlete_id": "4833029",
+     "name": "Max Klare",
+     "pos": "",
+     "games": 2,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 13.5,
+      "rec": 1.0,
+      "td": 0.5
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.0,
+      "rec_yds": 14.7,
+      "rec": 1.1,
+      "td": 0.11
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rec_yds": {
+       "line": 14,
+       "p": 0.386
+      },
+      "rec": {
+       "line": 1,
+       "p": 0.663
+      },
+      "td": {
+       "line": 1,
+       "p": 0.104
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 1,
+       "p_yes": 0.6175,
+       "yes_ask": 0.62,
+       "no_ask": 0.39,
+       "edge_yes": -0.0225,
+       "edge_no": -0.0275
+      },
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.2715,
+       "yes_ask": 0.28,
+       "no_ask": 0.74,
+       "edge_yes": -0.0285,
+       "edge_no": -0.0315
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.1048,
+       "yes_ask": 0.12,
+       "no_ask": 0.91,
+       "edge_yes": -0.0252,
+       "edge_no": -0.0248
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.0531,
+       "yes_ask": 0.07,
+       "no_ask": 0.96,
+       "edge_yes": -0.0269,
+       "edge_no": -0.0231
+      },
+      {
+       "stat": "rec_yds",
+       "line": 10,
+       "p_yes": 0.4287,
+       "yes_ask": 0.44,
+       "no_ask": 0.59,
+       "edge_yes": -0.0313,
+       "edge_no": -0.0387
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.322,
+       "yes_ask": 0.33,
+       "no_ask": 0.69,
+       "edge_yes": -0.028,
+       "edge_no": -0.032
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.2507,
+       "yes_ask": 0.26,
+       "no_ask": 0.76,
+       "edge_yes": -0.0293,
+       "edge_no": -0.0307
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.1902,
+       "yes_ask": 0.21,
+       "no_ask": 0.83,
+       "edge_yes": -0.0398,
+       "edge_no": -0.0302
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.1543,
+       "yes_ask": 0.16,
+       "no_ask": 0.85,
+       "edge_yes": -0.0157,
+       "edge_no": -0.0143
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.0893,
+       "yes_ask": 0.1,
+       "no_ask": 0.92,
+       "edge_yes": -0.0207,
+       "edge_no": -0.0193
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.0543,
+       "yes_ask": 0.07,
+       "no_ask": 0.96,
+       "edge_yes": -0.0257,
+       "edge_no": -0.0243
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.105,
+       "yes_ask": 0.11,
+       "no_ask": 0.9,
+       "edge_yes": -0.015,
+       "edge_no": -0.015
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0056,
+       "yes_ask": 0.01,
+       "no_ask": null,
+       "edge_yes": -0.0144,
+       "edge_no": null
+      }
+     ]
+    }
+   ],
+   "away": [
+    {
+     "athlete_id": "2577417",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "games": 13,
+     "avg": {
+      "pass_yds": 271.8,
+      "pass_td": 2.2,
+      "rush_yds": 12.2,
+      "rec_yds": 0.0,
+      "rec": 0.0,
+      "td": 0.2
+     },
+     "proj": {
+      "pass_yds": 257.7,
+      "pass_td": 1.91,
+      "rush_yds": 10.8,
+      "rec_yds": 0.0,
+      "rec": 0.0,
+      "td": 0.18
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "pass_yds": {
+       "line": 272,
+       "p": 0.388
+      },
+      "pass_td": {
+       "line": 3,
+       "p": 0.299
+      },
+      "rush_yds": {
+       "line": 13,
+       "p": 0.316
+      },
+      "td": {
+       "line": 1,
+       "p": 0.165
+      }
+     },
+     "lines": [
+      {
+       "stat": "pass_td",
+       "line": 1,
+       "p_yes": 0.8548,
+       "yes_ask": 0.86,
+       "no_ask": 0.15,
+       "edge_yes": -0.0152,
+       "edge_no": -0.0148
+      },
+      {
+       "stat": "pass_td",
+       "line": 2,
+       "p_yes": 0.5557,
+       "yes_ask": 0.56,
+       "no_ask": 0.45,
+       "edge_yes": -0.0243,
+       "edge_no": -0.0257
+      },
+      {
+       "stat": "pass_td",
+       "line": 3,
+       "p_yes": 0.2571,
+       "yes_ask": 0.26,
+       "no_ask": 0.75,
+       "edge_yes": -0.0229,
+       "edge_no": -0.0271
+      },
+      {
+       "stat": "pass_td",
+       "line": 4,
+       "p_yes": 0.0916,
+       "yes_ask": 0.1,
+       "no_ask": 0.92,
+       "edge_yes": -0.0184,
+       "edge_no": -0.0216
+      },
+      {
+       "stat": "pass_yds",
+       "line": 175,
+       "p_yes": 0.881,
+       "yes_ask": 0.89,
+       "no_ask": 0.13,
+       "edge_yes": -0.019,
+       "edge_no": -0.021
+      },
+      {
+       "stat": "pass_yds",
+       "line": 200,
+       "p_yes": 0.7903,
+       "yes_ask": 0.8,
+       "no_ask": 0.22,
+       "edge_yes": -0.0297,
+       "edge_no": -0.0303
+      },
+      {
+       "stat": "pass_yds",
+       "line": 225,
+       "p_yes": 0.6743,
+       "yes_ask": 0.68,
+       "no_ask": 0.33,
+       "edge_yes": -0.0257,
+       "edge_no": -0.0243
+      },
+      {
+       "stat": "pass_yds",
+       "line": 250,
+       "p_yes": 0.5339,
+       "yes_ask": 0.54,
+       "no_ask": 0.47,
+       "edge_yes": -0.0261,
+       "edge_no": -0.0239
+      },
+      {
+       "stat": "pass_yds",
+       "line": 275,
+       "p_yes": 0.3986,
+       "yes_ask": 0.41,
+       "no_ask": 0.61,
+       "edge_yes": -0.0314,
+       "edge_no": -0.0286
+      },
+      {
+       "stat": "pass_yds",
+       "line": 300,
+       "p_yes": 0.2928,
+       "yes_ask": 0.31,
+       "no_ask": 0.72,
+       "edge_yes": -0.0372,
+       "edge_no": -0.0328
+      },
+      {
+       "stat": "pass_yds",
+       "line": 325,
+       "p_yes": 0.1838,
+       "yes_ask": 0.19,
+       "no_ask": 0.82,
+       "edge_yes": -0.0262,
+       "edge_no": -0.0238
+      },
+      {
+       "stat": "pass_yds",
+       "line": 350,
+       "p_yes": 0.1094,
+       "yes_ask": 0.12,
+       "no_ask": 0.9,
+       "edge_yes": -0.0206,
+       "edge_no": -0.0194
+      },
+      {
+       "stat": "pass_yds",
+       "line": 375,
+       "p_yes": 0.0693,
+       "yes_ask": 0.08,
+       "no_ask": 0.94,
+       "edge_yes": -0.0207,
+       "edge_no": -0.0193
+      },
+      {
+       "stat": "pass_yds",
+       "line": 400,
+       "p_yes": 0.0348,
+       "yes_ask": 0.05,
+       "no_ask": 0.98,
+       "edge_yes": -0.0252,
+       "edge_no": -0.0248
+      },
+      {
+       "stat": "rush_yds",
+       "line": 10,
+       "p_yes": 0.5196,
+       "yes_ask": 0.53,
+       "no_ask": 0.48,
+       "edge_yes": -0.0304,
+       "edge_no": -0.0196
+      },
+      {
+       "stat": "rush_yds",
+       "line": 15,
+       "p_yes": 0.3641,
+       "yes_ask": 0.38,
+       "no_ask": 0.64,
+       "edge_yes": -0.0359,
+       "edge_no": -0.0241
+      },
+      {
+       "stat": "rush_yds",
+       "line": 20,
+       "p_yes": 0.259,
+       "yes_ask": 0.27,
+       "no_ask": 0.74,
+       "edge_yes": -0.031,
+       "edge_no": -0.019
+      },
+      {
+       "stat": "rush_yds",
+       "line": 25,
+       "p_yes": 0.1751,
+       "yes_ask": 0.19,
+       "no_ask": 0.83,
+       "edge_yes": -0.0349,
+       "edge_no": -0.0151
+      },
+      {
+       "stat": "rush_yds",
+       "line": 30,
+       "p_yes": 0.1209,
+       "yes_ask": 0.13,
+       "no_ask": 0.88,
+       "edge_yes": -0.0191,
+       "edge_no": -0.0109
+      },
+      {
+       "stat": "rush_yds",
+       "line": 40,
+       "p_yes": 0.0574,
+       "yes_ask": 0.07,
+       "no_ask": 0.95,
+       "edge_yes": -0.0226,
+       "edge_no": -0.0174
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.1171,
+       "yes_ask": 0.12,
+       "no_ask": 0.89,
+       "edge_yes": -0.0129,
+       "edge_no": -0.0171
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0144,
+       "yes_ask": 0.02,
+       "no_ask": null,
+       "edge_yes": -0.0156,
+       "edge_no": null
+      }
+     ]
+    },
+    {
+     "athlete_id": "4361579",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "games": 13,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 68.6,
+      "rec_yds": 14.7,
+      "rec": 2.6,
+      "td": 1.2
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 60.9,
+      "rec_yds": 13.8,
+      "rec": 2.4,
+      "td": 0.93
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rush_yds": {
+       "line": 69,
+       "p": 0.345
+      },
+      "rec_yds": {
+       "line": 15,
+       "p": 0.355
+      },
+      "rec": {
+       "line": 3,
+       "p": 0.429
+      },
+      "td": {
+       "line": 2,
+       "p": 0.239
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.6756,
+       "yes_ask": 0.68,
+       "no_ask": 0.33,
+       "edge_yes": -0.0244,
+       "edge_no": -0.0256
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.4347,
+       "yes_ask": 0.44,
+       "no_ask": 0.57,
+       "edge_yes": -0.0253,
+       "edge_no": -0.0247
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.2344,
+       "yes_ask": 0.25,
+       "no_ask": 0.78,
+       "edge_yes": -0.0356,
+       "edge_no": -0.0344
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.1141,
+       "yes_ask": 0.14,
+       "no_ask": 0.91,
+       "edge_yes": -0.0359,
+       "edge_no": -0.0341
+      },
+      {
+       "stat": "rec",
+       "line": 6,
+       "p_yes": 0.0399,
+       "yes_ask": 0.06,
+       "no_ask": 0.98,
+       "edge_yes": -0.0301,
+       "edge_no": -0.0299
+      },
+      {
+       "stat": "rec",
+       "line": 7,
+       "p_yes": 0.0242,
+       "yes_ask": 0.04,
+       "no_ask": 0.99,
+       "edge_yes": -0.0258,
+       "edge_no": -0.0242
+      },
+      {
+       "stat": "rec_yds",
+       "line": 10,
+       "p_yes": 0.5436,
+       "yes_ask": 0.55,
+       "no_ask": 0.46,
+       "edge_yes": -0.0264,
+       "edge_no": -0.0236
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.3835,
+       "yes_ask": 0.39,
+       "no_ask": 0.62,
+       "edge_yes": -0.0265,
+       "edge_no": -0.0235
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.2733,
+       "yes_ask": 0.28,
+       "no_ask": 0.73,
+       "edge_yes": -0.0267,
+       "edge_no": -0.0233
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.1934,
+       "yes_ask": 0.2,
+       "no_ask": 0.81,
+       "edge_yes": -0.0266,
+       "edge_no": -0.0234
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.1432,
+       "yes_ask": 0.15,
+       "no_ask": 0.86,
+       "edge_yes": -0.0168,
+       "edge_no": -0.0132
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.0595,
+       "yes_ask": 0.07,
+       "no_ask": 0.95,
+       "edge_yes": -0.0205,
+       "edge_no": -0.0195
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.0296,
+       "yes_ask": 0.05,
+       "no_ask": 0.99,
+       "edge_yes": -0.0304,
+       "edge_no": -0.0296
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.024,
+       "yes_ask": 0.04,
+       "no_ask": 0.99,
+       "edge_yes": -0.026,
+       "edge_no": -0.024
+      },
+      {
+       "stat": "rush_yds",
+       "line": 40,
+       "p_yes": 0.7465,
+       "yes_ask": 0.76,
+       "no_ask": 0.26,
+       "edge_yes": -0.0335,
+       "edge_no": -0.0265
+      },
+      {
+       "stat": "rush_yds",
+       "line": 50,
+       "p_yes": 0.6212,
+       "yes_ask": 0.63,
+       "no_ask": 0.38,
+       "edge_yes": -0.0288,
+       "edge_no": -0.0212
+      },
+      {
+       "stat": "rush_yds",
+       "line": 60,
+       "p_yes": 0.5109,
+       "yes_ask": 0.52,
+       "no_ask": 0.49,
+       "edge_yes": -0.0291,
+       "edge_no": -0.0209
+      },
+      {
+       "stat": "rush_yds",
+       "line": 65,
+       "p_yes": 0.4323,
+       "yes_ask": 0.44,
+       "no_ask": 0.57,
+       "edge_yes": -0.0277,
+       "edge_no": -0.0223
+      },
+      {
+       "stat": "rush_yds",
+       "line": 70,
+       "p_yes": 0.4014,
+       "yes_ask": 0.41,
+       "no_ask": 0.6,
+       "edge_yes": -0.0286,
+       "edge_no": -0.0214
+      },
+      {
+       "stat": "rush_yds",
+       "line": 80,
+       "p_yes": 0.2882,
+       "yes_ask": 0.3,
+       "no_ask": 0.72,
+       "edge_yes": -0.0318,
+       "edge_no": -0.0282
+      },
+      {
+       "stat": "rush_yds",
+       "line": 90,
+       "p_yes": 0.1901,
+       "yes_ask": 0.21,
+       "no_ask": 0.83,
+       "edge_yes": -0.0399,
+       "edge_no": -0.0301
+      },
+      {
+       "stat": "rush_yds",
+       "line": 100,
+       "p_yes": 0.1258,
+       "yes_ask": 0.15,
+       "no_ask": 0.9,
+       "edge_yes": -0.0342,
+       "edge_no": -0.0358
+      },
+      {
+       "stat": "rush_yds",
+       "line": 110,
+       "p_yes": 0.0907,
+       "yes_ask": 0.11,
+       "no_ask": 0.93,
+       "edge_yes": -0.0293,
+       "edge_no": -0.0307
+      },
+      {
+       "stat": "rush_yds",
+       "line": 120,
+       "p_yes": 0.0703,
+       "yes_ask": 0.09,
+       "no_ask": 0.95,
+       "edge_yes": -0.0297,
+       "edge_no": -0.0303
+      },
+      {
+       "stat": "rush_yds",
+       "line": 130,
+       "p_yes": 0.0454,
+       "yes_ask": 0.07,
+       "no_ask": 0.98,
+       "edge_yes": -0.0346,
+       "edge_no": -0.0354
+      },
+      {
+       "stat": "rush_yds",
+       "line": 140,
+       "p_yes": 0.0352,
+       "yes_ask": 0.05,
+       "no_ask": 0.98,
+       "edge_yes": -0.0248,
+       "edge_no": -0.0252
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.567,
+       "yes_ask": 0.57,
+       "no_ask": 0.44,
+       "edge_yes": -0.023,
+       "edge_no": -0.027
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.2066,
+       "yes_ask": 0.21,
+       "no_ask": 0.8,
+       "edge_yes": -0.0234,
+       "edge_no": -0.0266
+      },
+      {
+       "stat": "td",
+       "line": 3,
+       "p_yes": 0.0362,
+       "yes_ask": 0.05,
+       "no_ask": 0.98,
+       "edge_yes": -0.0238,
+       "edge_no": -0.0262
+      }
+     ]
+    },
+    {
+     "athlete_id": "4241389",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "games": 13,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": -0.5,
+      "rec_yds": 103.2,
+      "rec": 7.7,
+      "td": 0.8
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": -0.2,
+      "rec_yds": 101.0,
+      "rec": 7.2,
+      "td": 0.56
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rec_yds": {
+       "line": 104,
+       "p": 0.4
+      },
+      "rec": {
+       "line": 8,
+       "p": 0.421
+      },
+      "td": {
+       "line": 1,
+       "p": 0.429
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.9034,
+       "yes_ask": 0.92,
+       "no_ask": 0.11,
+       "edge_yes": -0.0266,
+       "edge_no": -0.0234
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.8081,
+       "yes_ask": 0.82,
+       "no_ask": 0.2,
+       "edge_yes": -0.0319,
+       "edge_no": -0.0281
+      },
+      {
+       "stat": "rec",
+       "line": 6,
+       "p_yes": 0.7074,
+       "yes_ask": 0.72,
+       "no_ask": 0.3,
+       "edge_yes": -0.0326,
+       "edge_no": -0.0274
+      },
+      {
+       "stat": "rec",
+       "line": 7,
+       "p_yes": 0.5826,
+       "yes_ask": 0.59,
+       "no_ask": 0.42,
+       "edge_yes": -0.0274,
+       "edge_no": -0.0226
+      },
+      {
+       "stat": "rec",
+       "line": 8,
+       "p_yes": 0.4153,
+       "yes_ask": 0.42,
+       "no_ask": 0.59,
+       "edge_yes": -0.0247,
+       "edge_no": -0.0253
+      },
+      {
+       "stat": "rec",
+       "line": 9,
+       "p_yes": 0.3152,
+       "yes_ask": 0.32,
+       "no_ask": 0.69,
+       "edge_yes": -0.0248,
+       "edge_no": -0.0252
+      },
+      {
+       "stat": "rec",
+       "line": 10,
+       "p_yes": 0.2111,
+       "yes_ask": 0.22,
+       "no_ask": 0.8,
+       "edge_yes": -0.0289,
+       "edge_no": -0.0311
+      },
+      {
+       "stat": "rec",
+       "line": 11,
+       "p_yes": 0.1412,
+       "yes_ask": 0.15,
+       "no_ask": 0.87,
+       "edge_yes": -0.0188,
+       "edge_no": -0.0212
+      },
+      {
+       "stat": "rec",
+       "line": 12,
+       "p_yes": 0.0911,
+       "yes_ask": 0.11,
+       "no_ask": 0.93,
+       "edge_yes": -0.0289,
+       "edge_no": -0.0311
+      },
+      {
+       "stat": "rec",
+       "line": 13,
+       "p_yes": 0.0511,
+       "yes_ask": 0.07,
+       "no_ask": 0.97,
+       "edge_yes": -0.0289,
+       "edge_no": -0.0311
+      },
+      {
+       "stat": "rec",
+       "line": 14,
+       "p_yes": 0.0308,
+       "yes_ask": 0.05,
+       "no_ask": 0.99,
+       "edge_yes": -0.0292,
+       "edge_no": -0.0308
+      },
+      {
+       "stat": "rec",
+       "line": 15,
+       "p_yes": 0.0253,
+       "yes_ask": 0.04,
+       "no_ask": 0.99,
+       "edge_yes": -0.0247,
+       "edge_no": -0.0253
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.8325,
+       "yes_ask": 0.85,
+       "no_ask": 0.18,
+       "edge_yes": -0.0275,
+       "edge_no": -0.0325
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.7574,
+       "yes_ask": 0.77,
+       "no_ask": 0.25,
+       "edge_yes": -0.0326,
+       "edge_no": -0.0274
+      },
+      {
+       "stat": "rec_yds",
+       "line": 70,
+       "p_yes": 0.6727,
+       "yes_ask": 0.68,
+       "no_ask": 0.33,
+       "edge_yes": -0.0273,
+       "edge_no": -0.0227
+      },
+      {
+       "stat": "rec_yds",
+       "line": 80,
+       "p_yes": 0.5835,
+       "yes_ask": 0.59,
+       "no_ask": 0.42,
+       "edge_yes": -0.0265,
+       "edge_no": -0.0235
+      },
+      {
+       "stat": "rec_yds",
+       "line": 90,
+       "p_yes": 0.4946,
+       "yes_ask": 0.5,
+       "no_ask": 0.51,
+       "edge_yes": -0.0254,
+       "edge_no": -0.0246
+      },
+      {
+       "stat": "rec_yds",
+       "line": 100,
+       "p_yes": 0.4154,
+       "yes_ask": 0.42,
+       "no_ask": 0.59,
+       "edge_yes": -0.0246,
+       "edge_no": -0.0254
+      },
+      {
+       "stat": "rec_yds",
+       "line": 110,
+       "p_yes": 0.346,
+       "yes_ask": 0.35,
+       "no_ask": 0.66,
+       "edge_yes": -0.024,
+       "edge_no": -0.026
+      },
+      {
+       "stat": "rec_yds",
+       "line": 120,
+       "p_yes": 0.2769,
+       "yes_ask": 0.28,
+       "no_ask": 0.73,
+       "edge_yes": -0.0231,
+       "edge_no": -0.0269
+      },
+      {
+       "stat": "rec_yds",
+       "line": 130,
+       "p_yes": 0.2271,
+       "yes_ask": 0.24,
+       "no_ask": 0.79,
+       "edge_yes": -0.0329,
+       "edge_no": -0.0371
+      },
+      {
+       "stat": "rec_yds",
+       "line": 140,
+       "p_yes": 0.1822,
+       "yes_ask": 0.19,
+       "no_ask": 0.83,
+       "edge_yes": -0.0278,
+       "edge_no": -0.0222
+      },
+      {
+       "stat": "rec_yds",
+       "line": 150,
+       "p_yes": 0.1376,
+       "yes_ask": 0.14,
+       "no_ask": 0.87,
+       "edge_yes": -0.0124,
+       "edge_no": -0.0176
+      },
+      {
+       "stat": "rec_yds",
+       "line": 160,
+       "p_yes": 0.1123,
+       "yes_ask": 0.12,
+       "no_ask": 0.9,
+       "edge_yes": -0.0177,
+       "edge_no": -0.0223
+      },
+      {
+       "stat": "rec_yds",
+       "line": 170,
+       "p_yes": 0.0871,
+       "yes_ask": 0.09,
+       "no_ask": 0.92,
+       "edge_yes": -0.0129,
+       "edge_no": -0.0171
+      },
+      {
+       "stat": "rec_yds",
+       "line": 180,
+       "p_yes": 0.0571,
+       "yes_ask": 0.08,
+       "no_ask": 0.97,
+       "edge_yes": -0.0329,
+       "edge_no": -0.0371
+      },
+      {
+       "stat": "rec_yds",
+       "line": 190,
+       "p_yes": 0.0369,
+       "yes_ask": 0.06,
+       "no_ask": 0.99,
+       "edge_yes": -0.0331,
+       "edge_no": -0.0369
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.4822,
+       "yes_ask": 0.49,
+       "no_ask": 0.52,
+       "edge_yes": -0.0278,
+       "edge_no": -0.0222
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.1241,
+       "yes_ask": 0.13,
+       "no_ask": 0.88,
+       "edge_yes": -0.0159,
+       "edge_no": -0.0141
+      },
+      {
+       "stat": "td",
+       "line": 3,
+       "p_yes": 0.0247,
+       "yes_ask": 0.03,
+       "no_ask": 0.98,
+       "edge_yes": -0.0153,
+       "edge_no": -0.0147
+      }
+     ]
+    },
+    {
+     "athlete_id": "4426354",
+     "name": "George Pickens",
+     "pos": "WR",
+     "games": 12,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.5,
+      "rec_yds": 72.5,
+      "rec": 5.4,
+      "td": 0.5
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.7,
+      "rec_yds": 68.3,
+      "rec": 5.2,
+      "td": 0.43
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rush_yds": {
+       "line": 1,
+       "p": 0.061
+      },
+      "rec_yds": {
+       "line": 73,
+       "p": 0.378
+      },
+      "rec": {
+       "line": 6,
+       "p": 0.411
+      },
+      "td": {
+       "line": 1,
+       "p": 0.349
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.8543,
+       "yes_ask": 0.86,
+       "no_ask": 0.15,
+       "edge_yes": -0.0157,
+       "edge_no": -0.0143
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.7146,
+       "yes_ask": 0.73,
+       "no_ask": 0.3,
+       "edge_yes": -0.0354,
+       "edge_no": -0.0346
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.5646,
+       "yes_ask": 0.57,
+       "no_ask": 0.44,
+       "edge_yes": -0.0254,
+       "edge_no": -0.0246
+      },
+      {
+       "stat": "rec",
+       "line": 6,
+       "p_yes": 0.4148,
+       "yes_ask": 0.42,
+       "no_ask": 0.59,
+       "edge_yes": -0.0252,
+       "edge_no": -0.0248
+      },
+      {
+       "stat": "rec",
+       "line": 7,
+       "p_yes": 0.266,
+       "yes_ask": 0.28,
+       "no_ask": 0.75,
+       "edge_yes": -0.034,
+       "edge_no": -0.036
+      },
+      {
+       "stat": "rec",
+       "line": 8,
+       "p_yes": 0.1662,
+       "yes_ask": 0.18,
+       "no_ask": 0.85,
+       "edge_yes": -0.0338,
+       "edge_no": -0.0262
+      },
+      {
+       "stat": "rec",
+       "line": 9,
+       "p_yes": 0.0913,
+       "yes_ask": 0.11,
+       "no_ask": 0.93,
+       "edge_yes": -0.0287,
+       "edge_no": -0.0313
+      },
+      {
+       "stat": "rec",
+       "line": 10,
+       "p_yes": 0.0509,
+       "yes_ask": 0.07,
+       "no_ask": 0.97,
+       "edge_yes": -0.0291,
+       "edge_no": -0.0309
+      },
+      {
+       "stat": "rec",
+       "line": 11,
+       "p_yes": 0.0305,
+       "yes_ask": 0.05,
+       "no_ask": 0.99,
+       "edge_yes": -0.0295,
+       "edge_no": -0.0305
+      },
+      {
+       "stat": "rec",
+       "line": 12,
+       "p_yes": 0.0249,
+       "yes_ask": 0.04,
+       "no_ask": 0.99,
+       "edge_yes": -0.0251,
+       "edge_no": -0.0249
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.8151,
+       "yes_ask": 0.82,
+       "no_ask": 0.19,
+       "edge_yes": -0.0249,
+       "edge_no": -0.0251
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.7194,
+       "yes_ask": 0.73,
+       "no_ask": 0.29,
+       "edge_yes": -0.0306,
+       "edge_no": -0.0294
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.6046,
+       "yes_ask": 0.61,
+       "no_ask": 0.4,
+       "edge_yes": -0.0254,
+       "edge_no": -0.0246
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.5045,
+       "yes_ask": 0.51,
+       "no_ask": 0.5,
+       "edge_yes": -0.0255,
+       "edge_no": -0.0245
+      },
+      {
+       "stat": "rec_yds",
+       "line": 65,
+       "p_yes": 0.4451,
+       "yes_ask": 0.45,
+       "no_ask": 0.56,
+       "edge_yes": -0.0249,
+       "edge_no": -0.0251
+      },
+      {
+       "stat": "rec_yds",
+       "line": 70,
+       "p_yes": 0.4049,
+       "yes_ask": 0.41,
+       "no_ask": 0.6,
+       "edge_yes": -0.0251,
+       "edge_no": -0.0249
+      },
+      {
+       "stat": "rec_yds",
+       "line": 80,
+       "p_yes": 0.3155,
+       "yes_ask": 0.32,
+       "no_ask": 0.69,
+       "edge_yes": -0.0245,
+       "edge_no": -0.0255
+      },
+      {
+       "stat": "rec_yds",
+       "line": 90,
+       "p_yes": 0.2409,
+       "yes_ask": 0.25,
+       "no_ask": 0.77,
+       "edge_yes": -0.0291,
+       "edge_no": -0.0309
+      },
+      {
+       "stat": "rec_yds",
+       "line": 100,
+       "p_yes": 0.1954,
+       "yes_ask": 0.2,
+       "no_ask": 0.81,
+       "edge_yes": -0.0246,
+       "edge_no": -0.0254
+      },
+      {
+       "stat": "rec_yds",
+       "line": 110,
+       "p_yes": 0.1313,
+       "yes_ask": 0.14,
+       "no_ask": 0.88,
+       "edge_yes": -0.0187,
+       "edge_no": -0.0213
+      },
+      {
+       "stat": "rec_yds",
+       "line": 120,
+       "p_yes": 0.1059,
+       "yes_ask": 0.12,
+       "no_ask": 0.91,
+       "edge_yes": -0.0241,
+       "edge_no": -0.0259
+      },
+      {
+       "stat": "rec_yds",
+       "line": 130,
+       "p_yes": 0.0711,
+       "yes_ask": 0.09,
+       "no_ask": 0.95,
+       "edge_yes": -0.0289,
+       "edge_no": -0.0311
+      },
+      {
+       "stat": "rec_yds",
+       "line": 140,
+       "p_yes": 0.0413,
+       "yes_ask": 0.06,
+       "no_ask": 0.98,
+       "edge_yes": -0.0287,
+       "edge_no": -0.0313
+      },
+      {
+       "stat": "rec_yds",
+       "line": 150,
+       "p_yes": 0.031,
+       "yes_ask": 0.05,
+       "no_ask": 0.99,
+       "edge_yes": -0.029,
+       "edge_no": -0.031
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.4022,
+       "yes_ask": 0.41,
+       "no_ask": 0.6,
+       "edge_yes": -0.0278,
+       "edge_no": -0.0222
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.07,
+       "yes_ask": 0.08,
+       "no_ask": 0.94,
+       "edge_yes": -0.02,
+       "edge_no": -0.02
+      },
+      {
+       "stat": "td",
+       "line": 3,
+       "p_yes": 0.0147,
+       "yes_ask": 0.02,
+       "no_ask": 0.99,
+       "edge_yes": -0.0153,
+       "edge_no": -0.0147
+      }
+     ]
+    },
+    {
+     "athlete_id": "5083754",
+     "name": "Ryan Flournoy",
+     "pos": "WR",
+     "games": 12,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.2,
+      "rec_yds": 42.5,
+      "rec": 3.6,
+      "td": 0.2
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.2,
+      "rec_yds": 39.8,
+      "rec": 3.4,
+      "td": 0.2
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rush_yds": {
+       "line": 1,
+       "p": 0.008
+      },
+      "rec_yds": {
+       "line": 43,
+       "p": 0.37
+      },
+      "rec": {
+       "line": 4,
+       "p": 0.439
+      },
+      "td": {
+       "line": 1,
+       "p": 0.181
+      }
+     },
+     "lines": [
+      {
+       "stat": "rec",
+       "line": 2,
+       "p_yes": 0.779,
+       "yes_ask": 0.79,
+       "no_ask": 0.24,
+       "edge_yes": -0.031,
+       "edge_no": -0.039
+      },
+      {
+       "stat": "rec",
+       "line": 3,
+       "p_yes": 0.5743,
+       "yes_ask": 0.58,
+       "no_ask": 0.44,
+       "edge_yes": -0.0257,
+       "edge_no": -0.0343
+      },
+      {
+       "stat": "rec",
+       "line": 4,
+       "p_yes": 0.3591,
+       "yes_ask": 0.37,
+       "no_ask": 0.66,
+       "edge_yes": -0.0309,
+       "edge_no": -0.0391
+      },
+      {
+       "stat": "rec",
+       "line": 5,
+       "p_yes": 0.2075,
+       "yes_ask": 0.22,
+       "no_ask": 0.81,
+       "edge_yes": -0.0325,
+       "edge_no": -0.0375
+      },
+      {
+       "stat": "rec",
+       "line": 6,
+       "p_yes": 0.1063,
+       "yes_ask": 0.12,
+       "no_ask": 0.91,
+       "edge_yes": -0.0237,
+       "edge_no": -0.0263
+      },
+      {
+       "stat": "rec",
+       "line": 7,
+       "p_yes": 0.0554,
+       "yes_ask": 0.06,
+       "no_ask": 0.95,
+       "edge_yes": -0.0146,
+       "edge_no": -0.0154
+      },
+      {
+       "stat": "rec",
+       "line": 8,
+       "p_yes": 0.0298,
+       "yes_ask": 0.05,
+       "no_ask": 0.99,
+       "edge_yes": -0.0302,
+       "edge_no": -0.0298
+      },
+      {
+       "stat": "rec_yds",
+       "line": 10,
+       "p_yes": 0.8217,
+       "yes_ask": 0.82,
+       "no_ask": 0.19,
+       "edge_yes": -0.0183,
+       "edge_no": -0.0317
+      },
+      {
+       "stat": "rec_yds",
+       "line": 15,
+       "p_yes": 0.7407,
+       "yes_ask": 0.74,
+       "no_ask": 0.27,
+       "edge_yes": -0.0193,
+       "edge_no": -0.0307
+      },
+      {
+       "stat": "rec_yds",
+       "line": 20,
+       "p_yes": 0.655,
+       "yes_ask": 0.66,
+       "no_ask": 0.36,
+       "edge_yes": -0.025,
+       "edge_no": -0.035
+      },
+      {
+       "stat": "rec_yds",
+       "line": 25,
+       "p_yes": 0.5836,
+       "yes_ask": 0.59,
+       "no_ask": 0.43,
+       "edge_yes": -0.0264,
+       "edge_no": -0.0336
+      },
+      {
+       "stat": "rec_yds",
+       "line": 30,
+       "p_yes": 0.5222,
+       "yes_ask": 0.53,
+       "no_ask": 0.49,
+       "edge_yes": -0.0278,
+       "edge_no": -0.0322
+      },
+      {
+       "stat": "rec_yds",
+       "line": 40,
+       "p_yes": 0.372,
+       "yes_ask": 0.38,
+       "no_ask": 0.64,
+       "edge_yes": -0.028,
+       "edge_no": -0.032
+      },
+      {
+       "stat": "rec_yds",
+       "line": 50,
+       "p_yes": 0.2615,
+       "yes_ask": 0.27,
+       "no_ask": 0.75,
+       "edge_yes": -0.0285,
+       "edge_no": -0.0315
+      },
+      {
+       "stat": "rec_yds",
+       "line": 60,
+       "p_yes": 0.181,
+       "yes_ask": 0.19,
+       "no_ask": 0.83,
+       "edge_yes": -0.029,
+       "edge_no": -0.021
+      },
+      {
+       "stat": "rec_yds",
+       "line": 70,
+       "p_yes": 0.116,
+       "yes_ask": 0.12,
+       "no_ask": 0.89,
+       "edge_yes": -0.014,
+       "edge_no": -0.016
+      },
+      {
+       "stat": "rec_yds",
+       "line": 80,
+       "p_yes": 0.0758,
+       "yes_ask": 0.09,
+       "no_ask": 0.94,
+       "edge_yes": -0.0242,
+       "edge_no": -0.0258
+      },
+      {
+       "stat": "rec_yds",
+       "line": 90,
+       "p_yes": 0.0505,
+       "yes_ask": 0.06,
+       "no_ask": 0.96,
+       "edge_yes": -0.0195,
+       "edge_no": -0.0205
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.1801,
+       "yes_ask": 0.19,
+       "no_ask": 0.83,
+       "edge_yes": -0.0299,
+       "edge_no": -0.0201
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0199,
+       "yes_ask": 0.03,
+       "no_ask": 0.99,
+       "edge_yes": -0.0201,
+       "edge_no": -0.0199
+      }
+     ]
+    },
+    {
+     "athlete_id": "4360967",
+     "name": "Brevyn Spann-Ford",
+     "pos": "",
+     "games": 13,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.1,
+      "rec_yds": 15.5,
+      "rec": 1.6,
+      "td": 0.1
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 0.1,
+      "rec_yds": 16.4,
+      "rec": 1.7,
+      "td": 0.1
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rush_yds": {
+       "line": 1,
+       "p": 0.002
+      },
+      "rec_yds": {
+       "line": 16,
+       "p": 0.396
+      },
+      "rec": {
+       "line": 2,
+       "p": 0.494
+      },
+      "td": {
+       "line": 1,
+       "p": 0.095
+      }
+     },
+     "lines": [
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.1421,
+       "yes_ask": 0.15,
+       "no_ask": 0.86,
+       "edge_yes": -0.0179,
+       "edge_no": -0.0121
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0142,
+       "yes_ask": 0.02,
+       "no_ask": 0.99,
+       "edge_yes": -0.0158,
+       "edge_no": -0.0142
+      }
+     ]
+    },
+    {
+     "athlete_id": "4372519",
+     "name": "Jashaun Corbin",
+     "pos": "",
+     "games": 2,
+     "avg": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 26.5,
+      "rec_yds": 2.5,
+      "rec": 0.5,
+      "td": 0.0
+     },
+     "proj": {
+      "pass_yds": 0.0,
+      "pass_td": 0.0,
+      "rush_yds": 22.6,
+      "rec_yds": 2.2,
+      "rec": 0.4,
+      "td": 0.17
+     },
+     "miss_prob": 0.0,
+     "hit_avg": {
+      "rush_yds": {
+       "line": 27,
+       "p": 0.318
+      },
+      "rec_yds": {
+       "line": 3,
+       "p": 0.135
+      },
+      "rec": {
+       "line": 1,
+       "p": 0.302
+      }
+     },
+     "lines": [
+      {
+       "stat": "rush_yds",
+       "line": 10,
+       "p_yes": 0.517,
+       "yes_ask": 0.51,
+       "no_ask": 0.5,
+       "edge_yes": -0.013,
+       "edge_no": -0.037
+      },
+      {
+       "stat": "rush_yds",
+       "line": 15,
+       "p_yes": 0.3656,
+       "yes_ask": 0.39,
+       "no_ask": 0.68,
+       "edge_yes": -0.0444,
+       "edge_no": -0.0656
+      },
+      {
+       "stat": "rush_yds",
+       "line": 20,
+       "p_yes": 0.2781,
+       "yes_ask": 0.28,
+       "no_ask": 0.74,
+       "edge_yes": -0.0219,
+       "edge_no": -0.0381
+      },
+      {
+       "stat": "rush_yds",
+       "line": 25,
+       "p_yes": 0.1819,
+       "yes_ask": 0.2,
+       "no_ask": 0.85,
+       "edge_yes": -0.0381,
+       "edge_no": -0.0419
+      },
+      {
+       "stat": "rush_yds",
+       "line": 30,
+       "p_yes": 0.1254,
+       "yes_ask": 0.15,
+       "no_ask": 0.91,
+       "edge_yes": -0.0346,
+       "edge_no": -0.0454
+      },
+      {
+       "stat": "rush_yds",
+       "line": 40,
+       "p_yes": 0.0631,
+       "yes_ask": 0.08,
+       "no_ask": 0.96,
+       "edge_yes": -0.0269,
+       "edge_no": -0.0331
+      },
+      {
+       "stat": "rush_yds",
+       "line": 50,
+       "p_yes": 0.0417,
+       "yes_ask": 0.06,
+       "no_ask": 0.98,
+       "edge_yes": -0.0283,
+       "edge_no": -0.0317
+      },
+      {
+       "stat": "td",
+       "line": 1,
+       "p_yes": 0.0877,
+       "yes_ask": 0.09,
+       "no_ask": 0.92,
+       "edge_yes": -0.0123,
+       "edge_no": -0.0177
+      },
+      {
+       "stat": "td",
+       "line": 2,
+       "p_yes": 0.0129,
+       "yes_ask": 0.01,
+       "no_ask": null,
+       "edge_yes": -0.0071,
+       "edge_no": null
+      }
+     ]
+    }
+   ]
+  },
+  "defense": {
+   "away": {
+    "pass_yds": 1.051,
+    "rush_yds": 1.236,
+    "rec": 0.956,
+    "td": 1.337,
+    "games": 13
+   },
+   "home": {
+    "pass_yds": 0.958,
+    "rush_yds": 0.855,
+    "rec": 0.982,
+    "td": 0.679,
+    "games": 13
+   }
+  },
+  "factors": {
+   "home": {
+    "pass_yds": 1.103,
+    "rec_yds": 1.103,
+    "rec": 1.052,
+    "rush_yds": 1.235,
+    "td": 1.271,
+    "pass_td": 1.271
+   },
+   "away": {
+    "pass_yds": 0.933,
+    "rec_yds": 0.933,
+    "rec": 0.944,
+    "rush_yds": 0.854,
+    "td": 0.845,
+    "pass_td": 0.845
+   }
+  },
+  "market_weight": 0.95
+ },
+ "generated_at": "2026-12-20T20:12:08+00:00",
+ "preview": false,
+ "tip": "2026-12-20T21:25:00+00:00",
+ "tip_et": "Sun Dec 20, 4:25 PM ET",
+ "tip_az": "Sun Dec 20, 2:25 PM AZ",
+ "home": {
+  "id": "14",
+  "abbr": "LAR",
+  "name": "Los Angeles Rams",
+  "nickname": "Rams",
+  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+  "score": 0,
+  "winner": null,
+  "standing": {
+   "abbr": "LAR",
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "gp": 13,
+   "diff_pg": 4.0,
+   "pf_pg": 22.8,
+   "pa_pg": 18.8,
+   "streak": "L2",
+   "home_record": "3-4",
+   "road_record": "4-2",
+   "seed": 8,
+   "conference": "NFC"
+  },
+  "form": {
+   "games": 3,
+   "wins": 1,
+   "losses": 2,
+   "avg_margin": -3.0,
+   "results": [
+    {
+     "date": "2026-12-13T21:25:00+00:00",
+     "opp": "SF",
+     "home": false,
+     "score": "12-27",
+     "won": false,
+     "tie": false
+    },
+    {
+     "date": "2026-12-04T01:15:00+00:00",
+     "opp": "KC",
+     "home": true,
+     "score": "10-17",
+     "won": false,
+     "tie": false
+    },
+    {
+     "date": "2026-11-26T01:00:00+00:00",
+     "opp": "GB",
+     "home": true,
+     "score": "26-13",
+     "won": true,
+     "tie": false
+    }
+   ],
+   "back_to_back": false,
+   "rest_days": 7,
+   "off_bye": false,
+   "short_week": false
+  },
+  "availability": {
+   "players": [
+    {
+     "athlete_id": "4250621",
+     "name": "Kobie Turner",
+     "slot": "lde",
+     "pos": "LDE",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.6,
+     "played_share": 0.75,
+     "expected_loss": 0.0,
+     "backup": "Braden Fiske",
+     "backup_id": "4362245"
+    },
+    {
+     "athlete_id": "4431118",
+     "name": "Ty Hamilton",
+     "slot": "nt",
+     "pos": "NT",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 0.5,
+     "expected_loss": 0.0,
+     "backup": "Poona Ford",
+     "backup_id": "3125114"
+    },
+    {
+     "athlete_id": "16716",
+     "name": "Aaron Donald",
+     "slot": "rde",
+     "pos": "RDE",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.6,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Tyler Davis",
+     "backup_id": "4568217"
+    },
+    {
+     "athlete_id": "4875196",
+     "name": "Byron Young",
+     "slot": "wlb",
+     "pos": "WLB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.3,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Josaiah Stewart",
+     "backup_id": "4682983"
+    },
+    {
+     "athlete_id": "4243181",
+     "name": "Nate Landman",
+     "slot": "lilb",
+     "pos": "LILB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.3,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Grant Stuard",
+     "backup_id": "4240255"
+    },
+    {
+     "athlete_id": "4428550",
+     "name": "Omar Speights",
+     "slot": "rilb",
+     "pos": "RILB",
+     "side": "defense",
+     "status": "Out",
+     "detail": "Knee - MCL Sprain",
+     "comment": "inactive",
+     "miss_prob": 1.0,
+     "impact": 0.3,
+     "played_share": 0.75,
+     "expected_loss": 0.26,
+     "backup": "Shaun Dolac",
+     "backup_id": "4693848"
+    },
+    {
+     "athlete_id": "3122132",
+     "name": "Myles Garrett",
+     "slot": "slb",
+     "pos": "SLB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": "",
+     "miss_prob": 0.0,
+     "impact": 0.3,
+     "played_share": 0.5,
+     "expected_loss": 0.0,
+     "backup": "Wesley Bailey",
+     "backup_id": "4430919"
+    },
+    {
+     "athlete_id": "4572371",
+     "name": "Josh Wallace",
+     "slot": "lcb",
+     "pos": "LCB",
+     "side": "defense",
+     "status": "Out",
+     "detail": "Hamstring Not Specified",
+     "comment": "inactive",
+     "miss_prob": 1.0,
+     "impact": 0.55,
+     "played_share": 0.75,
+     "expected_loss": 0.48,
+     "backup": "Emmanuel Forbes Jr.",
+     "backup_id": "4429767"
+    },
+    {
+     "athlete_id": "4242154",
+     "name": "Kam Curl",
+     "slot": "ss",
+     "pos": "SS",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Jaylen McCollough",
+     "backup_id": "4427120"
+    },
+    {
+     "athlete_id": "4596363",
+     "name": "Kamren Kinchens",
+     "slot": "fs",
+     "pos": "FS",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Maximus Pulley",
+     "backup_id": "5082391"
+    },
+    {
+     "athlete_id": "4426405",
+     "name": "Trent McDuffie",
+     "slot": "rcb",
+     "pos": "RCB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": "McDuffie (ankle) does not carry an injury designation into Sunday's game against the Cowboys, Sarah Barshop of ESPN.com reports.",
+     "miss_prob": 0.0,
+     "impact": 0.55,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Cam Lampkin",
+     "backup_id": "4427752"
+    },
+    {
+     "athlete_id": "4249128",
+     "name": "Quentin Lake",
+     "slot": "nb",
+     "pos": "NB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.25,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Josh Wallace",
+     "backup_id": "4572371"
+    },
+    {
+     "athlete_id": "16339",
+     "name": "Brandon McManus",
+     "slot": "pk",
+     "pos": "PK",
+     "side": "special",
+     "status": "Available",
+     "detail": null,
+     "comment": "McManus made all four of his field-goal attempts in Sunday's 27-12 loss to the 49ers.",
+     "miss_prob": 0.0,
+     "impact": 0.4,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Joshua Karty",
+     "backup_id": "4566192"
+    },
+    {
+     "athlete_id": "4710855",
+     "name": "Konata Mumpfield",
+     "slot": "wr1",
+     "pos": "WR",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Mumpfield (chest) was a full practice participant Thursday, Adam Grosbard of The Orange County Register reports.",
+     "miss_prob": 0.0,
+     "impact": 1.0,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "CJ Daniels",
+     "backup_id": "4605951"
+    },
+    {
+     "athlete_id": "4386544",
+     "name": "Xavier Smith",
+     "slot": "wr2",
+     "pos": "WR",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Smith caught both of his targets for 12 yards in Sunday's 27-12 loss to the 49ers.",
+     "miss_prob": 0.0,
+     "impact": 0.6,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Brennan Presley",
+     "backup_id": "4431342"
+    },
+    {
+     "athlete_id": "4360797",
+     "name": "Tutu Atwell",
+     "slot": "wr3",
+     "pos": "WR",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Atwell caught three passes for 48 yards on five targets in Sunday's 27-12 loss to the 49ers.",
+     "miss_prob": 0.0,
+     "impact": 0.3,
+     "played_share": 0.75,
+     "expected_loss": 0.0,
+     "backup": "Davante Adams",
+     "backup_id": "16800"
+    },
+    {
+     "athlete_id": "4036135",
+     "name": "Alaric Jackson",
+     "slot": "lt",
+     "pos": "LT",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.8,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "David Quessenberry",
+     "backup_id": "15946"
+    },
+    {
+     "athlete_id": "4362474",
+     "name": "Steve Avila",
+     "slot": "lg",
+     "pos": "LG",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Justin Dedich",
+     "backup_id": "4360859"
+    },
+    {
+     "athlete_id": "3052180",
+     "name": "Coleman Shelton",
+     "slot": "c",
+     "pos": "C",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Shelton (hamstring) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",
+     "miss_prob": 0.0,
+     "impact": 0.4,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Beaux Limmer",
+     "backup_id": "4567175"
+    },
+    {
+     "athlete_id": "3917599",
+     "name": "Kevin Dotson",
+     "slot": "rg",
+     "pos": "RG",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Beaux Limmer",
+     "backup_id": "4567175"
+    },
+    {
+     "athlete_id": "15946",
+     "name": "David Quessenberry",
+     "slot": "rt",
+     "pos": "RT",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.5,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Keagen Trost",
+     "backup_id": "4575003"
+    },
+    {
+     "athlete_id": "12483",
+     "name": "Matthew Stafford",
+     "slot": "qb",
+     "pos": "QB",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Stafford acknowledged the possibility of eventually requiring surgery to address the UCL sprain in his right elbow, but he's expected to continue playing through the injury unless it dramatically worsens, Nate Atkins of The Athletic reports. \"I'm not going to play the hypothetical with you,\" Stafford said, when asked about needing surgery. \"Anything, I guess, is possible. I'm not really sure. I'm not really thinking about it, to be honest with you.\"",
+     "miss_prob": 0.0,
+     "impact": 4.5,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Stetson Bennett IV",
+     "backup_id": "4259553"
+    },
+    {
+     "athlete_id": "2573401",
+     "name": "Tyler Higbee",
+     "slot": "te",
+     "pos": "TE",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Higbee secured three of nine targets for 37 yards in the Rams' 27-12 loss to the 49ers on Sunday.",
+     "miss_prob": 0.0,
+     "impact": 0.5,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Colby Parkinson",
+     "backup_id": "4242557"
+    },
+    {
+     "athlete_id": "4429096",
+     "name": "Blake Corum",
+     "slot": "rb",
+     "pos": "RB",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Corum rushed 11 times for 93 yards and brought in his only target for 18 yards in the Rams' 27-12 loss to the 49ers on Sunday.",
+     "miss_prob": 0.0,
+     "impact": 0.4,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Kyren Williams",
+     "backup_id": "4430737"
+    }
+   ],
+   "starters_available": 22,
+   "starters_total": 24,
+   "all_starters_available": false,
+   "all_core_available": false,
+   "qb": {
+    "name": "Matthew Stafford",
+    "status": "Available",
+    "miss_prob": 0.0,
+    "backup": "Stetson Bennett IV",
+    "backup_id": "4259553",
+    "athlete_id": "12483"
+   },
+   "missing": [
+    "Omar Speights (RILB)",
+    "Josh Wallace (LCB)"
+   ],
+   "uncertain": [],
+   "injury_margin_loss": 0.74
+  }
+ },
+ "away": {
+  "id": "6",
+  "abbr": "DAL",
+  "name": "Dallas Cowboys",
+  "nickname": "Cowboys",
+  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+  "score": 0,
+  "winner": null,
+  "standing": {
+   "abbr": "DAL",
+   "wins": 5,
+   "losses": 8,
+   "ties": 0,
+   "gp": 13,
+   "diff_pg": -0.15,
+   "pf_pg": 29.6,
+   "pa_pg": 29.8,
+   "streak": "L2",
+   "home_record": "2-5",
+   "road_record": "3-3",
+   "seed": 12,
+   "conference": "NFC"
+  },
+  "form": {
+   "games": 3,
+   "wins": 1,
+   "losses": 2,
+   "avg_margin": -2.0,
+   "results": [
+    {
+     "date": "2026-12-08T01:15:00+00:00",
+     "opp": "SEA",
+     "home": false,
+     "score": "10-36",
+     "won": false,
+     "tie": false
+    },
+    {
+     "date": "2026-11-26T21:30:00+00:00",
+     "opp": "PHI",
+     "home": true,
+     "score": "38-39",
+     "won": false,
+     "tie": false
+    },
+    {
+     "date": "2026-11-22T18:00:00+00:00",
+     "opp": "TEN",
+     "home": true,
+     "score": "51-30",
+     "won": true,
+     "tie": false
+    }
+   ],
+   "back_to_back": false,
+   "rest_days": 13,
+   "off_bye": true,
+   "short_week": false
+  },
+  "availability": {
+   "players": [
+    {
+     "athlete_id": "4040982",
+     "name": "Quinnen Williams",
+     "slot": "lde",
+     "pos": "LDE",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Williams (oblique) has no injury designation for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",
+     "miss_prob": 0.0,
+     "impact": 0.6,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "LT Overton",
+     "backup_id": "4870960"
+    },
+    {
+     "athlete_id": "4367210",
+     "name": "Otito Ogbonnia",
+     "slot": "nt",
+     "pos": "NT",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Ogbonnia (ankle) was not listed on the Cowboys' injury report Wednesday, Tommy Yarrish of the team's official site.",
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Jonathan Bullard",
+     "backup_id": "2980097"
+    },
+    {
+     "athlete_id": "3122752",
+     "name": "Kenny Clark",
+     "slot": "rde",
+     "pos": "RDE",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.6,
+     "played_share": 0.75,
+     "expected_loss": 0.0,
+     "backup": "Elijah Garcia",
+     "backup_id": "4039170"
+    },
+    {
+     "athlete_id": "4046523",
+     "name": "Rashan Gary",
+     "slot": "wlb",
+     "pos": "WLB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.3,
+     "played_share": 0.75,
+     "expected_loss": 0.0,
+     "backup": "Malachi Lawrence",
+     "backup_id": "4710067"
+    },
+    {
+     "athlete_id": "4685400",
+     "name": "Shemar James",
+     "slot": "lilb",
+     "pos": "LILB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.3,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "DeMarvion Overshown",
+     "backup_id": "4362088"
+    },
+    {
+     "athlete_id": "4428914",
+     "name": "Dee Winters",
+     "slot": "rilb",
+     "pos": "RILB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.3,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Justin Barron",
+     "backup_id": "4429249"
+    },
+    {
+     "athlete_id": "4683848",
+     "name": "Donovan Ezeiruaku",
+     "slot": "slb",
+     "pos": "SLB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.3,
+     "played_share": 0.75,
+     "expected_loss": 0.0,
+     "backup": "James Houston",
+     "backup_id": "4240608"
+    },
+    {
+     "athlete_id": "4426506",
+     "name": "Joey Porter Jr.",
+     "slot": "lcb",
+     "pos": "LCB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.55,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Shavon Revel Jr.",
+     "backup_id": "5095865"
+    },
+    {
+     "athlete_id": "4043089",
+     "name": "Jalen Thompson",
+     "slot": "ss",
+     "pos": "SS",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 0.5,
+     "expected_loss": 0.0,
+     "backup": "P.J. Locke",
+     "backup_id": "3929850"
+    },
+    {
+     "athlete_id": "3121415",
+     "name": "Malik Hooker",
+     "slot": "fs",
+     "pos": "FS",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Alijah Clark",
+     "backup_id": "4595352"
+    },
+    {
+     "athlete_id": "4384549",
+     "name": "Cobie Durant",
+     "slot": "rcb",
+     "pos": "RCB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.55,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Ameer Speed",
+     "backup_id": "4259546"
+    },
+    {
+     "athlete_id": "4870706",
+     "name": "Caleb Downs",
+     "slot": "nb",
+     "pos": "NB",
+     "side": "defense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.25,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": null,
+     "backup_id": null
+    },
+    {
+     "athlete_id": "3953687",
+     "name": "Brandon Aubrey",
+     "slot": "pk",
+     "pos": "PK",
+     "side": "special",
+     "status": "Available",
+     "detail": null,
+     "comment": "Aubrey made his lone field-goal try and his only extra-point attempt in Monday's loss to the Seahawks.",
+     "miss_prob": 0.0,
+     "impact": 0.4,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": null,
+     "backup_id": null
+    },
+    {
+     "athlete_id": "4241389",
+     "name": "CeeDee Lamb",
+     "slot": "wr1",
+     "pos": "WR",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Lamb (ankle) wasn't listed on the Cowboys' injury report Wednesday, Tommy Yarrish of the Cowboys' official site reports.",
+     "miss_prob": 0.0,
+     "impact": 1.0,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "KaVontae Turpin",
+     "backup_id": "3676833"
+    },
+    {
+     "athlete_id": "4426354",
+     "name": "George Pickens",
+     "slot": "wr2",
+     "pos": "WR",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Pickens brought in three of five targets for 23 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night.",
+     "miss_prob": 0.0,
+     "impact": 0.6,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Jonathan Mingo",
+     "backup_id": "4426485"
+    },
+    {
+     "athlete_id": "5083754",
+     "name": "Ryan Flournoy",
+     "slot": "wr3",
+     "pos": "WR",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Flournoy brought in four of five targets for 30 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night.",
+     "miss_prob": 0.0,
+     "impact": 0.3,
+     "played_share": 0.75,
+     "expected_loss": 0.0,
+     "backup": "Camden Brown",
+     "backup_id": "4808759"
+    },
+    {
+     "athlete_id": "4609048",
+     "name": "Tyler Guyton",
+     "slot": "lt",
+     "pos": "LT",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.8,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Drew Shelton",
+     "backup_id": "4685554"
+    },
+    {
+     "athlete_id": "4568652",
+     "name": "Tyler Smith",
+     "slot": "lg",
+     "pos": "LG",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Elijah Klein",
+     "backup_id": "4362066"
+    },
+    {
+     "athlete_id": "4426663",
+     "name": "Cooper Beebe",
+     "slot": "c",
+     "pos": "C",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.4,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Nick Leverett",
+     "backup_id": "3920591"
+    },
+    {
+     "athlete_id": "4685263",
+     "name": "Tyler Booker",
+     "slot": "rg",
+     "pos": "RG",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",
+     "miss_prob": 0.0,
+     "impact": 0.35,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Drew Shelton",
+     "backup_id": "4685554"
+    },
+    {
+     "athlete_id": "3915834",
+     "name": "Terence Steele",
+     "slot": "rt",
+     "pos": "RT",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": null,
+     "miss_prob": 0.0,
+     "impact": 0.5,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Broderick Jones",
+     "backup_id": "4428990"
+    },
+    {
+     "athlete_id": "2577417",
+     "name": "Dak Prescott",
+     "slot": "qb",
+     "pos": "QB",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Prescott completed 16 of 24 passes for 193 yards with one touchdown and two interceptions and rushed four times for 21 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. He also lost a fumble.",
+     "miss_prob": 0.0,
+     "impact": 4.5,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Sam Howell",
+     "backup_id": "4426875"
+    },
+    {
+     "athlete_id": "4242355",
+     "name": "Jake Ferguson",
+     "slot": "te",
+     "pos": "TE",
+     "side": "offense",
+     "status": "Out",
+     "detail": "Knee - MCL Sprain",
+     "comment": "inactive",
+     "miss_prob": 1.0,
+     "impact": 0.5,
+     "played_share": 0.0,
+     "expected_loss": 0.25,
+     "backup": "Brevyn Spann-Ford",
+     "backup_id": "4360967"
+    },
+    {
+     "athlete_id": "4361579",
+     "name": "Javonte Williams",
+     "slot": "rb",
+     "pos": "RB",
+     "side": "offense",
+     "status": "Available",
+     "detail": null,
+     "comment": "Williams (ankle) is not on the injury report Wednesday, Tommy Yarrish of the Cowboys' official site reports.",
+     "miss_prob": 0.0,
+     "impact": 0.4,
+     "played_share": 1.0,
+     "expected_loss": 0.0,
+     "backup": "Jashaun Corbin",
+     "backup_id": "4372519"
+    }
+   ],
+   "starters_available": 23,
+   "starters_total": 24,
+   "all_starters_available": false,
+   "all_core_available": false,
+   "qb": {
+    "name": "Dak Prescott",
+    "status": "Available",
+    "miss_prob": 0.0,
+    "backup": "Sam Howell",
+    "backup_id": "4426875",
+    "athlete_id": "2577417"
+   },
+   "missing": [
+    "Jake Ferguson (TE)"
+   ],
+   "uncertain": [],
+   "injury_margin_loss": 0.25
+  }
+ },
+ "market": {
+  "source": "DraftKings moneyline via ESPN",
+  "p_home": 0.6579518111289748,
+  "p_home_open": 0.6750312469954812,
+  "home_ml": -217,
+  "away_ml": 181,
+  "home_ml_open": -238,
+  "away_ml_open": 195,
+  "home_spread": -3.5,
+  "total": 51.5,
+  "books": null,
+  "range": null
+ },
+ "kalshi": {
+  "event_ticker": "KXNFLGAME-26DEC20DALLAR",
+  "url": "https://kalshi.com/markets/kxnflgame",
+  "home": {
+   "ticker": "KXNFLGAME-26DEC20DALLAR-LAR",
+   "bid": 0.65,
+   "ask": 0.66,
+   "last": 0.66,
+   "mid": 0.655,
+   "spread": 0.01,
+   "volume": 288411.77,
+   "status": "active"
+  },
+  "away": {
+   "ticker": "KXNFLGAME-26DEC20DALLAR-DAL",
+   "bid": 0.34,
+   "ask": 0.35,
+   "last": 0.35,
+   "mid": 0.345,
+   "spread": 0.01,
+   "volume": 876770.76,
+   "status": "active"
+  },
+  "p_home": 0.655,
+  "illiquid": false,
+  "volume": 1165182.53
+ },
+ "model": {
+  "p_home_stats": 0.5965,
+  "expected_home_margin": 3.3,
+  "components": {
+   "season_rating_edge": 3.17,
+   "home_field": 1.5,
+   "form_edge": -0.39,
+   "rest_edge": -0.5,
+   "injury_edge": -0.49
+  },
+  "p_home_final": 0.643,
+  "market_weight": 0.75
+ },
+ "pick": {
+  "side": "home",
+  "team": "LAR",
+  "prob": 0.643
+ },
+ "edges": {
+  "home": -0.037,
+  "away": -0.013
+ },
+ "best_value": null,
+ "flags": [
+  "DAL starters out: Jake Ferguson (TE)",
+  "DAL coming off a bye",
+  "LAR starters out: Omar Speights (RILB), Josh Wallace (LCB)"
+ ]
+}
