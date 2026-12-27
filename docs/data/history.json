@@ -9596,12 +9596,21 @@
     "strength": "value",
     "ticker": "KXNBA3PT-26DEC26MEMLAC-MEMCBOOZER27-1",
     "team": "MEM",
-    "won": null,
+    "won": false,
     "close": 0.285,
-    "clv": -0.015
+    "clv": -0.015,
+    "status": "lost",
+    "pnl": -0.32
    }
   ],
-  "result": null,
-  "close_at": "2026-12-27T03:17:07+00:00"
+  "result": {
+   "home_score": 100,
+   "away_score": 122,
+   "home_won": false
+  },
+  "close_at": "2026-12-27T03:17:07+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  }
 ]
