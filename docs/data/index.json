@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:05:22+00:00",
+ "generated_at": "2026-12-27T02:16:59+00:00",
  "slate_date_et": "20261226",
  "slate": [
   {
@@ -274,7 +274,7 @@
    "event_id": "401910192",
    "tip": "2026-12-27T01:00:00+00:00",
    "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "home": {
     "abbr": "CHI",
     "name": "Chicago Bulls",
@@ -320,7 +320,7 @@
    "event_id": "401910193",
    "tip": "2026-12-27T01:00:00+00:00",
    "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "home": {
     "abbr": "DAL",
     "name": "Dallas Mavericks",
@@ -364,7 +364,7 @@
     "provider": "DraftKings",
     "details": "MEM -9.5",
     "home_spread": 9.5,
-    "total": 221.5,
+    "total": 222.5,
     "home_ml": 311,
     "away_ml": -394,
     "home_ml_open": 276,
@@ -386,9 +386,39 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-27T02:15:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401910194",
+    "tip": "2026-12-27T03:30:00+00:00",
+    "preview": false,
+    "home": "LAC",
+    "away": "MEM",
+    "p_home_final": 0.2019,
+    "p_home_stats": 0.1404,
+    "p_home_market": 0.23375320582584913,
+    "p_home_kalshi": 0.225,
+    "pick": "MEM",
+    "best_value": null,
+    "prop_picks": [
+     {
+      "athlete_id": "5041935",
+      "name": "Cameron Boozer",
+      "stat": "tpm",
+      "line": 1,
+      "side": "no",
+      "label": "Cameron Boozer under 1 threes",
+      "p": 0.4092,
+      "ask": 0.3,
+      "edge": 0.0892,
+      "strength": "value",
+      "ticker": "KXNBA3PT-26DEC26MEMLAC-MEMCBOOZER27-1",
+      "team": "MEM",
+      "won": null
+     }
+    ],
+    "result": null
+   }
   }
  ],
  "track_record": {
