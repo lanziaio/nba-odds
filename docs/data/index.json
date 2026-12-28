@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:15:31+00:00",
+ "generated_at": "2026-12-28T00:45:37+00:00",
  "slate_date_et": "20261227",
  "slate": [
   {
@@ -69,7 +69,7 @@
    "event_id": "401910196",
    "tip": "2026-12-27T23:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "CLE",
     "name": "Cleveland Cavaliers",
@@ -115,7 +115,7 @@
    "event_id": "401910197",
    "tip": "2026-12-27T23:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "MIA",
     "name": "Miami Heat",
@@ -207,7 +207,7 @@
    "event_id": "401910199",
    "tip": "2026-12-27T23:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "ORL",
     "name": "Orlando Magic",
@@ -253,7 +253,7 @@
    "event_id": "401910200",
    "tip": "2026-12-27T23:00:00+00:00",
    "state": "in",
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "SAC",
     "name": "Sacramento Kings",
@@ -380,8 +380,8 @@
   {
    "odds": {
     "provider": "DraftKings",
-    "details": "DEN -11.5",
-    "home_spread": -11.5,
+    "details": "DEN -12.5",
+    "home_spread": -12.5,
     "total": 231.5,
     "home_ml": -521,
     "away_ml": 395,
@@ -419,7 +419,8 @@
     "pick": "DEN",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-28T00:45:37+00:00"
    }
   },
   {
@@ -427,9 +428,9 @@
     "provider": "DraftKings",
     "details": "GS -1.5",
     "home_spread": -1.5,
-    "total": 229.5,
-    "home_ml": -108,
-    "away_ml": -109,
+    "total": 230.5,
+    "home_ml": -113,
+    "away_ml": -105,
     "home_ml_open": 116,
     "away_ml_open": -138
    },
@@ -470,11 +471,11 @@
   {
    "odds": {
     "provider": "DraftKings",
-    "details": "PHI -9.5",
-    "home_spread": 9.5,
-    "total": 219.5,
-    "home_ml": 304,
-    "away_ml": -384,
+    "details": "PHI -10.5",
+    "home_spread": 10.5,
+    "total": 220.5,
+    "home_ml": 359,
+    "away_ml": -465,
     "home_ml_open": 291,
     "away_ml_open": -366
    },
@@ -494,9 +495,28 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-28T00:45:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401910205",
+    "tip": "2026-12-28T02:00:00+00:00",
+    "preview": false,
+    "home": "LAC",
+    "away": "PHI",
+    "p_home_final": 0.2571,
+    "p_home_stats": 0.3928,
+    "p_home_market": 0.20930964861911203,
+    "p_home_kalshi": 0.195,
+    "pick": "PHI",
+    "best_value": {
+     "side": "home",
+     "team": "LAC",
+     "edge": 0.0371,
+     "ask": 0.2
+    },
+    "prop_picks": [],
+    "result": null
+   }
   },
   {
    "odds": {
@@ -504,8 +524,8 @@
     "details": "MEM -1.5",
     "home_spread": 1.5,
     "total": 220.5,
-    "home_ml": 100,
-    "away_ml": -118,
+    "home_ml": 104,
+    "away_ml": -123,
     "home_ml_open": -137,
     "away_ml_open": 116
    },
@@ -525,9 +545,28 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-28T00:45:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401910206",
+    "tip": "2026-12-28T02:00:00+00:00",
+    "preview": false,
+    "home": "LAL",
+    "away": "MEM",
+    "p_home_final": 0.3723,
+    "p_home_stats": 0.1875,
+    "p_home_market": 0.4705435516542876,
+    "p_home_kalshi": 0.48,
+    "pick": "MEM",
+    "best_value": {
+     "side": "away",
+     "team": "MEM",
+     "edge": 0.0777,
+     "ask": 0.53
+    },
+    "prop_picks": [],
+    "result": null
+   }
   }
  ],
  "track_record": {
