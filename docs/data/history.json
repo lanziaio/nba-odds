@@ -9860,11 +9860,20 @@
    "edge": 0.0371,
    "ask": 0.2,
    "close": 0.185,
-   "clv": -0.015
+   "clv": -0.015,
+   "status": "lost",
+   "pnl": -0.22
   },
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-28T01:55:59+00:00"
+  "result": {
+   "home_score": 117,
+   "away_score": 119,
+   "home_won": false
+  },
+  "close_at": "2026-12-28T01:55:59+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401910206",
@@ -9883,10 +9892,19 @@
    "edge": 0.0777,
    "ask": 0.53,
    "close": 0.475,
-   "clv": -0.055
+   "clv": -0.055,
+   "status": "lost",
+   "pnl": -0.55
   },
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-28T01:55:59+00:00"
+  "result": {
+   "home_score": 110,
+   "away_score": 98,
+   "home_won": true
+  },
+  "close_at": "2026-12-28T01:55:59+00:00",
+  "model_pick_correct": false,
+  "graded": true,
+  "lines_graded": true
  }
 ]
