@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:34:59+00:00",
+ "generated_at": "2026-12-28T01:55:59+00:00",
  "slate_date_et": "20261227",
  "slate": [
   {
@@ -114,19 +114,19 @@
    },
    "event_id": "401910197",
    "tip": "2026-12-27T23:00:00+00:00",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "state": "post",
+   "status": "STATUS_FINAL",
    "home": {
     "abbr": "MIA",
     "name": "Miami Heat",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-    "score": null
+    "score": 123
    },
    "away": {
     "abbr": "CHA",
     "name": "Charlotte Hornets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-    "score": null
+    "score": 129
    },
    "has_report": true,
    "report_at": "2026-12-27T21:45:00+00:00",
@@ -160,19 +160,19 @@
    },
    "event_id": "401910198",
    "tip": "2026-12-27T23:00:00+00:00",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "state": "post",
+   "status": "STATUS_FINAL",
    "home": {
     "abbr": "NY",
     "name": "New York Knicks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-    "score": null
+    "score": 115
    },
    "away": {
     "abbr": "BKN",
     "name": "Brooklyn Nets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-    "score": null
+    "score": 106
    },
    "has_report": true,
    "report_at": "2026-12-27T21:45:00+00:00",
@@ -436,8 +436,8 @@
    },
    "event_id": "401910204",
    "tip": "2026-12-28T01:30:00+00:00",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "home": {
     "abbr": "GS",
     "name": "Golden State Warriors",
@@ -474,9 +474,9 @@
     "provider": "DraftKings",
     "details": "PHI -11.5",
     "home_spread": 11.5,
-    "total": 220.5,
-    "home_ml": 370,
-    "away_ml": -481,
+    "total": 221.5,
+    "home_ml": 381,
+    "away_ml": -499,
     "home_ml_open": 291,
     "away_ml_open": -366
    },
@@ -513,10 +513,13 @@
      "side": "home",
      "team": "LAC",
      "edge": 0.0371,
-     "ask": 0.2
+     "ask": 0.2,
+     "close": 0.185,
+     "clv": -0.015
     },
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-28T01:55:59+00:00"
    }
   },
   {
@@ -563,10 +566,13 @@
      "side": "away",
      "team": "MEM",
      "edge": 0.0777,
-     "ask": 0.53
+     "ask": 0.53,
+     "close": 0.475,
+     "clv": -0.055
     },
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2026-12-28T01:55:59+00:00"
    }
   }
  ],
@@ -612,9 +618,9 @@
    }
   },
   "clv": {
-   "n": 140,
-   "avg_clv": 0.002,
-   "beat_close": 0.4643
+   "n": 142,
+   "avg_clv": 0.0015,
+   "beat_close": 0.4577
   },
   "calibration": {
    "lines": 65050,
