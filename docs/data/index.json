@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:35:01+00:00",
+ "generated_at": "2026-12-30T01:46:59+00:00",
  "slate_date_et": "20261229",
  "slate": [
   {
@@ -154,7 +154,7 @@
    "event_id": "401910214",
    "tip": "2026-12-30T01:00:00+00:00",
    "state": "in",
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "home": {
     "abbr": "DAL",
     "name": "Dallas Mavericks",
@@ -337,9 +337,23 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-30T01:45:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401910217",
+    "tip": "2026-12-30T03:00:00+00:00",
+    "preview": false,
+    "home": "POR",
+    "away": "BKN",
+    "p_home_final": 0.7281,
+    "p_home_stats": 0.6676,
+    "p_home_market": 0.7517807036477445,
+    "p_home_kalshi": 0.765,
+    "pick": "POR",
+    "best_value": null,
+    "prop_picks": [],
+    "result": null
+   }
   },
   {
    "odds": {
@@ -368,18 +382,32 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2026-12-30T01:45:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401910218",
+    "tip": "2026-12-30T03:00:00+00:00",
+    "preview": false,
+    "home": "SAC",
+    "away": "PHI",
+    "p_home_final": 0.2864,
+    "p_home_stats": 0.3854,
+    "p_home_market": 0.24892927799639106,
+    "p_home_kalshi": 0.245,
+    "pick": "PHI",
+    "best_value": null,
+    "prop_picks": [],
+    "result": null
+   }
   },
   {
    "odds": {
     "provider": "DraftKings",
     "details": "HOU -3.5",
     "home_spread": 3.5,
-    "total": 223.5,
-    "home_ml": 125,
-    "away_ml": -148,
+    "total": 224.5,
+    "home_ml": 130,
+    "away_ml": -154,
     "home_ml_open": 106,
     "away_ml_open": -125
    },
