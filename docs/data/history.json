@@ -10085,7 +10085,9 @@
    "edge": 0.0822,
    "ask": 0.46,
    "close": 0.445,
-   "clv": -0.015
+   "clv": -0.015,
+   "status": "won",
+   "pnl": 0.52
   },
   "prop_picks": [
    {
@@ -10101,13 +10103,22 @@
     "strength": "lean",
     "ticker": "KXNBA3PT-26DEC29MIADAL-DALMJOHNSON14-1",
     "team": "DAL",
-    "won": null,
+    "won": false,
     "close": 0.715,
-    "clv": -0.005
+    "clv": -0.005,
+    "status": "lost",
+    "pnl": -0.74
    }
   ],
-  "result": null,
-  "close_at": "2026-12-30T00:56:00+00:00"
+  "result": {
+   "home_score": 115,
+   "away_score": 99,
+   "home_won": true
+  },
+  "close_at": "2026-12-30T00:56:00+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401910215",
@@ -10126,11 +10137,20 @@
    "edge": 0.0455,
    "ask": 0.37,
    "close": 0.325,
-   "clv": -0.045
+   "clv": -0.045,
+   "status": "lost",
+   "pnl": -0.39
   },
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-30T00:56:00+00:00"
+  "result": {
+   "home_score": 104,
+   "away_score": 123,
+   "home_won": false
+  },
+  "close_at": "2026-12-30T00:56:00+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401910216",
@@ -10145,8 +10165,15 @@
   "pick": "OKC",
   "best_value": null,
   "prop_picks": [],
-  "result": null,
-  "close_at": "2026-12-30T00:56:00+00:00"
+  "result": {
+   "home_score": 116,
+   "away_score": 104,
+   "home_won": true
+  },
+  "close_at": "2026-12-30T00:56:00+00:00",
+  "model_pick_correct": true,
+  "graded": true,
+  "lines_graded": true
  },
  {
   "event_id": "401910217",
