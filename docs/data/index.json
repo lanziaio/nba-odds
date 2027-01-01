@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:37:33+00:00",
+ "generated_at": "2027-01-01T00:47:00+00:00",
  "slate_date_et": "20261231",
  "slate": [
   {
@@ -319,8 +319,8 @@
     "details": "LAL -11.5",
     "home_spread": 11.5,
     "total": 225.5,
-    "home_ml": 438,
-    "away_ml": -589,
+    "home_ml": 451,
+    "away_ml": -610,
     "home_ml_open": 447,
     "away_ml_open": -610
    },
@@ -355,7 +355,8 @@
     "pick": "LAL",
     "best_value": null,
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2027-01-01T00:47:00+00:00"
    }
   },
   {
@@ -363,9 +364,9 @@
     "provider": "DraftKings",
     "details": "OKC -2.5",
     "home_spread": -2.5,
-    "total": 226.5,
-    "home_ml": -130,
-    "away_ml": 110,
+    "total": 225.5,
+    "home_ml": -135,
+    "away_ml": 114,
     "home_ml_open": -126,
     "away_ml_open": 106
    },
@@ -402,10 +403,13 @@
      "side": "home",
      "team": "OKC",
      "edge": 0.0417,
-     "ask": 0.55
+     "ask": 0.55,
+     "close": 0.555,
+     "clv": 0.005
     },
     "prop_picks": [],
-    "result": null
+    "result": null,
+    "close_at": "2027-01-01T00:47:00+00:00"
    }
   },
   {
@@ -414,8 +418,8 @@
     "details": "NY -1.5",
     "home_spread": 1.5,
     "total": 214.5,
-    "home_ml": -101,
-    "away_ml": -117,
+    "home_ml": 101,
+    "away_ml": -119,
     "home_ml_open": 111,
     "away_ml_open": -131
    },
@@ -435,9 +439,23 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
     "score": null
    },
-   "has_report": false,
+   "has_report": true,
    "report_at": "2027-01-01T00:45:00+00:00",
-   "summary": null
+   "summary": {
+    "event_id": "401910234",
+    "tip": "2027-01-01T02:00:00+00:00",
+    "preview": false,
+    "home": "PHX",
+    "away": "NY",
+    "p_home_final": 0.5016,
+    "p_home_stats": 0.5564,
+    "p_home_market": 0.477967655339488,
+    "p_home_kalshi": 0.475,
+    "pick": "PHX",
+    "best_value": null,
+    "prop_picks": [],
+    "result": null
+   }
   }
  ],
  "track_record": {
@@ -482,9 +500,9 @@
    }
   },
   "clv": {
-   "n": 146,
+   "n": 147,
    "avg_clv": 0.0007,
-   "beat_close": 0.4452
+   "beat_close": 0.449
   },
   "calibration": {
    "lines": 72976,
