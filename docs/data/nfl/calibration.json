@@ -1,17 +1,17 @@
 {
- "lines": 26567,
- "games": 84,
+ "lines": 26954,
+ "games": 85,
  "model": {
-  "brier": 0.1593,
-  "log_loss": 0.488
+  "brier": 0.1596,
+  "log_loss": 0.4887
  },
  "market": {
-  "brier": 0.1474,
-  "log_loss": 0.4527
+  "brier": 0.1478,
+  "log_loss": 0.4537
  },
  "blend": {
-  "brier": 0.1476,
-  "log_loss": 0.453
+  "brier": 0.148,
+  "log_loss": 0.454
  },
  "fitted_market_weight": 1.0,
  "market_weight_in_use": 0.95,
@@ -26,136 +26,208 @@
    {
     "from": 0,
     "to": 0.1,
-    "n": 6713,
+    "n": 6811,
     "predicted": 0.049,
     "actual": 0.069
    },
    {
     "from": 0.1,
     "to": 0.2,
-    "n": 4776,
+    "n": 4858,
     "predicted": 0.146,
-    "actual": 0.147
+    "actual": 0.148
    },
    {
     "from": 0.2,
     "to": 0.3,
-    "n": 3302,
+    "n": 3349,
     "predicted": 0.248,
-    "actual": 0.237
+    "actual": 0.24
    },
    {
     "from": 0.3,
     "to": 0.4,
-    "n": 2451,
+    "n": 2487,
     "predicted": 0.349,
-    "actual": 0.344
+    "actual": 0.347
    },
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 2049,
+    "n": 2083,
     "predicted": 0.448,
-    "actual": 0.434
+    "actual": 0.436
    },
    {
     "from": 0.5,
     "to": 0.6,
-    "n": 1819,
+    "n": 1846,
     "predicted": 0.549,
-    "actual": 0.518
+    "actual": 0.522
    },
    {
     "from": 0.6,
     "to": 0.7,
-    "n": 1618,
+    "n": 1640,
     "predicted": 0.649,
-    "actual": 0.605
+    "actual": 0.608
    },
    {
     "from": 0.7,
     "to": 0.8,
-    "n": 1426,
+    "n": 1440,
     "predicted": 0.75,
-    "actual": 0.696
+    "actual": 0.697
    },
    {
     "from": 0.8,
     "to": 0.9,
-    "n": 1193,
+    "n": 1208,
     "predicted": 0.847,
-    "actual": 0.761
+    "actual": 0.762
    },
    {
     "from": 0.9,
     "to": 1.0,
-    "n": 414,
+    "n": 416,
     "predicted": 0.929,
-    "actual": 0.843
+    "actual": 0.844
    }
   ],
   "market": [
    {
     "from": 0,
     "to": 0.1,
-    "n": 7629,
+    "n": 7735,
     "predicted": 0.052,
-    "actual": 0.051
+    "actual": 0.052
    },
    {
     "from": 0.1,
     "to": 0.2,
-    "n": 4422,
+    "n": 4498,
     "predicted": 0.145,
-    "actual": 0.146
+    "actual": 0.147
    },
    {
     "from": 0.2,
     "to": 0.3,
-    "n": 2946,
+    "n": 2990,
     "predicted": 0.245,
-    "actual": 0.243
+    "actual": 0.245
    },
    {
     "from": 0.3,
     "to": 0.4,
-    "n": 2301,
+    "n": 2332,
     "predicted": 0.346,
-    "actual": 0.352
+    "actual": 0.355
    },
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 2001,
+    "n": 2035,
     "predicted": 0.447,
-    "actual": 0.446
+    "actual": 0.448
    },
    {
     "from": 0.5,
     "to": 0.6,
-    "n": 1863,
-    "predicted": 0.549,
-    "actual": 0.556
+    "n": 1891,
+    "predicted": 0.548,
+    "actual": 0.558
    },
    {
     "from": 0.6,
     "to": 0.7,
-    "n": 1684,
+    "n": 1699,
     "predicted": 0.648,
-    "actual": 0.639
+    "actual": 0.64
    },
    {
     "from": 0.7,
     "to": 0.8,
-    "n": 1581,
-    "predicted": 0.748,
+    "n": 1602,
+    "predicted": 0.747,
     "actual": 0.738
    },
    {
     "from": 0.8,
     "to": 0.9,
-    "n": 1212,
+    "n": 1231,
     "predicted": 0.842,
+    "actual": 0.833
+   },
+   {
+    "from": 0.9,
+    "to": 1.0,
+    "n": 125,
+    "predicted": 0.919,
+    "actual": 0.92
+   }
+  ],
+  "blend": [
+   {
+    "from": 0,
+    "to": 0.1,
+    "n": 7807,
+    "predicted": 0.053,
+    "actual": 0.053
+   },
+   {
+    "from": 0.1,
+    "to": 0.2,
+    "n": 4451,
+    "predicted": 0.146,
+    "actual": 0.149
+   },
+   {
+    "from": 0.2,
+    "to": 0.3,
+    "n": 3010,
+    "predicted": 0.247,
+    "actual": 0.247
+   },
+   {
+    "from": 0.3,
+    "to": 0.4,
+    "n": 2340,
+    "predicted": 0.348,
+    "actual": 0.353
+   },
+   {
+    "from": 0.4,
+    "to": 0.5,
+    "n": 2004,
+    "predicted": 0.448,
+    "actual": 0.452
+   },
+   {
+    "from": 0.5,
+    "to": 0.6,
+    "n": 1888,
+    "predicted": 0.549,
+    "actual": 0.561
+   },
+   {
+    "from": 0.6,
+    "to": 0.7,
+    "n": 1713,
+    "predicted": 0.649,
+    "actual": 0.642
+   },
+   {
+    "from": 0.7,
+    "to": 0.8,
+    "n": 1604,
+    "predicted": 0.75,
+    "actual": 0.739
+   },
+   {
+    "from": 0.8,
+    "to": 0.9,
+    "n": 1199,
+    "predicted": 0.843,
     "actual": 0.831
    },
    {
@@ -164,78 +236,6 @@
     "n": 122,
     "predicted": 0.919,
     "actual": 0.918
-   }
-  ],
-  "blend": [
-   {
-    "from": 0,
-    "to": 0.1,
-    "n": 7697,
-    "predicted": 0.053,
-    "actual": 0.052
-   },
-   {
-    "from": 0.1,
-    "to": 0.2,
-    "n": 4379,
-    "predicted": 0.146,
-    "actual": 0.148
-   },
-   {
-    "from": 0.2,
-    "to": 0.3,
-    "n": 2966,
-    "predicted": 0.247,
-    "actual": 0.244
-   },
-   {
-    "from": 0.3,
-    "to": 0.4,
-    "n": 2307,
-    "predicted": 0.348,
-    "actual": 0.35
-   },
-   {
-    "from": 0.4,
-    "to": 0.5,
-    "n": 1971,
-    "predicted": 0.448,
-    "actual": 0.45
-   },
-   {
-    "from": 0.5,
-    "to": 0.6,
-    "n": 1861,
-    "predicted": 0.549,
-    "actual": 0.559
-   },
-   {
-    "from": 0.6,
-    "to": 0.7,
-    "n": 1696,
-    "predicted": 0.649,
-    "actual": 0.641
-   },
-   {
-    "from": 0.7,
-    "to": 0.8,
-    "n": 1584,
-    "predicted": 0.75,
-    "actual": 0.738
-   },
-   {
-    "from": 0.8,
-    "to": 0.9,
-    "n": 1181,
-    "predicted": 0.843,
-    "actual": 0.829
-   },
-   {
-    "from": 0.9,
-    "to": 1.0,
-    "n": 119,
-    "predicted": 0.92,
-    "actual": 0.916
    }
   ]
  },
